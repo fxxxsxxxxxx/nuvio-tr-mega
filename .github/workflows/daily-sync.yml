@@ -1,0 +1,36 @@
+name: Daily NuvioTR Mega Manifest Sync
+
+on:
+  schedule:
+    - cron: '0 3 * * *' # Her gün TSİ 06:00
+  workflow_dispatch:     # Manuel çalıştırma butonu
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Node.js 20 kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Mega Manifest oluştur
+        run: node scripts/merge.js
+
+      - name: Değişiklik varsa commit ve push yap
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add manifest.json manifest-tr.json manifest-global.json manifest-anime.json providers/
+          if git diff --staged --quiet; then
+            echo "Yeni değişiklik yok."
+          else
+            git commit -m "chore: günlük mega manifest güncellemesi ($(date +'%Y-%m-%d'))"
+            git push
+          fi
