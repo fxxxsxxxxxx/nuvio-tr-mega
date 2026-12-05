@@ -1,0 +1,17 @@
+{
+  "id": "nuvio_tr_test1",
+  "name": "Test 1",
+  "logo": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+  "version": "2026.12.06",
+  "author": "fxxxsxxxxxx",
+  "scrapers": [
+    {
+      "id": "nuvio_trt_arsi_trtarsiv",
+      "name": "[nuvio-trt-arsiv] CVN-TRT Arşiv & Çocuk",
+      "description": "TRT Arşiv ve resmi TRT Çocuk kaynakları.",
+      "version": "1.0.0",
+      "filename": "providers/nuvio_trt_arsi_trtarsiv.js",
+      "supportedTypes": ["movie", "tv"]
+    }
+  ]
+}
