@@ -124,22 +124,25 @@ async function main() {
   }
 
   const today = new Date().toISOString().slice(0, 10).replace(/-/g, '.');
-  const buildManifest = (name, items) => ({
-    name,
-    version: today,
-    scrapers: items.map(i => i.scraper)
-  });
+const buildManifest = (id, name, description, items) => ({
+  id,
+  name,
+  version: today,
+  description,
+  providers: items.map(i => i.scraper),
+  scrapers: items.map(i => i.scraper)
+});
 
   const trItems = collected.filter(i => i.meta.lang === 'tr');
   const globalItems = collected.filter(i => i.meta.lang === 'global');
   const animeItems = collected.filter(i => isAnimeScraper(i.scraper));
 
-  await Promise.all([
-    fs.writeFile(path.join(ROOT, 'manifest.json'), JSON.stringify(buildManifest('NuvioTR Mega (Tümü)', collected), null, 2)),
-    fs.writeFile(path.join(ROOT, 'manifest-tr.json'), JSON.stringify(buildManifest('NuvioTR (Sadece Türkçe)', trItems), null, 2)),
-    fs.writeFile(path.join(ROOT, 'manifest-global.json'), JSON.stringify(buildManifest('NuvioTR Global (4K/HD)', globalItems), null, 2)),
-    fs.writeFile(path.join(ROOT, 'manifest-anime.json'), JSON.stringify(buildManifest('NuvioTR Anime', animeItems), null, 2))
-  ]);
+await Promise.all([
+  fs.writeFile(path.join(ROOT, 'manifest.json'), JSON.stringify(buildManifest('nuvio_tr_mega', 'NuvioTR Mega (Tümü)', 'Türkçe ve Global kaynaklar', collected), null, 2)),
+  fs.writeFile(path.join(ROOT, 'manifest-tr.json'), JSON.stringify(buildManifest('nuvio_tr_only', 'NuvioTR (Sadece Türkçe)', 'Türkçe içerik sağlayıcıları', trItems), null, 2)),
+  fs.writeFile(path.join(ROOT, 'manifest-global.json'), JSON.stringify(buildManifest('nuvio_tr_global', 'NuvioTR Global (4K/HD)', 'Global 4K ve HD sağlayıcılar', globalItems), null, 2)),
+  fs.writeFile(path.join(ROOT, 'manifest-anime.json'), JSON.stringify(buildManifest('nuvio_tr_anime', 'NuvioTR Anime', 'Anime sağlayıcıları', animeItems), null, 2))
+]);
 
   console.log(`\n[TAMAMLANDI] Tümü: ${collected.length} | TR: ${trItems.length} | Global: ${globalItems.length} | Anime: ${animeItems.length}`);
 }
