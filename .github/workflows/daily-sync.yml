@@ -23,14 +23,17 @@ jobs:
       - name: Mega Manifest oluştur
         run: node scripts/merge.js
 
+      - name: Canlı TV (M3U8) sağlık kontrolü yap
+        run: node scripts/check-m3u.js
+
       - name: Değişiklik varsa commit ve push yap
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add manifest.json manifest-tr.json manifest-global.json manifest-anime.json providers/
+          git add manifest.json manifest-tr.json manifest-global.json manifest-anime.json live-tr.m3u providers/
           if git diff --staged --quiet; then
             echo "Yeni değişiklik yok."
           else
-            git commit -m "chore: günlük mega manifest güncellemesi ($(date +'%Y-%m-%d'))"
+            git commit -m "chore: günlük mega manifest ve canlı tv güncellemesi ($(date +'%Y-%m-%d'))"
             git push
           fi
