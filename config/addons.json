@@ -2,13 +2,8 @@
   "catalogAndCollectionAddons": [
     {
       "id": "cinemeta",
-      "name": "Cinemeta (Film & Dizi Katalogları)",
+      "name": "Cinemeta (Film, Dizi & Bölüm Meta)",
       "url": "https://v3-cinemeta.strem.io/manifest.json"
-    },
-    {
-      "id": "aiometadata",
-      "name": "AIOMetadata (Katalog & Meta)",
-      "url": "https://aiometadata.elfhosted.com/manifest.json"
     },
     {
       "id": "tmdb-collections",
@@ -16,7 +11,12 @@
       "url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json"
     }
   ],
-  "liveTvAddons": [
+  "liveTvAndSportsAddons": [
+    {
+      "id": "nuvio-live-sports",
+      "name": "Nuvio Live Sports (Canlı Spor & 24/7)",
+      "url": "https://nuviosports.xyz/manifest.json"
+    },
     {
       "id": "anthology-tv",
       "name": "Anthology Canlı TV Addon",
