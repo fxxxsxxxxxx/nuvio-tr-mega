@@ -125,8 +125,8 @@
       <code class="url" id="hero-url">https://raw.githubusercontent.com/fxxxsxxxxxx/nuvio-tr-mega/main/manifest.json</code>
       <button class="btn" id="hero-btn" data-url="https://raw.githubusercontent.com/fxxxsxxxxxx/nuvio-tr-mega/main/manifest.json">Mega Paket Linkini Kopyala</button>
       <ol>
-        <li>Scraper depoları için: Nuvio → Ayarlar → Uzantılar / Depolar → <b>Depo ekle</b>.</li>
-        <li>Katalog, koleksiyon ve Canlı TV addonları için: Nuvio → Ayarlar → İçerik ve Keşif → <b>Eklentiler</b>.</li>
+        <li>Scraper depoları için: Nuvio → Ayarlar → Depolar → <b>Depo ekle</b>.</li>
+        <li>Katalog, koleksiyon ve Canlı/Spor addonları için: Nuvio → Ayarlar → İçerik ve Keşif → <b>Eklentiler</b>.</li>
         <li>Katalog satırlarının ana sayfada görünmesi için: Nuvio → Ayarlar → <b>Düzen</b> menüsünden katalogları aç.</li>
         <li>M3U8 Canlı TV listesi için: IPTV/M3U destekleyen oynatıcı veya eklenti alanını kullan.</li>
       </ol>
@@ -135,11 +135,11 @@
     <h2 class="section-title">Scraper Depoları &amp; Canlı TV M3U</h2>
     <div class="grid" id="cards"></div>
 
-    <h2 class="section-title">Katalog, Koleksiyon &amp; Canlı TV Addonları (Eklentiler Menüsü)</h2>
+    <h2 class="section-title">Katalog, Koleksiyon, Canlı TV &amp; Spor Addonları (Eklentiler Menüsü)</h2>
     <div class="grid" id="addon-cards"></div>
 
     <footer>
-      Scraper depoları → Depo ekle | Katalog &amp; Canlı TV manifestleri → Eklentiler (Stremio Addon)
+      Scraper depoları → Depo ekle | Katalog, Spor &amp; Canlı TV manifestleri → Eklentiler (Stremio Addon)
     </footer>
   </div>
 
@@ -173,7 +173,7 @@
       },
       {
         title: "Canlı TV (M3U8)",
-        desc: "Günlük sağlık kontrolünden geçen aktif Türkçe TV kanalları. Bu bir M3U oynatma listesidir; IPTV/M3U destekleyen yere eklenir.",
+        desc: "Günlük sağlık kontrolünden geçen aktif Türkçe TV kanalları. M3U/IPTV destekleyen oynatıcı veya bölüme eklenir.",
         file: "live-tr.m3u",
         type: "m3u"
       }
@@ -182,21 +182,21 @@
     const ADDONS = [
       {
         title: "Cinemeta Katalog & Bölüm Meta",
-        desc: "Film ve dizi katalogları ile sezon/bölüm meta verileri için temel Stremio katalog addonu.",
+        desc: "Film ve dizi katalogları ile sezon/bölüm meta verileri için temel katalog addonu.",
         url: "https://v3-cinemeta.strem.io/manifest.json",
-        meta: "Katalog & Meta Addon"
-      },
-      {
-        title: "AIOMetadata Katalog & Koleksiyon",
-        desc: "Katalog satırları, afişler, puanlar ve meta detayları için yapılandırılabilir katalog addonu.",
-        url: "https://aiometadata.elfhosted.com/manifest.json",
-        meta: "Katalog & Meta Addon"
+        meta: "Katalog & Bölüm Meta"
       },
       {
         title: "TMDB Collections (Koleksiyonlar)",
-        desc: "Film koleksiyonlarını katalog satırları halinde keşfetmek için Stremio katalog addonu.",
+        desc: "Film koleksiyonlarını katalog satırları halinde keşfetmek için katalog addonu.",
         url: "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
         meta: "Koleksiyon Katalog Addon"
+      },
+      {
+        title: "Nuvio Live Sports Addon",
+        desc: "Canlı maç yayınları, 7/24 spor kanalları ve maç tekrarları için resmi sunucu manifesti.",
+        url: "https://nuviosports.xyz/manifest.json",
+        meta: "Canlı Spor & 24/7 Addon"
       },
       {
         title: "Anthology Canlı TV Addon",
