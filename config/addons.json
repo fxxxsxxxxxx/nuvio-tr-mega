@@ -1,0 +1,33 @@
+{
+  "catalogAndCollectionAddons": [
+    {
+      "id": "cinemeta",
+      "name": "Cinemeta (Film & Dizi Katalogları)",
+      "url": "https://v3-cinemeta.strem.io/manifest.json"
+    },
+    {
+      "id": "aiometadata",
+      "name": "AIOMetadata (Katalog & Meta)",
+      "url": "https://aiometadata.elfhosted.com/manifest.json"
+    },
+    {
+      "id": "tmdb-collections",
+      "name": "TMDB Collections (Film Koleksiyonları)",
+      "url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json"
+    }
+  ],
+  "liveTvAddons": [
+    {
+      "id": "anthology-tv",
+      "name": "Anthology Canlı TV Addon",
+      "url": "https://falsisdev.github.io/anthology/stremio/manifest.json"
+    }
+  ],
+  "m3uPlaylists": [
+    {
+      "id": "live-tr-m3u",
+      "name": "NuvioTR Canlı TV (M3U8)",
+      "url": "https://raw.githubusercontent.com/fxxxsxxxxxx/nuvio-tr-mega/main/live-tr.m3u"
+    }
+  ]
+}
