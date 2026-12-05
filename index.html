@@ -72,6 +72,32 @@
     }
     .btn:hover { background: var(--accent-hover); }
     .btn.copied { background: var(--green); }
+    .url {
+      display: block;
+      margin-bottom: 0.75rem;
+      padding: 0.5rem 0.6rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #0b1220;
+      color: #9fb4d9;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.72rem;
+      line-height: 1.4;
+      word-break: break-all;
+      user-select: all;
+    }
+    .hero {
+      margin-bottom: 1.75rem;
+      padding: 1.5rem;
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      background: linear-gradient(180deg, rgba(59,130,246,0.12), rgba(59,130,246,0.04));
+    }
+    .hero h2 { font-size: 1.25rem; margin-bottom: 0.25rem; }
+    .hero p { color: var(--muted); font-size: 0.9rem; margin-bottom: 1rem; }
+    .hero .url { font-size: 0.85rem; padding: 0.75rem; }
+    .hero ol { margin: 1rem 0 0 1.2rem; color: var(--muted); font-size: 0.88rem; }
+    .hero ol li { margin-bottom: 0.2rem; }
     footer {
       text-align: center;
       margin-top: 3rem;
@@ -87,6 +113,19 @@
       <p>Her gün TSİ 06:00'da otomatik güncellenen Türkçe &amp; Global Nuvio manifestleri ve Canlı TV listesi</p>
       <div class="badge" id="last-updated">Son güncelleme yükleniyor...</div>
     </header>
+
+    <section class="hero">
+      <h2>Hepsini tek seferde yüklemek için</h2>
+      <p>Tüm Türkçe ve global kaynaklar tek pakette. Aşağıdaki linki kopyala ve Nuvio'ya ekle.</p>
+      <code class="url" id="hero-url"></code>
+      <button class="btn" id="hero-btn">Mega Paket Linkini Kopyala</button>
+      <ol>
+        <li>Nuvio &rarr; Ayarlar &rarr; Uzantılar (Plugins) bölümünü aç.</li>
+        <li>"Depo ekle" kutusuna linki yapıştır ve <b>Ekle</b>'ye bas.</li>
+        <li>Yüklenmesi birkaç dakika sürebilir, uygulamayı kapatma.</li>
+        <li>Cihazın yavaşsa aşağıdaki küçük paketlerden birini seç.</li>
+      </ol>
+    </section>
 
     <div class="grid" id="cards"></div>
 
@@ -125,7 +164,7 @@
       },
       {
         title: "Canlı TV (M3U8)",
-        desc: "Günlük sağlık kontrolünden geçen aktif Türkçe TV kanalları ve EPG desteği.",
+        desc: "Günlük sağlık kontrolünden geçen aktif Türkçe TV kanalları. Bu bir oynatma listesidir (M3U), Nuvio'nun 'Depo ekle' kutusuna değil, M3U/IPTV destekleyen yere eklenir.",
         file: "live-tr.m3u",
         type: "m3u"
       },
@@ -148,6 +187,7 @@
           <h2>${item.title}</h2>
           <p>${item.desc}</p>
           <div class="meta" id="meta-${idx}">Kontrol ediliyor...</div>
+          <code class="url">${fullUrl}</code>
         </div>
         <button class="btn" data-url="${fullUrl}">Linki Kopyala</button>
       `;
@@ -178,10 +218,15 @@
       }
     });
 
-    container.addEventListener("click", async (e) => {
+    // Üstteki "Hepsini yükle" kutusu: Mega Paket linki
+    const MEGA_URL = BASE + "manifest.json";
+    document.getElementById("hero-url").textContent = MEGA_URL;
+    document.getElementById("hero-btn").dataset.url = MEGA_URL;
+
+    document.addEventListener("click", async (e) => {
       const btn = e.target.closest(".btn");
-      if (!btn) return;
-      await navigator.clipboard.writeText(btn.dataset.url);
+      if (!btn || !btn.dataset.url) return;
+      try { await navigator.clipboard.writeText(btn.dataset.url); } catch (_) {}
       const oldText = btn.textContent;
       btn.textContent = "Kopyalandı ✓";
       btn.classList.add("copied");
