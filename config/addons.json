@@ -15,7 +15,8 @@
     {
       "id": "nuvio-live-sports",
       "name": "Nuvio Live Sports (Canlı Spor & 24/7)",
-      "url": "https://nuviosports.xyz/manifest.json"
+      "url": "https://nuviosports.xyz/manifest.json",
+      "configureUrl": "https://nuviosports.xyz/configure"
     },
     {
       "id": "anthology-tv",
