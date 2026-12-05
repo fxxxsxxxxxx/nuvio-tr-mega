@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NuvioTR Mega — Otomatik Manifest & Canlı TV</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131a2a;
+      --border: #1f2a44;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; }
+    header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    header p { color: var(--muted); font-size: 0.95rem; }
+    .badge {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--green);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h2 { font-size: 1.15rem; margin-bottom: 0.35rem; }
+    .card p { color: var(--muted); font-size: 0.88rem; margin-bottom: 1rem; }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--green);
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+    .btn {
+      width: 100%;
+      padding: 0.65rem 1rem;
+      border: none;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn.copied { background: var(--green); }
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>NuvioTR Mega</h1>
+      <p>Her gün TSİ 06:00'da otomatik güncellenen Türkçe &amp; Global Nuvio manifestleri ve Canlı TV listesi</p>
+      <div class="badge" id="last-updated">Son güncelleme yükleniyor...</div>
+    </header>
+
+    <div class="grid" id="cards"></div>
+
+    <footer>
+      Nuvio &rarr; Settings &rarr; Plugins / Scrapers &rarr; Add Repository bölümüne kopyaladığın linki yapıştır.
+    </footer>
+  </div>
+
+  <script>
+    const BASE = "https://raw.githubusercontent.com/fxxxsxxxxxx/nuvio-tr-mega/main/";
+
+    const ITEMS = [
+      {
+        title: "Sadece Türkçe (Önerilen)",
+        desc: "En hızlı günlük kullanım. Anthology, Manitux, CVNFlix ve diğer Türkçe kaynaklar.",
+        file: "manifest-tr.json",
+        type: "manifest"
+      },
+      {
+        title: "Mega Paket (Tümü)",
+        desc: "Tüm Türkçe ve Global 4K/HD kaynaklar tek bir manifest altında.",
+        file: "manifest.json",
+        type: "manifest"
+      },
+      {
+        title: "Global 4K / HD",
+        desc: "Orijinal dil + Türkçe altyazı izleyenler için yüksek kaliteli global kaynaklar.",
+        file: "manifest-global.json",
+        type: "manifest"
+      },
+      {
+        title: "Sadece Anime",
+        desc: "Türkçe ve global anime kaynaklarının filtrelenmiş özel paketi.",
+        file: "manifest-anime.json",
+        type: "manifest"
+      },
+      {
+        title: "Canlı TV (M3U8)",
+        desc: "Günlük sağlık kontrolünden geçen aktif Türkçe TV kanalları ve EPG desteği.",
+        file: "live-tr.m3u",
+        type: "m3u"
+      },
+      {
+        title: "Anthology Canlı TV Addon",
+        desc: "Stremio/Nuvio Addon bölümünden eklenen 388 kanallı afişli Canlı TV kataloğu.",
+        url: "https://falsisdev.github.io/anthology/stremio/manifest.json",
+        type: "external"
+      }
+    ];
+
+    const container = document.getElementById("cards");
+
+    ITEMS.forEach((item, idx) => {
+      const fullUrl = item.url || (BASE + item.file);
+      const card = document.createElement("div");
+      card.className = "card";
+      card.innerHTML = `
+        <div>
+          <h2>${item.title}</h2>
+          <p>${item.desc}</p>
+          <div class="meta" id="meta-${idx}">Kontrol ediliyor...</div>
+        </div>
+        <button class="btn" data-url="${fullUrl}">Linki Kopyala</button>
+      `;
+      container.appendChild(card);
+
+      const metaEl = document.getElementById(`meta-${idx}`);
+      if (item.type === "manifest") {
+        fetch(fullUrl)
+          .then(r => r.json())
+          .then(data => {
+            const count = (data.scrapers || []).length;
+            metaEl.textContent = `${count} aktif eklenti • v${data.version || "-"}`;
+            if (idx === 0 && data.version) {
+              document.getElementById("last-updated").textContent = `Güncel Sürüm: ${data.version}`;
+            }
+          })
+          .catch(() => { metaEl.textContent = "Hazır"; });
+      } else if (item.type === "m3u") {
+        fetch(fullUrl)
+          .then(r => r.text())
+          .then(txt => {
+            const count = (txt.match(/#EXTINF:/g) || []).length;
+            metaEl.textContent = `${count} aktif kanal`;
+          })
+          .catch(() => { metaEl.textContent = "Hazır"; });
+      } else {
+        metaEl.textContent = "Harici Stremio Addon";
+      }
+    });
+
+    container.addEventListener("click", async (e) => {
+      const btn = e.target.closest(".btn");
+      if (!btn) return;
+      await navigator.clipboard.writeText(btn.dataset.url);
+      const oldText = btn.textContent;
+      btn.textContent = "Kopyalandı ✓";
+      btn.classList.add("copied");
+      setTimeout(() => {
+        btn.textContent = oldText;
+        btn.classList.remove("copied");
+      }, 1800);
+    });
+  </script>
+</body>
+</html>
