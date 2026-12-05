@@ -74,9 +74,20 @@
       font-weight: 600;
       cursor: pointer;
       transition: background 0.2s;
+      text-decoration: none;
+      display: inline-block;
+      text-align: center;
     }
     .btn:hover { background: var(--accent-hover); }
     .btn.copied { background: var(--green); }
+    .btn-secondary {
+      margin-top: 0.5rem;
+      background: #1e293b;
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+      padding: 0.5rem 0.85rem;
+    }
+    .btn-secondary:hover { background: #263449; }
     .url {
       display: block;
       margin-bottom: 0.75rem;
@@ -90,6 +101,22 @@
       line-height: 1.4;
       word-break: break-all;
       user-select: all;
+    }
+    .configure-box {
+      margin-bottom: 0.75rem;
+      padding: 0.5rem 0.6rem;
+      border: 1px dashed #2b3b5e;
+      border-radius: 8px;
+      background: #090e1a;
+      font-size: 0.75rem;
+      color: #9fb4d9;
+      word-break: break-all;
+    }
+    .configure-box span {
+      color: var(--green);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.15rem;
     }
     .hero {
       margin-bottom: 1.75rem;
@@ -145,6 +172,7 @@
 
   <script>
     const BASE = "https://raw.githubusercontent.com/fxxxsxxxxxx/nuvio-tr-mega/main/";
+    const ADDONS_CONFIG_URL = BASE + "config/addons.json";
 
     const ITEMS = [
       {
@@ -179,30 +207,35 @@
       }
     ];
 
-    const ADDONS = [
+    const FALLBACK_ADDONS = [
       {
-        title: "Cinemeta Katalog & Bölüm Meta",
-        desc: "Film ve dizi katalogları ile sezon/bölüm meta verileri için temel katalog addonu.",
+        id: "cinemeta",
+        name: "Cinemeta (Film, Dizi & Bölüm Meta)",
         url: "https://v3-cinemeta.strem.io/manifest.json",
-        meta: "Katalog & Bölüm Meta"
+        meta: "Katalog & Bölüm Meta",
+        desc: "Film ve dizi katalogları ile sezon/bölüm meta verileri için temel katalog addonu."
       },
       {
-        title: "TMDB Collections (Koleksiyonlar)",
-        desc: "Film koleksiyonlarını katalog satırları halinde keşfetmek için katalog addonu.",
+        id: "tmdb-collections",
+        name: "TMDB Collections (Film Koleksiyonları)",
         url: "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
-        meta: "Koleksiyon Katalog Addon"
+        meta: "Koleksiyon Katalog Addon",
+        desc: "Film koleksiyonlarını katalog satırları halinde keşfetmek için katalog addonu."
       },
       {
-        title: "Nuvio Live Sports Addon",
-        desc: "Canlı maç yayınları, 7/24 spor kanalları ve maç tekrarları için resmi sunucu manifesti.",
+        id: "nuvio-live-sports",
+        name: "Nuvio Live Sports (Canlı Spor & 24/7)",
         url: "https://nuviosports.xyz/manifest.json",
-        meta: "Canlı Spor & 24/7 Addon"
+        configureUrl: "https://nuviosports.xyz/configure",
+        meta: "Canlı Spor & 24/7 Addon",
+        desc: "Canlı maç yayınları, 7/24 spor kanalları ve maç tekrarları. Saat dilimi için Yapılandır bağlantısını kullanabilirsin."
       },
       {
-        title: "Anthology Canlı TV Addon",
-        desc: "Eklentiler (Addons) bölümünden eklenen afişli Canlı TV kataloğu.",
+        id: "anthology-tv",
+        name: "Anthology Canlı TV Addon",
         url: "https://falsisdev.github.io/anthology/stremio/manifest.json",
-        meta: "Canlı TV Stremio Addon"
+        meta: "Canlı TV Stremio Addon",
+        desc: "Eklentiler (Addons) bölümünden eklenen afişli Canlı TV kataloğu."
       }
     ];
 
@@ -247,27 +280,66 @@
       }
     });
 
-    ADDONS.forEach((addon) => {
-      const card = document.createElement("div");
-      card.className = "card";
-      card.innerHTML = `
-        <div>
-          <h2>${addon.title}</h2>
-          <p>${addon.desc}</p>
-          <div class="meta">${addon.meta}</div>
-          <code class="url">${addon.url}</code>
-        </div>
-        <button class="btn" data-url="${addon.url}">Linki Kopyala</button>
-      `;
-      addonContainer.appendChild(card);
-    });
+    function renderAddons(addonsList) {
+      addonContainer.innerHTML = "";
+      addonsList.forEach((addon) => {
+        const card = document.createElement("div");
+        card.className = "card";
+        const configureSection = addon.configureUrl
+          ? `
+            <div class="configure-box">
+              <span>Yapılandırma / Saat Dilimi URL:</span>
+              ${addon.configureUrl}
+            </div>
+          `
+          : "";
+        const configureBtn = addon.configureUrl
+          ? `<a class="btn btn-secondary" href="${addon.configureUrl}" target="_blank" rel="noopener noreferrer">Yapılandır / Saat Dilimi Aç</a>`
+          : "";
+        card.innerHTML = `
+          <div>
+            <h2>${addon.name}</h2>
+            <p>${addon.desc || "Nuvio Eklentiler (Addons) menüsünden eklenen manifest."}</p>
+            <div class="meta">${addon.meta || "Stremio Addon"}</div>
+            <code class="url">${addon.url}</code>
+            ${configureSection}
+          </div>
+          <div>
+            <button class="btn" data-url="${addon.url}">Manifest Linkini Kopyala</button>
+            ${configureBtn}
+          </div>
+        `;
+        addonContainer.appendChild(card);
+      });
+    }
+
+    fetch(ADDONS_CONFIG_URL, { cache: "no-store" })
+      .then(r => {
+        if (!r.ok) throw new Error("addons.json okunamadı");
+        return r.json();
+      })
+      .then(cfg => {
+        const catalogList = (cfg.catalogAndCollectionAddons || []).map(item => ({
+          ...item,
+          meta: "Katalog & Koleksiyon Addon"
+        }));
+        const liveList = (cfg.liveTvAndSportsAddons || []).map(item => ({
+          ...item,
+          meta: "Canlı TV & Spor Addon"
+        }));
+        const merged = [...catalogList, ...liveList];
+        renderAddons(merged.length ? merged : FALLBACK_ADDONS);
+      })
+      .catch(() => {
+        renderAddons(FALLBACK_ADDONS);
+      });
 
     const MEGA_URL = BASE + "manifest.json";
     document.getElementById("hero-url").textContent = MEGA_URL;
     document.getElementById("hero-btn").dataset.url = MEGA_URL;
 
     document.addEventListener("click", async (e) => {
-      const btn = e.target.closest(".btn");
+      const btn = e.target.closest(".btn[data-url]");
       if (!btn || !btn.dataset.url) return;
       try { await navigator.clipboard.writeText(btn.dataset.url); } catch (_) {}
       const oldText = btn.textContent;
