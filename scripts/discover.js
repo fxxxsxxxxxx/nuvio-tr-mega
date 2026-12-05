@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
-const REPO_FULL_NAME = process.env.GITHUB_REPOSITORY; // örn: fxxxsxxxxxx/nuvio-tr-mega
+const REPO_FULL_NAME = process.env.GITHUB_REPOSITORY || '';
 
 const SEARCH_QUERIES = [
   'nuvio-tr in:name,description,topics',
@@ -11,17 +11,19 @@ const SEARCH_QUERIES = [
   'nuvio-scraper in:name,description,topics'
 ];
 
-async function ghFetch(url, options = {}) {
+// Sadece istemediğin yabancı dilleri eler (+18/NSFW dahil hepsi açık)
+const IGNORE_REGEX = /arabic|fr-scraper/i;
+const TR_REGEX = /\btr\b|turk|türk|nuviotr|dizipal|filmcehennemi/i;
+
+async function ghFetch(url) {
   const res = await fetch(url, {
-    ...options,
     headers: {
       'Accept': 'application/vnd.github+json',
       'User-Agent': 'nuvio-tr-mega-discover-bot',
-      ...(GITHUB_TOKEN ? { 'Authorization': `Bearer ${GITHUB_TOKEN}` } : {}),
-      ...(options.headers || {})
+      ...(GITHUB_TOKEN ? { 'Authorization': `Bearer ${GITHUB_TOKEN}` } : {})
     }
   });
-  if (!res.ok) throw new Error(`GitHub API ${res.status}: ${await res.text()}`);
+  if (!res.ok) throw new Error(`GitHub API ${res.status}`);
   return res.json();
 }
 
@@ -38,29 +40,26 @@ async function findManifestUrl(fullName, defaultBranch) {
         return { url, count: scrapers.length };
       }
     } catch {
-      // Bu dalda geçerli manifest yok, devam et
+      // Geçerli manifest yok
     }
   }
   return null;
 }
 
 async function main() {
-  const sources = JSON.parse(await fs.readFile(path.join(ROOT, 'config/sources.json'), 'utf-8'));
+  const sourcesPath = path.join(ROOT, 'config/sources.json');
+  const sources = JSON.parse(await fs.readFile(sourcesPath, 'utf-8'));
   const blacklist = JSON.parse(await fs.readFile(path.join(ROOT, 'config/blacklist.json'), 'utf-8'));
 
+  sources.directManifests = sources.directManifests || [];
+
   const knownUrls = new Set([
-    ...(sources.directManifests || []).map(s => s.url.toLowerCase()),
+    ...sources.directManifests.map(s => s.url.toLowerCase()),
     ...(blacklist.blockedUrls || []).map(u => u.toLowerCase())
   ]);
 
-  // Daha önce açılmış Issue'ları çek ki aynı repo için tekrar açmasın
-  const existingIssues = await ghFetch(
-    `https://api.github.com/repos/${REPO_FULL_NAME}/issues?state=all&per_page=100`
-  );
-  const issueTitles = new Set(existingIssues.map(i => i.title));
-
   const seenRepos = new Set([REPO_FULL_NAME.toLowerCase()]);
-  let foundCount = 0;
+  let addedCount = 0;
 
   for (const q of SEARCH_QUERIES) {
     const searchUrl = `https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&sort=updated&per_page=20`;
@@ -71,48 +70,35 @@ async function main() {
       if (seenRepos.has(fullName.toLowerCase())) continue;
       seenRepos.add(fullName.toLowerCase());
 
+      const metaText = `${fullName} ${repo.description || ''}`;
+      if (IGNORE_REGEX && IGNORE_REGEX.test(metaText)) continue;
+
       const manifest = await findManifestUrl(fullName, repo.default_branch);
-      if (!manifest) continue;
-      if (knownUrls.has(manifest.url.toLowerCase())) continue;
+      if (!manifest || knownUrls.has(manifest.url.toLowerCase())) continue;
 
-      const title = `[Yeni Kaynak Keşfi] ${fullName}`;
-      if (issueTitles.has(title)) continue;
-
+      const isTr = TR_REGEX.test(metaText);
       const prefix = repo.name.toLowerCase().replace(/[^a-z0-9]/g, '_').slice(0, 14);
-      const snippet = JSON.stringify({
+
+      sources.directManifests.push({
         prefix,
         label: repo.name,
-        lang: 'tr',
-        priority: 2,
+        lang: isTr ? 'tr' : 'global',
+        priority: isTr ? 2 : 3,
         url: manifest.url
-      }, null, 2);
-
-      const body = [
-        `GitHub üzerinde geçerli bir Nuvio manifesti içeren yeni bir depo bulundu:`,
-        ``,
-        `- **Depo:** https://github.com/${fullName}`,
-        `- **Açıklama:** ${repo.description || 'Belirtilmemiş'}`,
-        `- **Manifest URL:** ${manifest.url}`,
-        `- **Eklenti Sayısı:** ${manifest.count}`,
-        ``,
-        `### Onaylamak İçin`,
-        `Aşağıdaki bloğu \`config/sources.json\` içindeki \`directManifests\` dizisine ekleyebilirsin:`,
-        '```json',
-        snippet,
-        '```'
-      ].join('\n');
-
-      await ghFetch(`https://api.github.com/repos/${REPO_FULL_NAME}/issues`, {
-        method: 'POST',
-        body: JSON.stringify({ title, body })
       });
 
-      console.log(`[ISSUE AÇILDI] ${fullName} (${manifest.count} eklenti)`);
-      foundCount++;
+      knownUrls.add(manifest.url.toLowerCase());
+      addedCount++;
+      console.log(`[OTO EKLENDİ] (${isTr ? 'tr' : 'global'}) ${fullName} -> ${manifest.count} eklenti`);
     }
   }
 
-  console.log(`[TAMAMLANDI] Yeni keşfedilen kaynak sayısı: ${foundCount}`);
+  if (addedCount > 0) {
+    await fs.writeFile(sourcesPath, JSON.stringify(sources, null, 2) + '\n', 'utf-8');
+    console.log(`\n[TAMAMLANDI] ${addedCount} yeni kaynak config/sources.json dosyasına eklendi.`);
+  } else {
+    console.log('\n[TAMAMLANDI] Eklenecek yeni kaynak bulunamadı.');
+  }
 }
 
 main().catch(err => {
