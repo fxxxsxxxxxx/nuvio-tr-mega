@@ -62,7 +62,8 @@ async function main() {
   const blockedIds = new Set(blacklist.blockedIds || []);
   const blockedUrls = blacklist.blockedUrls || [];
 
-  await fs.rm(PROVIDERS_DIR, { recursive: true, force: true });
+  // providers/ klasörü artık başta silinmiyor: tüm kaynaklar çökerse eski dosyalar korunur.
+  // Eski/artık dosyalar en sonda, başarılı bir çalışmadan sonra temizlenir.
   await fs.mkdir(PROVIDERS_DIR, { recursive: true });
 
   const upstreamList = await discoverUpstreamManifests(sources.upstreamDirectories || [], blockedUrls);
@@ -123,15 +124,35 @@ async function main() {
     }
   }
 
+  // Hiç sağlayıcı toplanamadıysa (ağ/upstream sorunu) manifestleri boşla ezme
+  if (collected.length === 0) {
+    console.error('[HATA] Hiç sağlayıcı toplanamadı, mevcut dosyalar korunuyor.');
+    process.exit(1);
+  }
+
   const today = new Date().toISOString().slice(0, 10).replace(/-/g, '.');
-const buildManifest = (id, name, description, items) => ({
-  id,
-  name,
-  version: today,
-  description,
-  providers: items.map(i => i.scraper),
-  scrapers: items.map(i => i.scraper)
-});
+
+  // Nuvio'nun okuduğu biçim: sadece "scrapers" dizisi, her girişte version.
+  // Önceki sürüm aynı listeyi hem "providers" hem "scrapers" olarak yazıyordu
+  // ve bazı girişlerde version yoktu; ikisi de depo eklenirken
+  // "unrecognized format" hatasına yol açabilir.
+  const finalizeScraper = (sc) => {
+    const out = { ...sc };
+    if (!out.version) out.version = '1.0.0';
+    delete out.catalog_url;            // Nuvio manifest şemasında yok
+    return out;
+  };
+
+  const buildManifest = (id, name, description, items) => ({
+    id,
+    name,
+    version: today,
+    description,
+    scrapers: items
+      .map(i => i.scraper)
+      .filter(sc => sc.enabled !== false)   // devre dışı bırakılmışları dahil etme
+      .map(finalizeScraper)
+  });
 
   const trItems = collected.filter(i => i.meta.lang === 'tr');
   const globalItems = collected.filter(i => i.meta.lang === 'global');
@@ -143,6 +164,12 @@ await Promise.all([
   fs.writeFile(path.join(ROOT, 'manifest-global.json'), JSON.stringify(buildManifest('nuvio_tr_global', 'NuvioTR Global (4K/HD)', 'Global 4K ve HD sağlayıcılar', globalItems), null, 2)),
   fs.writeFile(path.join(ROOT, 'manifest-anime.json'), JSON.stringify(buildManifest('nuvio_tr_anime', 'NuvioTR Anime', 'Anime sağlayıcıları', animeItems), null, 2))
 ]);
+
+  // Artık hiçbir manifestte olmayan eski provider dosyalarını sil
+  const keep = new Set(collected.map(i => path.basename(i.scraper.filename)));
+  for (const f of await fs.readdir(PROVIDERS_DIR)) {
+    if (f.endsWith('.js') && !keep.has(f)) await fs.rm(path.join(PROVIDERS_DIR, f));
+  }
 
   console.log(`\n[TAMAMLANDI] Tümü: ${collected.length} | TR: ${trItems.length} | Global: ${globalItems.length} | Anime: ${animeItems.length}`);
 }
