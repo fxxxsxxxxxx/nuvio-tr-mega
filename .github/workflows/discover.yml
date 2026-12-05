@@ -3,11 +3,10 @@ name: Daily NuvioTR Repo Discovery
 on:
   schedule:
     - cron: '0 4 * * *' # Her gün TSİ 07:00
-  workflow_dispatch:     # Manuel test butonu
+  workflow_dispatch:
 
 permissions:
-  issues: write
-  contents: read
+  contents: write
 
 jobs:
   discover:
@@ -21,7 +20,22 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Yeni NuvioTR repolarını tara
+      - name: Yeni repoları bul ve sources.json içine ekle
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/discover.js
+
+      - name: Manifestleri yeni kaynaklarla güncelle
+        run: node scripts/merge.js
+
+      - name: Değişiklik varsa commit ve push yap
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add config/sources.json manifest.json manifest-tr.json manifest-global.json manifest-anime.json providers/
+          if git diff --staged --quiet; then
+            echo "Yeni değişiklik yok."
+          else
+            git commit -m "feat: yeni keşfedilen Nuvio kaynakları otomatik eklendi"
+            git push
+          fi
