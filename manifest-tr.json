@@ -1,0 +1,2616 @@
+{
+  "name": "NuvioTR (Sadece Türkçe)",
+  "version": "2026.12.05",
+  "scrapers": [
+    {
+      "id": "anthology_anthology_tv",
+      "name": "[Anthology] Anthology Canlı TV",
+      "description": "Tüm Türkçe Ulusal, Spor, Haber, Sinema, Belgesel, Çocuk, Müzik ve Yerel Canlı TV kanalları tek bir birleşik Vessel eklentisinde.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "channel"
+      ],
+      "idPrefixes": [
+        "tv:",
+        "tv_",
+        "tmdb_",
+        "iptv_",
+        "nv_"
+      ],
+      "filename": "providers/anthology_anthology_tv.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/canli/default_tv.png",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_tv_list",
+          "name": "Anthology Canlı TV",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_anthology_plus",
+      "name": "[Anthology] Anthology+",
+      "description": "TMDB kimliğiyle tam eşleşen birleşik Film, Dizi ve Anime akış motoru (Vixolity, HDFilmDelisi, SinemaCX, AnimeciX, SeiCode, SonAnime).",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "series",
+        "anime"
+      ],
+      "filename": "providers/anthology_anthology_plus.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
+      "contentLanguage": [
+        "tr",
+        "en",
+        "ja"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_filmmodu",
+      "name": "[Anthology] FilmModu",
+      "description": "FilmModu (filmmodu.one ve filmmodu.live/Pilavyer yedekli) canlı segment doğrulamalı 1080p film akışları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_filmmodu.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.filmmodu.one/icon/192x192.png",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "anthology_filmmodu",
+          "name": "FilmModu — Son Eklenen Filmler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_hdfilmcehennemi",
+      "name": "[Anthology] HDFilmCehennemi",
+      "description": "HDFilmCehennemi (hdfilmcehennemi.nl) 1080p CloseLoad Çift Ses (TR Dublaj / Orijinal) ve Türkçe altyazılı film arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_hdfilmcehennemi.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.land&sz=128",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "anthology_hdfilmcehennemi",
+          "name": "HDFilmCehennemi — Popüler Filmler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_hdfilmdelisi",
+      "name": "[Anthology] HDFilmDelisi",
+      "description": "HDFilmDelisi film ve dizi arşivi; Vixolity Çift Ses / TR Dublaj & Altyazı 1080p HLS akışları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_hdfilmdelisi.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmdelisi1.com&sz=128",
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "anthology_hdfilmdelisi_movies",
+          "name": "HDFilmDelisi — Son Filmler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_hdfilmizle",
+      "name": "[Anthology] HDFilmİzle",
+      "description": "HDFilmİzle (hdfilmizle.vip / .ink) Vidrame, Vidmoxy ve FastPlay 1080p HLS film arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_hdfilmizle.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=128",
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "anthology_hdfilmizle_movies",
+          "name": "HDFilmIzle — Popüler Filmler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_kultfilmler",
+      "name": "[Anthology] KultFilmler",
+      "description": "KultFilmler (kultfilmler.net) klasik film ve dizi arşivi; VidMoly / Vidpapi 1080p HLS akışları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_kultfilmler.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "anthology_kultfilmler_movies",
+          "name": "KultFilmler — Popüler Filmler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_liderfilmizle",
+      "name": "[Anthology] LiderFilm",
+      "description": "LiderFilm (liderfilmizle.vip) yerli & yabancı film ve dizi arşivi; 1080p HLS ve WebVTT altyazıları.",
+      "version": "1.8.45",
+      "author": "metemel",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "series"
+      ],
+      "filename": "providers/anthology_liderfilmizle.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://liderfilmizle.vip/icons/icon-192.png",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "anthology_liderfilm_movies",
+          "name": "LiderFilm — Popüler Filmler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "type": "tv",
+          "id": "anthology_liderfilm_series",
+          "name": "LiderFilm — Popüler Diziler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_setfilmizle",
+      "name": "[Anthology] SetFilmİzle",
+      "description": "SetFilmİzle (setfilmizle.ltd) 1080p FastPlay HLS film ve yabancı dizi arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_setfilmizle.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "anthology_setfilmizle_movies",
+          "name": "SetFilmIzle — Popüler Filmler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "type": "tv",
+          "id": "anthology_setfilmizle_series",
+          "name": "SetFilmIzle — Popüler Diziler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_sinemacx",
+      "name": "[Anthology] SinemaCX",
+      "description": "Sinemacc.com (SinemaCX) ve Vixolity HLS destekli 1080p Türkçe film arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_sinemacx.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_webteizle",
+      "name": "[Anthology] Webteİzle",
+      "description": "Webteİzle film arşivi; Türkçe Dublaj ve Altyazılı VidMoly / Ok.ru / Sibnet 1080p akışları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_webteizle.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "author": "falsisdev",
+      "version": "1.8.45",
+      "enabled": true,
+      "supportsExternalPlayer": true,
+      "id": "anthology_anthology_diziler",
+      "name": "[Anthology] Anthology Diziler (Ulusal Ağlar)",
+      "description": "NOW TV, Show TV, Kanal D, Star TV, ATV, TV2 ve TRT 1 resmi ağlarından yerli dizi bölümleri (1080p HLS/MP4).",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_anthology_diziler.js",
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
+      "catalogs": [
+        {
+          "id": "anthology_diziler",
+          "name": "Anthology Dizi (TV Ağları)",
+          "type": "series"
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anthology_ddizi",
+      "name": "[Anthology] DDizi",
+      "description": "DDizi (ddizi.tel) yerli dizi arşivi; Ciner/Yandex CDN, Dailymotion ve YouTube resmi bölüm akışları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_ddizi.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_ddizi",
+          "name": "DDizi — Popüler Yerli Diziler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_ddizibox",
+      "name": "[Anthology] DDiziBox",
+      "description": "DDiziBox (ddizibox.com) yerli/yabancı dizi, film ve anime arşivi; Pilavyer 1080p HLS ve Türkçe altyazılar.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "series"
+      ],
+      "filename": "providers/anthology_ddizibox.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://ddizibox.click/apple-touch-icon.png",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true,
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "anthology_ddizibox_filmler",
+          "name": "DDiziBox — Filmler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "type": "series",
+          "id": "anthology_ddizibox_diziler",
+          "name": "DDiziBox — Diziler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "type": "series",
+          "id": "anthology_ddizibox_animeler",
+          "name": "DDiziBox — Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anthology_dizibak",
+      "name": "[Anthology] DiziBak",
+      "description": "DiziBak (dizibak.net) canlı AJAX arama ve Dean Edwards çözücülü yabancı dizi 1080p HLS arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_dizibak.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_dizibak",
+          "name": "DiziBak — Popüler Diziler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_diziboxizle",
+      "name": "[Anthology] DiziBoxİzle",
+      "description": "DiziBoxİzle (diziboxizle.com) yabancı dizi arşivi; VidMoly 1080p HLS ve Ok.ru akışları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_diziboxizle.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_diziboxizle",
+          "name": "DiziBoxİzle — Yabancı Diziler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_dizimom",
+      "name": "[Anthology] DiziMom",
+      "description": "DiziMom (ddizimom.net) ve Pilavyer Player üzerinden yabancı dizi ve film 1080p HLS akışları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_dizimom.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=ddizimom.icu&sz=128",
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_dizimom",
+          "name": "DiziMom — Popüler Diziler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_dizipod",
+      "name": "[Anthology] DiziPod",
+      "description": "DiziPod (dizipod.com ve player.dizipod.com) üzerinden yabancı dizi ve filmler için doğrudan 1080p HLS akışları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/anthology_dizipod.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=dizipod.com&sz=128",
+      "catalogs": [
+        {
+          "id": "anthology_dizipod",
+          "name": "DiziPod Popüler Diziler",
+          "type": "series"
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_diziyou",
+      "name": "[Anthology] DiziYou",
+      "description": "DiziYou (diziyou.one) üzerinden doğrudan storage HLS master akışları ve Türkçe VTT altyazıları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_diziyou.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "author": "falsisdev",
+      "version": "1.8.45",
+      "enabled": true,
+      "supportsExternalPlayer": true,
+      "id": "anthology_puhutv",
+      "name": "[Anthology] PuhuTV",
+      "description": "PuhuTV (puhutv.com) ve Doğuş DYG resmi API üzerinden yerli diziler ve filmler için 1080p HLS/MP4 akışları.",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/anthology_puhutv.js",
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=puhutv.com&sz=128",
+      "catalogs": [
+        {
+          "id": "anthology_puhutv",
+          "name": "PuhuTV Yerli Diziler & Filmler",
+          "type": "series"
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "author": "falsisdev",
+      "version": "1.8.45",
+      "enabled": true,
+      "supportsExternalPlayer": true,
+      "id": "anthology_trdiziizle",
+      "name": "[Anthology] TrDiziİzle",
+      "description": "TrDiziİzle (trdiziizle.tv/tr2) WordPress dizi arşivi ve YouTube resmi tam bölüm yedekli 1080p akışlar.",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_trdiziizle.js",
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
+      "catalogs": [
+        {
+          "id": "anthology_trdiziizle",
+          "name": "TR Dizi İzle Yerli Diziler",
+          "type": "series"
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anthology_tvdiziler",
+      "name": "[Anthology] TvDiziler",
+      "description": "TvDiziler (tvdiziler.tv) ve YouTube resmi bölüm yedekli yerli TV dizileri arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_tvdiziler.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://tvdiziler.tv/assets/v1/img/favicon.png",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_tvdiziler_series",
+          "name": "TvDiziler — Popüler Diziler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_yabancidizi",
+      "name": "[Anthology] YabancıDizi",
+      "description": "YabancıDizi (yabancidizi.news) üzerinden VidMoly Türkçe Dublaj ve Altyazılı 1080p HLS yabancı dizi arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anthology_yabancidizi.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=yabancidizi.news&sz=128",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_youtube_dizifilm",
+      "name": "[Anthology] YouTube Dizi & Film",
+      "description": "Resmi YouTube yapımcı ve TV kanalları üzerinden yerli dizilerin tam bölümleri ve klasik Türk filmleri (1080p HLS/MP4).",
+      "version": "1.8.45",
+      "author": "metemel",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "series"
+      ],
+      "filename": "providers/anthology_youtube_dizifilm.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "series",
+          "id": "anthology_youtube_diziler",
+          "name": "YouTube — Popüler Yerli Diziler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        },
+        {
+          "type": "movie",
+          "id": "anthology_youtube_filmler",
+          "name": "YouTube — Klasik & Yerli Filmler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_animecix",
+      "name": "[Anthology] AnimeciX",
+      "description": "AnimeciX (animecix.tv) ve TauVideo üzerinden Türkçe altyazılı anime dizi ve filmleri (1080p MP4).",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/anthology_animecix.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=animecix.tv&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_animecix",
+          "name": "AnimeciX — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_animeprax",
+      "name": "[Anthology] AnimePraX",
+      "description": "AnimePraX (animeprax.com) Sibnet, OK.ru, Dailymotion ve DiziWatch yedekli Türkçe anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie",
+        "anime"
+      ],
+      "filename": "providers/anthology_animeprax.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=animeprax.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_animeprax",
+          "name": "AnimePraX — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_animom",
+      "name": "[Anthology] AniMOM",
+      "description": "AniMOM (animom.org) HDPlayer, Sibnet, YourUpload ve DiziWatch yedekli Türkçe anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie",
+        "anime"
+      ],
+      "filename": "providers/anthology_animom.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_animom",
+          "name": "AniMOM — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_anizium",
+      "name": "[Anthology] Anizium",
+      "description": "Anizium (anizium.co) 4K & 1080p Türkçe Dublaj/Altyazılı anime akışları ve WebVTT altyazıları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie",
+        "anime"
+      ],
+      "filename": "providers/anthology_anizium.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/anizium.png",
+      "contentLanguage": [
+        "tr",
+        "ja"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_anizium",
+          "name": "Anizium — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream",
+        "subtitles"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_anizm",
+      "name": "[Anthology] Anizm",
+      "description": "Anizm (anizm.net) V3 AnizmPlayer, OK.ru ve Sibnet Türkçe altyazılı anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie",
+        "anime"
+      ],
+      "filename": "providers/anthology_anizm.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls"
+      ],
+      "logo": "https://cdn.anizm.net/images/logo_128x128.png",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_anizm",
+          "name": "Anizm — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_asyaanimeleri",
+      "name": "[Anthology] AsyaAnimeleri",
+      "description": "AsyaAnimeleri (asyaanimeleri.top) Sibnet, OK.ru, Mail.ru, Rumble ve VidMoly Türkçe altyazılı anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/anthology_asyaanimeleri.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_asyaanimeleri",
+          "name": "AsyaAnimeleri — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_diziwatch",
+      "name": "[Anthology] DiziWatch",
+      "description": "DiziWatch (diziwatch.org) yabancı dizi ve anime arşivi; AnizmPlayer 1080p HLS, Ok.ru MP4 ve Sibnet akışları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "series",
+        "anime"
+      ],
+      "filename": "providers/anthology_diziwatch.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=diziwatch.org&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_seicode",
+      "name": "[Anthology] SeiCode",
+      "description": "SeiCode (seicode.net / next.seicode.net) TauVideo, OK.ru, Sibnet, VidMoly ve MP4Upload Türkçe altyazılı anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie",
+        "anime"
+      ],
+      "filename": "providers/anthology_seicode.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=seicode.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_seicode",
+          "name": "SeiCode — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_sonanime",
+      "name": "[Anthology] SonAnime",
+      "description": "SonAnime (sonanime.com) üzerinden Türkçe altyazılı doğrudan 1080p-360p MP4 anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/anthology_sonanime.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=sonanime.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_sonanime",
+          "name": "SonAnime — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "manitux_hdfilmcehennemi",
+      "name": "[Manitux] !HDFilmCehennemi",
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
+      "version": "0.1.0",
+      "filename": "providers/manitux_hdfilmcehennemi.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "supportsComments": true,
+      "catalogs": [
+        {
+          "id": "new-movies",
+          "name": "Yeni Eklenen Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "new-series",
+          "name": "Yeni Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "recommended",
+          "name": "Tavsiye Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "imdb7",
+          "name": "IMDb 7+ Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "drama",
+          "name": "Dram",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "romance",
+          "name": "Romantik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "war",
+          "name": "Savaş",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "sports",
+          "name": "Spor",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime",
+          "name": "Suç",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "history",
+          "name": "Tarih",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "western",
+          "name": "Western",
+          "type": "movie",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "manitux_filmmakinesi",
+      "name": "[Manitux] !FilmMakinesi",
+      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=%size%",
+      "version": "0.1.0",
+      "filename": "providers/manitux_filmmakinesi.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "latest-movies",
+          "name": "Son Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "must-watch",
+          "name": "Ölmeden İzle",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "adventure",
+          "name": "Macera",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "romance",
+          "name": "Romantik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "documentary",
+          "name": "Belgesel",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantastik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime",
+          "name": "Polisiye Suç",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "mystery",
+          "name": "Gizem",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "latest-series",
+          "name": "Son Diziler",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "manitux_filmekseni",
+      "name": "[Manitux] !FilmEkseni",
+      "logo": "https://www.google.com/s2/favicons?domain=filmekseni.vip&sz=%size%",
+      "version": "0.1.0",
+      "filename": "providers/manitux_filmekseni.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "movies",
+          "name": "Son Eklenen Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "series",
+          "name": "Son Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "thriller",
+          "name": "Gerilim",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "top-movies",
+          "name": "Yüksek Puanlı Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "top-series",
+          "name": "Yüksek Puanlı Diziler",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "manitux_dizibal",
+      "name": "[Manitux] !DiziBal",
+      "logo": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=%size%",
+      "version": "0.1.0",
+      "filename": "providers/manitux_dizibal.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "latest-movies",
+          "name": "Yeni Eklenen Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "latest-series",
+          "name": "Yeni Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "action-movies",
+          "name": "Aksiyon Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "action-series",
+          "name": "Aksiyon Dizileri",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "manitux_diziyou",
+      "name": "[Manitux] !DiziYou",
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.one&sz=%size%",
+      "version": "0.1.0",
+      "filename": "providers/manitux_diziyou.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "family",
+          "name": "Aile",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "documentary",
+          "name": "Belgesel",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "drama",
+          "name": "Dram",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantazi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "thriller",
+          "name": "Gerilim",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "mystery",
+          "name": "Gizem",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "adventure",
+          "name": "Macera",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "political",
+          "name": "Politik",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "war",
+          "name": "Savaş",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime",
+          "name": "Suç",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "western",
+          "name": "Vahşi Batı",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "manitux_dexterpw",
+      "name": "[Manitux] !DexterPW",
+      "logo": "https://www.google.com/s2/favicons?domain=dexter.pw&sz=%size%",
+      "version": "0.1.0",
+      "filename": "providers/manitux_dexterpw.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "action-movies",
+          "name": "Aksiyon Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "adventure-movies",
+          "name": "Macera Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation-movies",
+          "name": "Animasyon Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy-movies",
+          "name": "Komedi Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime-movies",
+          "name": "Suç Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "documentary-movies",
+          "name": "Belgeseller",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "drama-movies",
+          "name": "Dram Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "family-movies",
+          "name": "Aile Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantasy-movies",
+          "name": "Fantastik Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "history-movies",
+          "name": "Tarih Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror-movies",
+          "name": "Korku Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "music-movies",
+          "name": "Müzik Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "mystery-movies",
+          "name": "Gizem Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "romance-movies",
+          "name": "Romantik Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction-movies",
+          "name": "Bilim Kurgu Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "tv-movies",
+          "name": "TV Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "thriller-movies",
+          "name": "Gerilim Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "war-movies",
+          "name": "Savaş Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "western-movies",
+          "name": "Western Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "latest-series",
+          "name": "Yeni Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "top10-series",
+          "name": "Top 10 Diziler",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "action-adventure-series",
+          "name": "Aksiyon ve Macera Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "drama-series",
+          "name": "Dram Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "comedy-series",
+          "name": "Komedi Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "top-rated-series",
+          "name": "Yüksek Puanlı Diziler",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "crime-series",
+          "name": "Suç Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "mystery-series",
+          "name": "Gizem Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "all-series",
+          "name": "Tüm Diziler",
+          "type": "series",
+          "supportsPagination": false
+        }
+      ]
+    },
+    {
+      "id": "manitux_dizibox",
+      "name": "[Manitux] !DiziBox",
+      "logo": "https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=%size%",
+      "version": "0.1.0",
+      "filename": "providers/manitux_dizibox.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": false,
+      "supportsComments": true,
+      "catalogs": [
+        {
+          "id": "aile",
+          "name": "Aile",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "aksiyon",
+          "name": "Aksiyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "animasyon",
+          "name": "Animasyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "belgesel",
+          "name": "Belgesel",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "bilimkurgu",
+          "name": "Bilimkurgu",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "biyografi",
+          "name": "Biyografi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "dram",
+          "name": "Dram",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantastik",
+          "name": "Fantastik",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "gerilim",
+          "name": "Gerilim",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "gizem",
+          "name": "Gizem",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "komedi",
+          "name": "Komedi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "korku",
+          "name": "Korku",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "macera",
+          "name": "Macera",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "romantik",
+          "name": "Romantik",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "savas",
+          "name": "Savaş",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "suc",
+          "name": "Suç",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "tarih",
+          "name": "Tarih",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "western",
+          "name": "Western",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "cvnflix_dizipal",
+      "name": "[CVNFlix] Dizipal",
+      "description": "Yerli ve yabancı dizi ve filmler",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cvnflix_dizipal.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_dizipal-alternatif",
+      "name": "[CVNFlix] Dizipal Alternatif",
+      "description": "Dizipal ikinci adresi, dizi ve filmler",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cvnflix_dizipal-alternatif.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_dizipalhub",
+      "name": "[CVNFlix] DiziPalHub",
+      "description": "DiziPal Orjinal yabancı dizi arşivi",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_dizipalhub.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_hdfilmcehennemi",
+      "name": "[CVNFlix] HDFilmCehennemi",
+      "description": "Film ve dizi arşivi",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cvnflix_hdfilmcehennemi.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_filmmakinesi",
+      "name": "[CVNFlix] FilmMakinesi",
+      "description": "Film ve dizi arşivi",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cvnflix_filmmakinesi.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_dizilla",
+      "name": "[CVNFlix] Dizilla",
+      "description": "Yabancı diziler ve sezonluk seriler",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_dizilla.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_webteizle",
+      "name": "[CVNFlix] WebteIzle",
+      "description": "Türkçe altyazılı ve dublajlı filmler",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/cvnflix_webteizle.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_dizibox",
+      "name": "[CVNFlix] DiziBox",
+      "description": "Yabancı dizi arşivi",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_dizibox.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_dizisol",
+      "name": "[CVNFlix] Dizisol",
+      "description": "Film ve dizi arşivi",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cvnflix_dizisol.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_ddizi",
+      "name": "[CVNFlix] DDizi",
+      "description": "Geniş arşivli dizi, film ve anime",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cvnflix_ddizi.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_diziyou",
+      "name": "[CVNFlix] DiziYou",
+      "description": "Türkçe dublaj ve altyazılı yabancı diziler",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_diziyou.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_dizibol",
+      "name": "[CVNFlix] DiziBol",
+      "description": "Yabancı dizi arşivi",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_dizibol.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_dizigom",
+      "name": "[CVNFlix] Dizigom",
+      "description": "Yabancı ve Asya dizileri",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_dizigom.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_dizipod",
+      "name": "[CVNFlix] Dizipod",
+      "description": "Yabancı ve Asya dizileri ile filmler",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cvnflix_dizipod.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_trdiziizle",
+      "name": "[CVNFlix] TrDiziİzle",
+      "description": "Yerli diziler ve Türkçe yayınlar",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_trdiziizle.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_dizikorea",
+      "name": "[CVNFlix] DiziKorea",
+      "description": "Türkçe altyazılı Kore dizi ve filmleri",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cvnflix_dizikorea.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_diziasia",
+      "name": "[CVNFlix] DiziAsia",
+      "description": "Asya, Çin ve Tayland dizileri",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_diziasia.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_asyawatch",
+      "name": "[CVNFlix] AsyaWatch",
+      "description": "Türkçe altyazılı ve dublajlı Asya içerikleri",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cvnflix_asyawatch.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_webdramaturkey",
+      "name": "[CVNFlix] WebDramaTurkey",
+      "description": "Çin ve Kore dizi ve filmleri, donghua",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cvnflix_webdramaturkey.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_asyaanimeleri",
+      "name": "[CVNFlix] AsyaAnimeleri",
+      "description": "Türkçe altyazılı Çin ve Asya animeleri",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_asyaanimeleri.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_animexe",
+      "name": "[CVNFlix] Animexe",
+      "description": "Türkçe altyazılı Japon animeleri",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_animexe.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_anizm",
+      "name": "[CVNFlix] Anizm",
+      "description": "Türkçe altyazılı anime arşivi",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cvnflix_anizm.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_hdfilmizlebest",
+      "name": "[CVNFlix] HDFilmizleBest",
+      "description": "Türkçe dublaj ve altyazılı filmler",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/cvnflix_hdfilmizlebest.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cvnflix_powersinema",
+      "name": "[CVNFlix] PowerSinema",
+      "description": "IMDb kimlikli Türkçe film listesi",
+      "version": "1.0.16",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/cvnflix_powersinema.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
