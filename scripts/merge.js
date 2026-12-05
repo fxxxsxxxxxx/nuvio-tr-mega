@@ -158,12 +158,34 @@ async function main() {
   const globalItems = collected.filter(i => i.meta.lang === 'global');
   const animeItems = collected.filter(i => isAnimeScraper(i.scraper));
 
-await Promise.all([
-  fs.writeFile(path.join(ROOT, 'manifest.json'), JSON.stringify(buildManifest('nuvio_tr_mega', 'NuvioTR Mega (Tümü)', 'Türkçe ve Global kaynaklar', collected), null, 2)),
-  fs.writeFile(path.join(ROOT, 'manifest-tr.json'), JSON.stringify(buildManifest('nuvio_tr_only', 'NuvioTR (Sadece Türkçe)', 'Türkçe içerik sağlayıcıları', trItems), null, 2)),
-  fs.writeFile(path.join(ROOT, 'manifest-global.json'), JSON.stringify(buildManifest('nuvio_tr_global', 'NuvioTR Global (4K/HD)', 'Global 4K ve HD sağlayıcılar', globalItems), null, 2)),
-  fs.writeFile(path.join(ROOT, 'manifest-anime.json'), JSON.stringify(buildManifest('nuvio_tr_anime', 'NuvioTR Anime', 'Anime sağlayıcıları', animeItems), null, 2))
-]);
+  // NuvioTR depo eklerken adresin TAM OLARAK ".../manifest.json" ile bitmesini istiyor
+  // (manifest-tr.json, tr-manifest.json gibi adlar "unrecognized format" veriyor).
+  // Bu yüzden her paket kendi klasöründe "manifest.json" adıyla duruyor.
+  // Eklenti dosyaları ("providers/x.js") manifestin yanına göre çözüldüğü için
+  // alt paketlerin her biri kendi providers/ kopyasını taşır; manifestteki
+  // filename değerleri böylece hiç değişmeden çalışır.
+  const writeBundle = async (dirName, manifest) => {
+    const base = dirName ? path.join(ROOT, dirName) : ROOT;
+    if (dirName) {
+      await fs.rm(base, { recursive: true, force: true });
+      await fs.mkdir(path.join(base, 'providers'), { recursive: true });
+      for (const sc of manifest.scrapers) {
+        await fs.copyFile(path.join(ROOT, sc.filename), path.join(base, sc.filename));
+      }
+    }
+    await fs.writeFile(path.join(base, 'manifest.json'), JSON.stringify(manifest, null, 2));
+  };
+
+  await writeBundle('', buildManifest('nuvio_tr_mega', 'NuvioTR Mega (Tümü)', 'Türkçe ve Global kaynaklar', collected));
+  await writeBundle('tr', buildManifest('nuvio_tr_only', 'NuvioTR (Sadece Türkçe)', 'Türkçe içerik sağlayıcıları', trItems));
+  await writeBundle('global', buildManifest('nuvio_tr_global', 'NuvioTR Global (4K/HD)', 'Global 4K ve HD sağlayıcılar', globalItems));
+  await writeBundle('anime', buildManifest('nuvio_tr_anime', 'NuvioTR Anime', 'Anime sağlayıcıları', animeItems));
+
+  // Eski adlı, uygulamanın okuyamadığı dosyaları temizle
+  for (const old of ['manifest-tr.json', 'manifest-global.json', 'manifest-anime.json',
+                     'tr-manifest.json', 'global-manifest.json', 'anime-manifest.json']) {
+    await fs.rm(path.join(ROOT, old), { force: true });
+  }
 
   // Artık hiçbir manifestte olmayan eski provider dosyalarını sil
   const keep = new Set(collected.map(i => path.basename(i.scraper.filename)));
