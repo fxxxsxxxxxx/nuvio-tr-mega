@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NuvioTR Mega — Otomatik Manifest & Canlı TV</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NuvioTR Mega — Otomatik Manifest &amp; Canlı TV</title>
   <style>
     :root {
       --bg: #0b0f19;
@@ -36,6 +36,11 @@
       color: var(--green);
       font-size: 0.8rem;
       font-weight: 600;
+    }
+    .section-title {
+      font-size: 1.15rem;
+      margin: 2rem 0 0.85rem;
+      color: var(--text);
     }
     .grid {
       display: grid;
@@ -110,27 +115,31 @@
   <div class="container">
     <header>
       <h1>NuvioTR Mega</h1>
-      <p>Her gün TSİ 06:00'da otomatik güncellenen Türkçe &amp; Global Nuvio manifestleri ve Canlı TV listesi</p>
-      <div class="badge" id="last-updated">Son güncelleme yükleniyor...</div>
+      <p>Her gün TSİ 06:00'da otomatik güncellenen Türkçe &amp; Global Nuvio manifestleri, katalog addonları ve Canlı TV listesi</p>
+      <div class="badge" id="last-updated">Güncel Sürüm yükleniyor...</div>
     </header>
 
     <section class="hero">
       <h2>Hepsini tek seferde yüklemek için</h2>
-      <p>Tüm Türkçe ve global kaynaklar tek pakette. Aşağıdaki linki kopyala ve Nuvio'ya ekle.</p>
-      <code class="url" id="hero-url"></code>
-      <button class="btn" id="hero-btn">Mega Paket Linkini Kopyala</button>
+      <p>Tüm Türkçe ve global kaynaklar tek pakette. Aşağıdaki linki kopyala ve Nuvio'da <b>Depo ekle</b> kısmına yapıştır.</p>
+      <code class="url" id="hero-url">https://raw.githubusercontent.com/fxxxsxxxxxx/nuvio-tr-mega/main/manifest.json</code>
+      <button class="btn" id="hero-btn" data-url="https://raw.githubusercontent.com/fxxxsxxxxxx/nuvio-tr-mega/main/manifest.json">Mega Paket Linkini Kopyala</button>
       <ol>
-        <li>Nuvio &rarr; Ayarlar &rarr; Uzantılar (Plugins) bölümünü aç.</li>
-        <li>"Depo ekle" kutusuna linki yapıştır ve <b>Ekle</b>'ye bas.</li>
-        <li>Yüklenmesi birkaç dakika sürebilir, uygulamayı kapatma.</li>
-        <li>Cihazın yavaşsa aşağıdaki küçük paketlerden birini seç.</li>
+        <li>Scraper depoları için: Nuvio → Ayarlar → Uzantılar / Depolar → <b>Depo ekle</b>.</li>
+        <li>Katalog, koleksiyon ve Canlı TV addonları için: Nuvio → Ayarlar → İçerik ve Keşif → <b>Eklentiler</b>.</li>
+        <li>Katalog satırlarının ana sayfada görünmesi için: Nuvio → Ayarlar → <b>Düzen</b> menüsünden katalogları aç.</li>
+        <li>M3U8 Canlı TV listesi için: IPTV/M3U destekleyen oynatıcı veya eklenti alanını kullan.</li>
       </ol>
     </section>
 
+    <h2 class="section-title">Scraper Depoları &amp; Canlı TV M3U</h2>
     <div class="grid" id="cards"></div>
 
+    <h2 class="section-title">Katalog, Koleksiyon &amp; Canlı TV Addonları (Eklentiler Menüsü)</h2>
+    <div class="grid" id="addon-cards"></div>
+
     <footer>
-      Nuvio &rarr; Settings &rarr; Plugins / Scrapers &rarr; Add Repository bölümüne kopyaladığın linki yapıştır.
+      Scraper depoları → Depo ekle | Katalog &amp; Canlı TV manifestleri → Eklentiler (Stremio Addon)
     </footer>
   </div>
 
@@ -164,19 +173,41 @@
       },
       {
         title: "Canlı TV (M3U8)",
-        desc: "Günlük sağlık kontrolünden geçen aktif Türkçe TV kanalları. Bu bir oynatma listesidir (M3U), Nuvio'nun 'Depo ekle' kutusuna değil, M3U/IPTV destekleyen yere eklenir.",
+        desc: "Günlük sağlık kontrolünden geçen aktif Türkçe TV kanalları. Bu bir M3U oynatma listesidir; IPTV/M3U destekleyen yere eklenir.",
         file: "live-tr.m3u",
         type: "m3u"
+      }
+    ];
+
+    const ADDONS = [
+      {
+        title: "Cinemeta Katalog & Bölüm Meta",
+        desc: "Film ve dizi katalogları ile sezon/bölüm meta verileri için temel Stremio katalog addonu.",
+        url: "https://v3-cinemeta.strem.io/manifest.json",
+        meta: "Katalog & Meta Addon"
+      },
+      {
+        title: "AIOMetadata Katalog & Koleksiyon",
+        desc: "Katalog satırları, afişler, puanlar ve meta detayları için yapılandırılabilir katalog addonu.",
+        url: "https://aiometadata.elfhosted.com/manifest.json",
+        meta: "Katalog & Meta Addon"
+      },
+      {
+        title: "TMDB Collections (Koleksiyonlar)",
+        desc: "Film koleksiyonlarını katalog satırları halinde keşfetmek için Stremio katalog addonu.",
+        url: "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
+        meta: "Koleksiyon Katalog Addon"
       },
       {
         title: "Anthology Canlı TV Addon",
-        desc: "Stremio/Nuvio Addon bölümünden eklenen 388 kanallı afişli Canlı TV kataloğu.",
+        desc: "Eklentiler (Addons) bölümünden eklenen afişli Canlı TV kataloğu.",
         url: "https://falsisdev.github.io/anthology/stremio/manifest.json",
-        type: "external"
+        meta: "Canlı TV Stremio Addon"
       }
     ];
 
     const container = document.getElementById("cards");
+    const addonContainer = document.getElementById("addon-cards");
 
     ITEMS.forEach((item, idx) => {
       const fullUrl = item.url || (BASE + item.file);
@@ -213,12 +244,24 @@
             metaEl.textContent = `${count} aktif kanal`;
           })
           .catch(() => { metaEl.textContent = "Hazır"; });
-      } else {
-        metaEl.textContent = "Harici Stremio Addon";
       }
     });
 
-    // Üstteki "Hepsini yükle" kutusu: Mega Paket linki
+    ADDONS.forEach((addon) => {
+      const card = document.createElement("div");
+      card.className = "card";
+      card.innerHTML = `
+        <div>
+          <h2>${addon.title}</h2>
+          <p>${addon.desc}</p>
+          <div class="meta">${addon.meta}</div>
+          <code class="url">${addon.url}</code>
+        </div>
+        <button class="btn" data-url="${addon.url}">Linki Kopyala</button>
+      `;
+      addonContainer.appendChild(card);
+    });
+
     const MEGA_URL = BASE + "manifest.json";
     document.getElementById("hero-url").textContent = MEGA_URL;
     document.getElementById("hero-btn").dataset.url = MEGA_URL;
