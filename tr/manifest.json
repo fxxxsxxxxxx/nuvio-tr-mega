@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_only",
   "name": "NuvioTR (Sadece Türkçe)",
-  "version": "2026.12.05",
+  "version": "2026.12.06",
   "description": "Türkçe içerik sağlayıcıları",
   "scrapers": [
     {

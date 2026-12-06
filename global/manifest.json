@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_global",
   "name": "NuvioTR Global (4K/HD)",
-  "version": "2026.12.05",
+  "version": "2026.12.06",
   "description": "Global 4K ve HD sağlayıcılar",
   "scrapers": [
     {

@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_anime",
   "name": "NuvioTR Anime",
-  "version": "2026.12.05",
+  "version": "2026.12.06",
   "description": "Anime sağlayıcıları",
   "scrapers": [
     {
