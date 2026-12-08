@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_mega",
   "name": "NuvioTR Mega (Tümü)",
-  "version": "2026.12.07",
+  "version": "2026.12.08",
   "description": "Türkçe ve Global kaynaklar",
   "scrapers": [
     {
