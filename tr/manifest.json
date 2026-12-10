@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_only",
   "name": "NuvioTR (Sadece Türkçe)",
-  "version": "2026.12.09",
+  "version": "2026.12.10",
   "description": "Türkçe içerik sağlayıcıları",
   "scrapers": [
     {
@@ -2056,7 +2056,7 @@
       "id": "cvnflix_dizipal",
       "name": "[CVNFlix] Dizipal",
       "description": "Yerli ve yabancı dizi ve filmler",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2080,7 +2080,7 @@
       "id": "cvnflix_dizipal-alternatif",
       "name": "[CVNFlix] Dizipal Alternatif",
       "description": "Dizipal ikinci adresi, dizi ve filmler",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2104,7 +2104,7 @@
       "id": "cvnflix_dizipalhub",
       "name": "[CVNFlix] DiziPalHub",
       "description": "DiziPal Orjinal yabancı dizi arşivi",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2127,7 +2127,7 @@
       "id": "cvnflix_hdfilmcehennemi",
       "name": "[CVNFlix] HDFilmCehennemi",
       "description": "Film ve dizi arşivi",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2151,7 +2151,7 @@
       "id": "cvnflix_filmmakinesi",
       "name": "[CVNFlix] FilmMakinesi",
       "description": "Film ve dizi arşivi",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2175,7 +2175,7 @@
       "id": "cvnflix_dizilla",
       "name": "[CVNFlix] Dizilla",
       "description": "Yabancı diziler ve sezonluk seriler",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2198,7 +2198,7 @@
       "id": "cvnflix_webteizle",
       "name": "[CVNFlix] WebteIzle",
       "description": "Türkçe altyazılı ve dublajlı filmler",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie"
@@ -2221,7 +2221,7 @@
       "id": "cvnflix_dizibox",
       "name": "[CVNFlix] DiziBox",
       "description": "Yabancı dizi arşivi",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2244,7 +2244,7 @@
       "id": "cvnflix_dizisol",
       "name": "[CVNFlix] Dizisol",
       "description": "Film ve dizi arşivi",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2268,7 +2268,7 @@
       "id": "cvnflix_ddizi",
       "name": "[CVNFlix] DDizi",
       "description": "Geniş arşivli dizi, film ve anime",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2292,7 +2292,7 @@
       "id": "cvnflix_diziyou",
       "name": "[CVNFlix] DiziYou",
       "description": "Türkçe dublaj ve altyazılı yabancı diziler",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2315,7 +2315,7 @@
       "id": "cvnflix_dizibol",
       "name": "[CVNFlix] DiziBol",
       "description": "Yabancı dizi arşivi",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2338,7 +2338,7 @@
       "id": "cvnflix_dizigom",
       "name": "[CVNFlix] Dizigom",
       "description": "Yabancı ve Asya dizileri",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2361,7 +2361,7 @@
       "id": "cvnflix_dizipod",
       "name": "[CVNFlix] Dizipod",
       "description": "Yabancı ve Asya dizileri ile filmler",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2385,7 +2385,7 @@
       "id": "cvnflix_trdiziizle",
       "name": "[CVNFlix] TrDiziİzle",
       "description": "Yerli diziler ve Türkçe yayınlar",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2408,7 +2408,7 @@
       "id": "cvnflix_dizikorea",
       "name": "[CVNFlix] DiziKorea",
       "description": "Türkçe altyazılı Kore dizi ve filmleri",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2432,7 +2432,7 @@
       "id": "cvnflix_diziasia",
       "name": "[CVNFlix] DiziAsia",
       "description": "Asya, Çin ve Tayland dizileri",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2455,7 +2455,7 @@
       "id": "cvnflix_asyawatch",
       "name": "[CVNFlix] AsyaWatch",
       "description": "Türkçe altyazılı ve dublajlı Asya içerikleri",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2479,7 +2479,7 @@
       "id": "cvnflix_webdramaturkey",
       "name": "[CVNFlix] WebDramaTurkey",
       "description": "Çin ve Kore dizi ve filmleri, donghua",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2503,7 +2503,7 @@
       "id": "cvnflix_asyaanimeleri",
       "name": "[CVNFlix] AsyaAnimeleri",
       "description": "Türkçe altyazılı Çin ve Asya animeleri",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2526,7 +2526,7 @@
       "id": "cvnflix_animexe",
       "name": "[CVNFlix] Animexe",
       "description": "Türkçe altyazılı Japon animeleri",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2549,7 +2549,7 @@
       "id": "cvnflix_anizm",
       "name": "[CVNFlix] Anizm",
       "description": "Türkçe altyazılı anime arşivi",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2572,7 +2572,7 @@
       "id": "cvnflix_hdfilmizlebest",
       "name": "[CVNFlix] HDFilmizleBest",
       "description": "Türkçe dublaj ve altyazılı filmler",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie"
@@ -2595,7 +2595,7 @@
       "id": "cvnflix_powersinema",
       "name": "[CVNFlix] PowerSinema",
       "description": "IMDb kimlikli Türkçe film listesi",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie"

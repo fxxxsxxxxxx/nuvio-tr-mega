@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_global",
   "name": "NuvioTR Global (4K/HD)",
-  "version": "2026.12.09",
+  "version": "2026.12.10",
   "description": "Global 4K ve HD sağlayıcılar",
   "scrapers": [
     {
@@ -194,27 +194,6 @@
         "tv"
       ],
       "supportsExternalPlayer": true
-    },
-    {
-      "id": "nuvio_anicine_anicine",
-      "name": "[nuvio-anicine] AniCine",
-      "description": "Movies, TV and anime from the embed hosts behind anicine.sbs (HLS up to 1080p, multi-audio, anime by MAL id). No cookie or setup needed.",
-      "version": "1.0.0",
-      "author": "local",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_anicine_anicine.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "en"
-      ],
-      "hasSettings": true
     },
     {
       "id": "nuvio_jjj_allanime",

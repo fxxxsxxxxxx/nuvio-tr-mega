@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_anime",
   "name": "NuvioTR Anime",
-  "version": "2026.12.09",
+  "version": "2026.12.10",
   "description": "Anime sağlayıcıları",
   "scrapers": [
     {
@@ -455,7 +455,7 @@
       "id": "cvnflix_ddizi",
       "name": "[CVNFlix] DDizi",
       "description": "Geniş arşivli dizi, film ve anime",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -479,7 +479,7 @@
       "id": "cvnflix_asyaanimeleri",
       "name": "[CVNFlix] AsyaAnimeleri",
       "description": "Türkçe altyazılı Çin ve Asya animeleri",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -502,7 +502,7 @@
       "id": "cvnflix_animexe",
       "name": "[CVNFlix] Animexe",
       "description": "Türkçe altyazılı Japon animeleri",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -525,7 +525,7 @@
       "id": "cvnflix_anizm",
       "name": "[CVNFlix] Anizm",
       "description": "Türkçe altyazılı anime arşivi",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -1865,27 +1865,6 @@
         "mp4",
         "mkv"
       ]
-    },
-    {
-      "id": "nuvio_anicine_anicine",
-      "name": "[nuvio-anicine] AniCine",
-      "description": "Movies, TV and anime from the embed hosts behind anicine.sbs (HLS up to 1080p, multi-audio, anime by MAL id). No cookie or setup needed.",
-      "version": "1.0.0",
-      "author": "local",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_anicine_anicine.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "en"
-      ],
-      "hasSettings": true
     },
     {
       "id": "nuvio_jjj_allanime",
