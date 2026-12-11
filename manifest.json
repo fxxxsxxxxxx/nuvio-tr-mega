@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_mega",
   "name": "NuvioTR Mega (Tümü)",
-  "version": "2026.12.10",
+  "version": "2026.12.11",
   "description": "Türkçe ve Global kaynaklar",
   "scrapers": [
     {
@@ -2612,29 +2612,6 @@
       ],
       "limited": false,
       "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "nuviotrlns_nuviotrlns-video",
-      "name": "[NuvioTRlns] NuvioTRlns",
-      "description": "İzinli kaynaklardan Türkçe dublajlı veya Türkçe altyazılı video.",
-      "version": "0.1.0",
-      "author": "lonesnkh",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuviotrlns_nuviotrlns-video.js",
-      "enabled": true,
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8",
-        "mpd"
-      ],
       "supportsExternalPlayer": true
     },
     {
@@ -10423,7 +10400,7 @@
       "id": "direct_streams_flystream",
       "name": "[direct-streams-providers] FlyStream",
       "description": "flystream.net sources (JSON /api/streams) - direct HLS up to 4K HEVC",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "Anh Pham",
       "supportedTypes": [
         "movie",

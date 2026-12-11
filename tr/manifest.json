@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_only",
   "name": "NuvioTR (Sadece Türkçe)",
-  "version": "2026.12.10",
+  "version": "2026.12.11",
   "description": "Türkçe içerik sağlayıcıları",
   "scrapers": [
     {
@@ -2612,29 +2612,6 @@
       ],
       "limited": false,
       "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "nuviotrlns_nuviotrlns-video",
-      "name": "[NuvioTRlns] NuvioTRlns",
-      "description": "İzinli kaynaklardan Türkçe dublajlı veya Türkçe altyazılı video.",
-      "version": "0.1.0",
-      "author": "lonesnkh",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuviotrlns_nuviotrlns-video.js",
-      "enabled": true,
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8",
-        "mpd"
-      ],
       "supportsExternalPlayer": true
     },
     {

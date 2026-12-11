@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_global",
   "name": "NuvioTR Global (4K/HD)",
-  "version": "2026.12.10",
+  "version": "2026.12.11",
   "description": "Global 4K ve HD sağlayıcılar",
   "scrapers": [
     {
@@ -61,7 +61,7 @@
       "id": "direct_streams_flystream",
       "name": "[direct-streams-providers] FlyStream",
       "description": "flystream.net sources (JSON /api/streams) - direct HLS up to 4K HEVC",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "Anh Pham",
       "supportedTypes": [
         "movie",
