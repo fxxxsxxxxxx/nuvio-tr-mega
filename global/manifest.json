@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_global",
   "name": "NuvioTR Global (4K/HD)",
-  "version": "2026.12.11",
+  "version": "2026.12.12",
   "description": "Global 4K ve HD sağlayıcılar",
   "scrapers": [
     {
@@ -172,7 +172,7 @@
     {
       "id": "nuvio_plugin_db-server",
       "name": "[Nuvio-Plugin] DB-Server",
-      "version": "1.0.2",
+      "version": "1.0.8",
       "filename": "providers/nuvio_plugin_db-server.js",
       "description": "Direct Dropbox links — fastest start, served through Cloudflare",
       "enabled": true,
@@ -185,7 +185,7 @@
     {
       "id": "nuvio_plugin_cf-server",
       "name": "[Nuvio-Plugin] CF-Server",
-      "version": "1.0.2",
+      "version": "1.0.8",
       "filename": "providers/nuvio_plugin_cf-server.js",
       "description": "Cloudflare proxy — stable URLs with seek support",
       "enabled": true,

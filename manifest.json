@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_mega",
   "name": "NuvioTR Mega (Tümü)",
-  "version": "2026.12.11",
+  "version": "2026.12.12",
   "description": "Türkçe ve Global kaynaklar",
   "scrapers": [
     {
@@ -5065,19 +5065,6 @@
       "enabled": true
     },
     {
-      "id": "trhub_nuvio_ma_izlelan-garling",
-      "name": "[trhub-nuvio-manifest] Garling",
-      "description": "Film • Dizi",
-      "version": "1.14.644",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_izlelan-garling.js",
-      "enabled": true
-    },
-    {
       "id": "trhub_nuvio_ma_izlelan-shanks",
       "name": "[trhub-nuvio-manifest] Shanks",
       "description": "Film • Dizi",
@@ -5244,19 +5231,6 @@
       "enabled": true
     },
     {
-      "id": "trhub_nuvio_ma_izlelan-toki",
-      "name": "[trhub-nuvio-manifest] Toki",
-      "description": "Film • Dizi",
-      "version": "1.14.644",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_izlelan-toki.js",
-      "enabled": true
-    },
-    {
       "id": "trhub_nuvio_ma_izlelan-fujitora",
       "name": "[trhub-nuvio-manifest] Fujitora",
       "description": "Anime",
@@ -5358,19 +5332,6 @@
         "tv"
       ],
       "filename": "providers/trhub_nuvio_ma_izlelan-ace.js",
-      "enabled": true
-    },
-    {
-      "id": "trhub_nuvio_ma_izlelan-hiriluk",
-      "name": "[trhub-nuvio-manifest] Hiriluk",
-      "description": "Film • Dizi",
-      "version": "1.14.644",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_izlelan-hiriluk.js",
       "enabled": true
     },
     {
@@ -10511,7 +10472,7 @@
     {
       "id": "nuvio_plugin_db-server",
       "name": "[Nuvio-Plugin] DB-Server",
-      "version": "1.0.2",
+      "version": "1.0.8",
       "filename": "providers/nuvio_plugin_db-server.js",
       "description": "Direct Dropbox links — fastest start, served through Cloudflare",
       "enabled": true,
@@ -10524,7 +10485,7 @@
     {
       "id": "nuvio_plugin_cf-server",
       "name": "[Nuvio-Plugin] CF-Server",
-      "version": "1.0.2",
+      "version": "1.0.8",
       "filename": "providers/nuvio_plugin_cf-server.js",
       "description": "Cloudflare proxy — stable URLs with seek support",
       "enabled": true,

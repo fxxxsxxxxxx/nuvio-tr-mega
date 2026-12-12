@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_only",
   "name": "NuvioTR (Sadece Türkçe)",
-  "version": "2026.12.11",
+  "version": "2026.12.12",
   "description": "Türkçe içerik sağlayıcıları",
   "scrapers": [
     {
@@ -5065,19 +5065,6 @@
       "enabled": true
     },
     {
-      "id": "trhub_nuvio_ma_izlelan-garling",
-      "name": "[trhub-nuvio-manifest] Garling",
-      "description": "Film • Dizi",
-      "version": "1.14.644",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_izlelan-garling.js",
-      "enabled": true
-    },
-    {
       "id": "trhub_nuvio_ma_izlelan-shanks",
       "name": "[trhub-nuvio-manifest] Shanks",
       "description": "Film • Dizi",
@@ -5244,19 +5231,6 @@
       "enabled": true
     },
     {
-      "id": "trhub_nuvio_ma_izlelan-toki",
-      "name": "[trhub-nuvio-manifest] Toki",
-      "description": "Film • Dizi",
-      "version": "1.14.644",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_izlelan-toki.js",
-      "enabled": true
-    },
-    {
       "id": "trhub_nuvio_ma_izlelan-fujitora",
       "name": "[trhub-nuvio-manifest] Fujitora",
       "description": "Anime",
@@ -5358,19 +5332,6 @@
         "tv"
       ],
       "filename": "providers/trhub_nuvio_ma_izlelan-ace.js",
-      "enabled": true
-    },
-    {
-      "id": "trhub_nuvio_ma_izlelan-hiriluk",
-      "name": "[trhub-nuvio-manifest] Hiriluk",
-      "description": "Film • Dizi",
-      "version": "1.14.644",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_izlelan-hiriluk.js",
       "enabled": true
     },
     {
