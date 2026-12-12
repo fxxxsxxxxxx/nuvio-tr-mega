@@ -1525,6 +1525,251 @@
       "contentLanguage": [
         "en"
       ]
+    },
+    {
+      "id": "doom_plug_4khdhub",
+      "name": "[Doom-plug] 4KHDHub",
+      "description": "4KHDHub direct links",
+      "version": "1.0.6",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_4khdhub.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/DZpW6Xfb/4khdhub.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "doom_plug_4khdhubtv",
+      "name": "[Doom-plug] 4khdhub-tv",
+      "description": "4KHDHub TV direct links",
+      "version": "1.0.6",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_4khdhubtv.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/DZpW6Xfb/4khdhub.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "doom_plug_4khdhub_yoruix",
+      "name": "[Doom-plug] 4KHDHub Yoruix",
+      "description": "Alternate 4KHDHub implementation synced from yoruix/nuvio-providers",
+      "version": "1.0.2",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_4khdhub_yoruix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/DZpW6Xfb/4khdhub.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "doom_plug_hdhub4u",
+      "name": "[Doom-plug] HDHub4u",
+      "description": "Direct links from HDHub4u with high-speed download support",
+      "version": "1.0.4",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_hdhub4u.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/mryRTf0R/hdhub4u.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "doom_plug_hdhub4u_murph",
+      "name": "[Doom-plug] HDHub4u Murph",
+      "description": "Wrapper for HDHub4u results exposed by Murph's Streams",
+      "version": "1.0.4",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_hdhub4u_murph.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/mryRTf0R/hdhub4u.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "doom_plug_hindmoviez",
+      "name": "[Doom-plug] HindMoviez",
+      "description": "HindMoviez - Hindi and English Movies and Series",
+      "version": "1.0.2",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_hindmoviez.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/5t55Csm4/hindmoviez.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "doom_plug_movieblast",
+      "name": "[Doom-plug] MovieBlast",
+      "description": "MovieBlast - Hindi, Tamil, Telugu and English Movies/Series with multi-quality streams",
+      "version": "1.0.1",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_movieblast.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/qqkLSyhN/movieblast.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "doom_plug_4khdhub_murph",
+      "name": "[Doom-plug] 4KHDHub Murph",
+      "description": "Wrapper for 4KHDHub results exposed by Murph's Streams",
+      "version": "1.0.3",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_4khdhub_murph.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/DZpW6Xfb/4khdhub.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "doom_plug_moviebox",
+      "name": "[Doom-plug] MovieBox",
+      "description": "MovieBox - Worker-backed direct streams for movies and TV",
+      "version": "1.0.2",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_moviebox.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/qqw7ZW0J/moviebox.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "doom_plug_moviesdrive",
+      "name": "[Doom-plug] MoviesDrive",
+      "description": "MoviesDrive - Movies and TV shows with multiple streaming servers",
+      "version": "1.0.3",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_moviesdrive.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/bwDbhq9q/moviesdrive.png",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "doom_plug_streamflix",
+      "name": "[Doom-plug] Streamflix",
+      "description": "Direct links via StreamFlix in Hindi",
+      "version": "1.0.3",
+      "author": "ummarm",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/doom_plug_streamflix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/4yVjQjpH/streamflix.png",
+      "contentLanguage": [
+        "en"
+      ]
     }
   ]
 }

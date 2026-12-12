@@ -129,6 +129,13 @@
       "lang": "global",
       "priority": 3,
       "url": "https://raw.githubusercontent.com/ahmedelkassrawy/nuvio-providers/main/manifest.json"
+    },
+    {
+      "prefix": "doom_plug",
+      "label": "Doom-plug",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/ummarm/Doom-plug/main/manifest.json"
     }
   ],
   "stremioAddons": [
