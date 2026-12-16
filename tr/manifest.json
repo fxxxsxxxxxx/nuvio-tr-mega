@@ -5090,6 +5090,19 @@
       "enabled": true
     },
     {
+      "id": "trhub_nuvio_ma_izlelan-katakuri",
+      "name": "[trhub-nuvio-manifest] Katakuri",
+      "description": "Film • Dizi",
+      "version": "1.14.644",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/trhub_nuvio_ma_izlelan-katakuri.js",
+      "enabled": true
+    },
+    {
       "id": "trhub_nuvio_ma_izlelan-mihawk",
       "name": "[trhub-nuvio-manifest] Mihawk",
       "description": "Film • Dizi",
