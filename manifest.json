@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_mega",
   "name": "NuvioTR Mega (Tümü)",
-  "version": "2026.12.15",
+  "version": "2026.12.16",
   "description": "Türkçe ve Global kaynaklar",
   "scrapers": [
     {
@@ -5087,19 +5087,6 @@
         "tv"
       ],
       "filename": "providers/trhub_nuvio_ma_izlelan-sengoku.js",
-      "enabled": true
-    },
-    {
-      "id": "trhub_nuvio_ma_izlelan-katakuri",
-      "name": "[trhub-nuvio-manifest] Katakuri",
-      "description": "Film • Dizi",
-      "version": "1.14.644",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_izlelan-katakuri.js",
       "enabled": true
     },
     {
@@ -10424,49 +10411,6 @@
       "formats": [
         "mp4",
         "mkv"
-      ]
-    },
-    {
-      "id": "nuvio_scrapers_hydrahd",
-      "name": "[nuvio-scrapers] HydraHD",
-      "description": "hydrahd movies and series. resolves the live domain from hydrahd.info, pulls the server list from the site ajax layer, and resolves embeds to direct m3u8/mp4 links.",
-      "version": "1.0.0",
-      "author": "b0dr7",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_scrapers_hydrahd.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=hydrahd.gd&sz=128",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_scrapers_laroza",
-      "name": "[nuvio-scrapers] Laroza",
-      "description": "laroza movies and series (arabic subtitles/dubs). follows the laroza.to redirect to the current live domain, searches by title, and resolves the packed player to a direct m3u8/mp4 link.",
-      "version": "1.0.0",
-      "author": "b0dr7",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_scrapers_laroza.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=laroza.to&sz=128",
-      "contentLanguage": [
-        "ar",
-        "en"
       ]
     },
     {
