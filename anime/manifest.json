@@ -1819,6 +1819,537 @@
       "hasSettings": true
     },
     {
+      "id": "nuvio_tr_mega_kaido",
+      "name": "[nuvio-tr-mega] Kaido",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_kaido.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_fujitora",
+      "name": "[nuvio-tr-mega] Fujitora",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_fujitora.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_vivi",
+      "name": "[nuvio-tr-mega] Vivi",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_vivi.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_lucci",
+      "name": "[nuvio-tr-mega] Lucci",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_lucci.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_lili",
+      "name": "[nuvio-tr-mega] Lili",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_lili.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_law",
+      "name": "[nuvio-tr-mega] Law",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_law.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_kuma",
+      "name": "[nuvio-tr-mega] Kuma",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_kuma.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_beckman",
+      "name": "[nuvio-tr-mega] Beckman",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_beckman.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-asya-animeleri",
+      "name": "[nuvio-tr-mega] PatronAsyaAnimeleri",
+      "description": "AsyaAnimeleri.top uzerinden Turkce dublajli ve altyazili Asya animeleri. @patr0n tarafindan gelistirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-asya-animeleri.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-superfilmizle",
+      "name": "[nuvio-tr-mega] WioSinema • SuperFilmIzle",
+      "description": "SuperFilmIzle (superfilmizle2.icu) Türkçe film, dizi ve anime akışları.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-superfilmizle.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-filmizyon",
+      "name": "[nuvio-tr-mega] WioSinema • FilmIzyon",
+      "description": "FilmIzyon (filmizyon.net) Türkçe film, dizi ve anime akışları.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-filmizyon.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-hdfilmdelisi",
+      "name": "[nuvio-tr-mega] WioSinema • HDFilmDelisi",
+      "description": "HDFilmDelisi (hdfilmdelisi1.com) Türkçe dublajlı ve altyazılı akışlar.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-hdfilmdelisi.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-powersinema",
+      "name": "[nuvio-tr-mega] WioSinema • PowerSinema",
+      "description": "PowerSinema IMDb tabanlı doğrudan Türkçe film ve dizi akışları.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-powersinema.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-animecix",
+      "name": "[nuvio-tr-mega] WioSinema • AnimeciX",
+      "description": "AnimeciX (animecix.tv) Türkçe altyazılı ve dublajlı anime akışları.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-animecix.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "ja"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-cizgimax",
+      "name": "[nuvio-tr-mega] WioSinema • ÇizgiMax",
+      "description": "ÇizgiMax (cizgimax.online) Türkçe çizgi film, anime ve dizi akışları.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-cizgimax.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-newtane",
+      "name": "[nuvio-tr-mega] WioCinema • Newtane",
+      "description": "Global Newtane multi-server provider (Movie, Series & Anime: VidFast 4K, Videasy 4K, VidCore, VidPro, VidLink, TryEmbed, MegaPlay, AnimePahe).",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-newtane.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://tv.newtane.com/newtv-logo.png",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_animecix",
+      "name": "[nuvio-tr-mega] AnimeCix",
+      "description": "Anime",
+      "version": "1.4.2",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "series",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_animecix.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_openanime",
+      "name": "[nuvio-tr-mega] OpenAnime",
+      "description": "Anime",
+      "version": "1.3.1",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "series",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_openanime.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd-anime",
+      "name": "[nuvio-tr-mega] Nuvio TR HD · Anime",
+      "version": "2.0.6",
+      "description": "Anime filmleri ve bölümleri için farklı kalitelerde kaynaklar ve Türkçe/İngilizce altyazılar.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-anime.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd-extra-anime",
+      "name": "[nuvio-tr-mega] Nuvio TR HD · Ek Anime",
+      "version": "2.0.6",
+      "description": "Anime bölümleri için ek MP4 kaynakları. Mevcut Anime sağlayıcısıyla birlikte kullanılabilir.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-extra-anime.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd-fast-online",
+      "name": "[nuvio-tr-mega] Nuvio TR HD · Hızlı İzle",
+      "version": "2.0.6",
+      "description": "Film, dizi ve anime için bağımsız online arama. Ana dosya araması sürerken izleme alternatifleri sunar.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-fast-online.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "hls"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd-cizgimax",
+      "name": "[nuvio-tr-mega] Nuvio TR HD · CizgiMax",
+      "version": "2.0.6",
+      "description": "Animasyon diziler (anime hariç) için bağımsız CizgiMax taraması: Türkçe dublajlı bölüm MP4 dosyaları ve online izleme. Site yanıt vermezse ana sağlayıcıdaki sonuçlar etkilenmez.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-cizgimax.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "mp4",
+        "hls"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_ddizi",
+      "name": "[nuvio-tr-mega] DDizi",
+      "description": "Geniş arşivli dizi, film ve anime",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_ddizi.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_asyaanimeleri",
+      "name": "[nuvio-tr-mega] AsyaAnimeleri",
+      "description": "Türkçe altyazılı Çin ve Asya animeleri",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_asyaanimeleri.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_animexe",
+      "name": "[nuvio-tr-mega] Animexe",
+      "description": "Türkçe altyazılı Japon animeleri",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_animexe.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_anizm",
+      "name": "[nuvio-tr-mega] Anizm",
+      "description": "Türkçe altyazılı anime arşivi",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_anizm.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "dhakaflix_plug_dhakaflix",
       "name": "[dhakaflix-plugin] DhakaFlix",
       "description": "DhakaFlix FTP / Web Index (Movies, TV Shows, Anime & Cartoons)",

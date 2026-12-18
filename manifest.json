@@ -10305,6 +10305,3730 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "nuvio_tr_mega_manitux-hdfilmcehennemi",
+      "name": "[nuvio-tr-mega] !HDFilmCehennemi",
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=128",
+      "version": "0.1.0",
+      "filename": "providers/nuvio_tr_mega_manitux-hdfilmcehennemi.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "supportsComments": true,
+      "catalogs": [
+        {
+          "id": "new-movies",
+          "name": "Yeni Eklenen Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "new-series",
+          "name": "Yeni Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "recommended",
+          "name": "Tavsiye Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "imdb7",
+          "name": "IMDb 7+ Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "drama",
+          "name": "Dram",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "romance",
+          "name": "Romantik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "war",
+          "name": "Savaş",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "sports",
+          "name": "Spor",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime",
+          "name": "Suç",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "history",
+          "name": "Tarih",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "western",
+          "name": "Western",
+          "type": "movie",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_manitux-filmmakinesi",
+      "name": "[nuvio-tr-mega] !FilmMakinesi",
+      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+      "version": "0.1.0",
+      "filename": "providers/nuvio_tr_mega_manitux-filmmakinesi.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "latest-movies",
+          "name": "Son Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "must-watch",
+          "name": "Ölmeden İzle",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "adventure",
+          "name": "Macera",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "romance",
+          "name": "Romantik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "documentary",
+          "name": "Belgesel",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantastik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime",
+          "name": "Polisiye Suç",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "mystery",
+          "name": "Gizem",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "latest-series",
+          "name": "Son Diziler",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_filmekseni",
+      "name": "[nuvio-tr-mega] !FilmEkseni",
+      "logo": "https://www.google.com/s2/favicons?domain=filmekseni.vip&sz=128",
+      "version": "0.1.0",
+      "filename": "providers/nuvio_tr_mega_filmekseni.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "movies",
+          "name": "Son Eklenen Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "series",
+          "name": "Son Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "thriller",
+          "name": "Gerilim",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "top-movies",
+          "name": "Yüksek Puanlı Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "top-series",
+          "name": "Yüksek Puanlı Diziler",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_manitux-dizibal",
+      "name": "[nuvio-tr-mega] !DiziBal",
+      "logo": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=128",
+      "version": "0.1.0",
+      "filename": "providers/nuvio_tr_mega_manitux-dizibal.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "latest-movies",
+          "name": "Yeni Eklenen Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "latest-series",
+          "name": "Yeni Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "action-movies",
+          "name": "Aksiyon Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "action-series",
+          "name": "Aksiyon Dizileri",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_manitux-diziyou",
+      "name": "[nuvio-tr-mega] !DiziYou",
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.one&sz=128",
+      "version": "0.1.0",
+      "filename": "providers/nuvio_tr_mega_manitux-diziyou.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "family",
+          "name": "Aile",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "documentary",
+          "name": "Belgesel",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "drama",
+          "name": "Dram",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantazi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "thriller",
+          "name": "Gerilim",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "mystery",
+          "name": "Gizem",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "adventure",
+          "name": "Macera",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "political",
+          "name": "Politik",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "war",
+          "name": "Savaş",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime",
+          "name": "Suç",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "western",
+          "name": "Vahşi Batı",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_manitux-dexterpw",
+      "name": "[nuvio-tr-mega] !DexterPW",
+      "logo": "https://www.google.com/s2/favicons?domain=dexter.pw&sz=128",
+      "version": "0.1.0",
+      "filename": "providers/nuvio_tr_mega_manitux-dexterpw.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "action-movies",
+          "name": "Aksiyon Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "adventure-movies",
+          "name": "Macera Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation-movies",
+          "name": "Animasyon Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy-movies",
+          "name": "Komedi Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime-movies",
+          "name": "Suç Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "documentary-movies",
+          "name": "Belgeseller",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "drama-movies",
+          "name": "Dram Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "family-movies",
+          "name": "Aile Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantasy-movies",
+          "name": "Fantastik Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "history-movies",
+          "name": "Tarih Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror-movies",
+          "name": "Korku Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "music-movies",
+          "name": "Müzik Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "mystery-movies",
+          "name": "Gizem Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "romance-movies",
+          "name": "Romantik Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction-movies",
+          "name": "Bilim Kurgu Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "tv-movies",
+          "name": "TV Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "thriller-movies",
+          "name": "Gerilim Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "war-movies",
+          "name": "Savaş Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "western-movies",
+          "name": "Western Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "latest-series",
+          "name": "Yeni Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "top10-series",
+          "name": "Top 10 Diziler",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "action-adventure-series",
+          "name": "Aksiyon ve Macera Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "drama-series",
+          "name": "Dram Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "comedy-series",
+          "name": "Komedi Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "top-rated-series",
+          "name": "Yüksek Puanlı Diziler",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "crime-series",
+          "name": "Suç Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "mystery-series",
+          "name": "Gizem Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "all-series",
+          "name": "Tüm Diziler",
+          "type": "series",
+          "supportsPagination": false
+        }
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_manitux-dizibox",
+      "name": "[nuvio-tr-mega] !DiziBox",
+      "logo": "https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=128",
+      "version": "0.1.0",
+      "filename": "providers/nuvio_tr_mega_manitux-dizibox.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": false,
+      "supportsComments": true,
+      "catalogs": [
+        {
+          "id": "aile",
+          "name": "Aile",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "aksiyon",
+          "name": "Aksiyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "animasyon",
+          "name": "Animasyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "belgesel",
+          "name": "Belgesel",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "bilimkurgu",
+          "name": "Bilimkurgu",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "biyografi",
+          "name": "Biyografi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "dram",
+          "name": "Dram",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantastik",
+          "name": "Fantastik",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "gerilim",
+          "name": "Gerilim",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "gizem",
+          "name": "Gizem",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "komedi",
+          "name": "Komedi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "korku",
+          "name": "Korku",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "macera",
+          "name": "Macera",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "romantik",
+          "name": "Romantik",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "savas",
+          "name": "Savaş",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "suc",
+          "name": "Suç",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "tarih",
+          "name": "Tarih",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "western",
+          "name": "Western",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_rarefilm",
+      "name": "[nuvio-tr-mega] !RareFilm",
+      "logo": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=128",
+      "version": "0.1.0",
+      "filename": "providers/nuvio_tr_mega_rarefilm.js",
+      "supportedTypes": [
+        "movie"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Son Eklenenler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "adventure",
+          "name": "Macera",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "camp",
+          "name": "Kamp",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "documentary",
+          "name": "Belgesel",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "drama",
+          "name": "Dram",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "erotic",
+          "name": "Erotik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "family",
+          "name": "Aile",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantastik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "mystery",
+          "name": "Gizem",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "theatre",
+          "name": "Tiyatro",
+          "type": "movie",
+          "supportsPagination": true
+        }
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_imu",
+      "name": "[nuvio-tr-mega] Imu",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_imu.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_joyboy",
+      "name": "[nuvio-tr-mega] JoyBoy",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_joyboy.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_enel",
+      "name": "[nuvio-tr-mega] Enel",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_enel.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_crocodile",
+      "name": "[nuvio-tr-mega] Crocodile",
+      "description": "Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_crocodile.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_xebec",
+      "name": "[nuvio-tr-mega] Xebec",
+      "description": "Film",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_xebec.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_shiki",
+      "name": "[nuvio-tr-mega] Shiki",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_shiki.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_garp",
+      "name": "[nuvio-tr-mega] Garp",
+      "description": "Film",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_garp.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_ryuma",
+      "name": "[nuvio-tr-mega] Ryuma",
+      "description": "Film",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_ryuma.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_turkdizi",
+      "name": "[nuvio-tr-mega] TurkDizi",
+      "description": "Test Aşamasında",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "series",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_turkdizi.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_kalgara",
+      "name": "[nuvio-tr-mega] Kalgara",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_kalgara.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_shanks",
+      "name": "[nuvio-tr-mega] Shanks",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_shanks.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_sengoku",
+      "name": "[nuvio-tr-mega] Sengoku",
+      "description": "Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_sengoku.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_katakuri",
+      "name": "[nuvio-tr-mega] Katakuri",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_katakuri.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_mihawk",
+      "name": "[nuvio-tr-mega] Mihawk",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_mihawk.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_bogard",
+      "name": "[nuvio-tr-mega] Bogard",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_bogard.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_saul",
+      "name": "[nuvio-tr-mega] Saul",
+      "description": "Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_saul.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_noland",
+      "name": "[nuvio-tr-mega] Noland",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_noland.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_clover",
+      "name": "[nuvio-tr-mega] Clover",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_clover.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_doflamingo",
+      "name": "[nuvio-tr-mega] Doflamingo",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_doflamingo.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_roger",
+      "name": "[nuvio-tr-mega] Roger",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_roger.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_teach",
+      "name": "[nuvio-tr-mega] Teach",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_teach.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_kuzan",
+      "name": "[nuvio-tr-mega] Kuzan",
+      "description": "Film",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_kuzan.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_dragon",
+      "name": "[nuvio-tr-mega] Dragon",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_dragon.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_kaido",
+      "name": "[nuvio-tr-mega] Kaido",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_kaido.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_fujitora",
+      "name": "[nuvio-tr-mega] Fujitora",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_fujitora.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_vivi",
+      "name": "[nuvio-tr-mega] Vivi",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_vivi.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_lucci",
+      "name": "[nuvio-tr-mega] Lucci",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_lucci.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_lili",
+      "name": "[nuvio-tr-mega] Lili",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_lili.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_law",
+      "name": "[nuvio-tr-mega] Law",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_law.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_kuma",
+      "name": "[nuvio-tr-mega] Kuma",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_kuma.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_beckman",
+      "name": "[nuvio-tr-mega] Beckman",
+      "description": "Anime",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_beckman.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_rayleigh",
+      "name": "[nuvio-tr-mega] Rayleigh",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_rayleigh.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_gorosei",
+      "name": "[nuvio-tr-mega] Gorosei",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_gorosei.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_koby",
+      "name": "[nuvio-tr-mega] Koby",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_koby.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_hancock",
+      "name": "[nuvio-tr-mega] Hancock",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_hancock.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_ace",
+      "name": "[nuvio-tr-mega] Ace",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_ace.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_marco",
+      "name": "[nuvio-tr-mega] Marco",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_marco.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_urouge",
+      "name": "[nuvio-tr-mega] Urouge",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_urouge.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_jinbe",
+      "name": "[nuvio-tr-mega] Jinbe",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_jinbe.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_loki",
+      "name": "[nuvio-tr-mega] Loki",
+      "description": "Film • Dizi",
+      "version": "1.14.661",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_loki.js",
+      "enabled": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-asya-animeleri",
+      "name": "[nuvio-tr-mega] PatronAsyaAnimeleri",
+      "description": "AsyaAnimeleri.top uzerinden Turkce dublajli ve altyazili Asya animeleri. @patr0n tarafindan gelistirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-asya-animeleri.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-film-makinesi",
+      "name": "[nuvio-tr-mega] PatronFilmMakinesi",
+      "description": "FilmMakinesi.to uzerinden Turkce dublajli ve altyazili filmler. @patr0n tarafindan gelistirildi.",
+      "version": "1.0.4",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-film-makinesi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.film&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-multi",
+      "name": "[nuvio-tr-mega] PatronMulti",
+      "description": "Birden fazla kaynaktan film ve dizi stream linkleri. @patr0n tarafindan gelistirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-multi.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "tr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-dort-khd",
+      "name": "[nuvio-tr-mega] PatronDortKHD",
+      "description": "4KHDHub tabanli film ve dizi stream linkleri. @patr0n tarafindan gelistirildi.",
+      "version": "2.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-dort-khd.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-hdf-cehennemi",
+      "name": "[nuvio-tr-mega] PatronHDFCehennemi",
+      "description": "HDFilmCehennemi tabanli film ve dizi saglayicisi. @patr0n tarafindan gelistirildi.",
+      "version": "1.0.1",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-hdf-cehennemi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-sinewix",
+      "name": "[nuvio-tr-mega] patronSineWix",
+      "description": "SineWix tabanli film ve dizi saglayicisi. @patr0n tarafindan gelistirildi.",
+      "version": "1.1.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-sinewix.js",
+      "enabled": true,
+      "logo": "https://ydfvfdizipanel.ru/favicon.ico",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-dizipal",
+      "name": "[nuvio-tr-mega] patronDizipal",
+      "description": "Dizipal tabanli film ve dizi saglayicisi. @patr0n tarafindan gelistirildi.",
+      "version": "1.0.10",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-dizipal.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizipal2063.com&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-diziyou",
+      "name": "[nuvio-tr-mega] patronDiziyou",
+      "description": "Diziyou tabanli dizi saglayicisi. @patr0n tarafindan gelistirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-diziyou.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.one&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-fullhd-filmizlesene",
+      "name": "[nuvio-tr-mega] patronFullHDFilmizlesene",
+      "description": "FullHDFilmizlesene.now üzerinden Türkçe dublajlı ve altyazılı filmler. @patr0n tarafından geliştirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-fullhd-filmizlesene.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-jet-filmizle",
+      "name": "[nuvio-tr-mega] patronJetFilmizle",
+      "description": "JetFilmizle.com üzerinden Türkçe dublajlı ve altyazılı filmler. @patr0n tarafından geliştirildi.",
+      "version": "1.0.1",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-jet-filmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=jetfilmizle.com&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_patron-selcukflix",
+      "name": "[nuvio-tr-mega] patronSelcukFlix",
+      "description": "SelcukFlix tabanlı film ve dizi sağlayıcısı. @patr0n tarafından geliştirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_patron-selcukflix.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-dizibox",
+      "name": "[nuvio-tr-mega] WioSinema • DiziBox",
+      "description": "DiziBox yerel HTML/JS dizi sağlayıcısı.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-dizibox.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-vidup",
+      "name": "[nuvio-tr-mega] WioSinema • Vidup",
+      "description": "CineStream Vidup doğrudan TMDB sağlayıcısı.",
+      "version": "0.2.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-vidup.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-hexa",
+      "name": "[nuvio-tr-mega] WioSinema • Hexa",
+      "description": "CineStream Hexa doğrudan TMDB sağlayıcısı.",
+      "version": "0.2.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-hexa.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-vidfastpro",
+      "name": "[nuvio-tr-mega] WioSinema • VidFastPro",
+      "description": "CineStream VidFastPro doğrudan TMDB sağlayıcısı.",
+      "version": "0.1.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-vidfastpro.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-vidcore",
+      "name": "[nuvio-tr-mega] WioSinema • Vidcore",
+      "description": "CineStream Vidcore doğrudan TMDB sağlayıcısı.",
+      "version": "0.1.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-vidcore.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-xpass",
+      "name": "[nuvio-tr-mega] WioSinema • Xpass",
+      "description": "CineStream Xpass doğrudan TMDB sağlayıcısı.",
+      "version": "0.1.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-xpass.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-filmmodu",
+      "name": "[nuvio-tr-mega] WioSinema • FilmModu",
+      "description": "FilmModu yerel HTML/JS film kazıyıcısı.",
+      "version": "0.1.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-filmmodu.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-dizimom",
+      "name": "[nuvio-tr-mega] WioSinema • DiziMom",
+      "description": "DiziMom yerel HTML/JS dizi kazıyıcısı.",
+      "version": "0.1.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-dizimom.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-setfilmizle",
+      "name": "[nuvio-tr-mega] WioSinema • SetFilmIzle",
+      "description": "SetFilmIzle yerel HTML/JS film ve dizi kazıyıcısı.",
+      "version": "0.1.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-setfilmizle.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-filmmakinesi",
+      "name": "[nuvio-tr-mega] WioSinema • FilmMakinesi",
+      "description": "FilmMakinesi yerel HTML/JS film ve dizi kazıyıcısı.",
+      "version": "0.1.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-filmmakinesi.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "video"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-hdfilmcehennemi",
+      "name": "[nuvio-tr-mega] WioSinema • HDFilmCehennemi",
+      "description": "HDFilmCehennemi yerel HTML/JS film ve dizi kazıyıcısı.",
+      "version": "0.1.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-hdfilmcehennemi.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "video"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-superfilmizle",
+      "name": "[nuvio-tr-mega] WioSinema • SuperFilmIzle",
+      "description": "SuperFilmIzle (superfilmizle2.icu) Türkçe film, dizi ve anime akışları.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-superfilmizle.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-filmizyon",
+      "name": "[nuvio-tr-mega] WioSinema • FilmIzyon",
+      "description": "FilmIzyon (filmizyon.net) Türkçe film, dizi ve anime akışları.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-filmizyon.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-hdfilmdelisi",
+      "name": "[nuvio-tr-mega] WioSinema • HDFilmDelisi",
+      "description": "HDFilmDelisi (hdfilmdelisi1.com) Türkçe dublajlı ve altyazılı akışlar.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-hdfilmdelisi.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-powersinema",
+      "name": "[nuvio-tr-mega] WioSinema • PowerSinema",
+      "description": "PowerSinema IMDb tabanlı doğrudan Türkçe film ve dizi akışları.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-powersinema.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-animecix",
+      "name": "[nuvio-tr-mega] WioSinema • AnimeciX",
+      "description": "AnimeciX (animecix.tv) Türkçe altyazılı ve dublajlı anime akışları.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-animecix.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr",
+        "ja"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiosinema-cizgimax",
+      "name": "[nuvio-tr-mega] WioSinema • ÇizgiMax",
+      "description": "ÇizgiMax (cizgimax.online) Türkçe çizgi film, anime ve dizi akışları.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiosinema-cizgimax.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-clipbox",
+      "name": "[nuvio-tr-mega] WioCinema • ClipBox",
+      "description": "Global ClipBox VixSrc direct TMDB provider.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-clipbox.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-cinestream",
+      "name": "[nuvio-tr-mega] WioCinema • CineStream",
+      "description": "Global multi-source movie and series provider (Vidup, Hexa, VidFast, Vidcore, Xpass).",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-cinestream.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/master/CineStream/icon.png",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-mapple",
+      "name": "[nuvio-tr-mega] WioCinema • Mapple",
+      "description": "Global Mapple movie and series provider (VixSrc, VidSrc, Videasy).",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-mapple.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://raw.githubusercontent.com/Wiojelt/test/builds/logos/mapple.png",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-bingebang",
+      "name": "[nuvio-tr-mega] WioCinema • BingeBang",
+      "description": "Global BingeBang movie and series provider.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-bingebang.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://bingebang.tv/icon-512.png",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-cinecat",
+      "name": "[nuvio-tr-mega] WioCinema • CineCat",
+      "description": "Global CineCat movie and series provider.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-cinecat.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://cinecat.eu/android-chrome-192x192.png?v=3",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-flixnetwork",
+      "name": "[nuvio-tr-mega] WioCinema • FlixNetwork",
+      "description": "Global FlixNetwork movie and series provider.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-flixnetwork.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://www.google.com/s2/favicons?domain=flixnetwork.is&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-watch2movies",
+      "name": "[nuvio-tr-mega] WioCinema • Watch2Movies",
+      "description": "Global Watch2Movies provider.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-watch2movies.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://www.google.com/s2/favicons?domain=movies2watch.watch&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-7reels",
+      "name": "[nuvio-tr-mega] WioCinema • 7Reels",
+      "description": "Global 7Reels multi-server provider (VidFast 4K, Strigil 4K, VidEasy 4K, VidLink, VidCore, Multi-Sub).",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-7reels.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://7reels.cc/7R.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-velarium",
+      "name": "[nuvio-tr-mega] WioCinema • Velarium",
+      "description": "Global Velarium / Lightflix multi-source 4K provider with multi-language subtitles.",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-velarium.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://www.google.com/s2/favicons?domain=velarium.cc&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_wiocinema-newtane",
+      "name": "[nuvio-tr-mega] WioCinema • Newtane",
+      "description": "Global Newtane multi-server provider (Movie, Series & Anime: VidFast 4K, Videasy 4K, VidCore, VidPro, VidLink, TryEmbed, MegaPlay, AnimePahe).",
+      "version": "1.0.0",
+      "author": "Wiojelt",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/nuvio_tr_mega_wiocinema-newtane.js",
+      "enabled": true,
+      "hasSettings": false,
+      "logo": "https://tv.newtane.com/newtv-logo.png",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_dexter-dexterpw",
+      "name": "[nuvio-tr-mega] Dexter.pw",
+      "version": "1.3.0",
+      "filename": "providers/nuvio_tr_mega_dexter-dexterpw.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false
+    },
+    {
+      "id": "nuvio_tr_mega_kmmovies",
+      "name": "[nuvio-tr-mega] KMMovies",
+      "version": "1.3.1",
+      "filename": "providers/nuvio_tr_mega_kmmovies.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_yts",
+      "name": "[nuvio-tr-mega] YTS",
+      "version": "1.2.0",
+      "description": "YTS torrent provider (magnet, debrid gerektirir)",
+      "filename": "providers/nuvio_tr_mega_yts.js",
+      "supportedTypes": [
+        "movie"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_vidcloud",
+      "name": "[nuvio-tr-mega] VidCloud",
+      "version": "1.0.2",
+      "filename": "providers/nuvio_tr_mega_vidcloud.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_justnet",
+      "name": "[nuvio-tr-mega] NetMirror [dexter]",
+      "version": "1.0.1",
+      "description": "NetMirror  TMDB ID ile film ve dizi akışları (720p+), çoklu dilde ses varyantları ve kaynakta varsa altyazılar",
+      "filename": "providers/nuvio_tr_mega_justnet.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_soryn",
+      "name": "[nuvio-tr-mega] NetMirror [dexter]",
+      "version": "3.4.0",
+      "description": "NetMirror otp.php usertoken ile imzalı HLS master, film ve dizi. İmzasız isteklerde sunucunun döndürdüğü abuse videosu in=unknown kontrolüyle elenir.",
+      "filename": "providers/nuvio_tr_mega_soryn.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=netmirror.gg&sz=128"
+    },
+    {
+      "id": "nuvio_tr_mega_popwatch",
+      "name": "[nuvio-tr-mega] PopWatch",
+      "version": "1.1.0",
+      "description": "Kendi scraper ağı (7 kaynak); film + dizi, SRT altyazı",
+      "filename": "providers/nuvio_tr_mega_popwatch.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_vidlove",
+      "name": "[nuvio-tr-mega] Vidlove",
+      "version": "1.0.1",
+      "description": "moviebox2/vidapi kaynak ağı; 4K'ya kadar, çok dilli VTT altyazı",
+      "filename": "providers/nuvio_tr_mega_vidlove.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_vidrift",
+      "name": "[nuvio-tr-mega] VidRift",
+      "version": "1.0.3",
+      "description": "Orion altyapısı; HEVC HLS, çok dilli dublaj seçenekleri",
+      "filename": "providers/nuvio_tr_mega_vidrift.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_vidbolt",
+      "name": "[nuvio-tr-mega] VidBolt",
+      "version": "1.0.6",
+      "description": "1080p HLS; HLS içinde 10 dilde ses + 5 altyazı",
+      "filename": "providers/nuvio_tr_mega_vidbolt.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_thugtv",
+      "name": "[nuvio-tr-mega] ThugTV",
+      "version": "1.0.3",
+      "description": "Castle/Bishop/Knight sunucuları; HLS + MP4, çok dilli altyazı",
+      "filename": "providers/nuvio_tr_mega_thugtv.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_aoneroom",
+      "name": "[nuvio-tr-mega] 123Movies",
+      "version": "1.1.0",
+      "description": "aoneroom altyapısı; 1080p'ye kadar MP4, SRT altyazı",
+      "filename": "providers/nuvio_tr_mega_aoneroom.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_vixsrc",
+      "name": "[nuvio-tr-mega] VixSrc",
+      "version": "1.0.4",
+      "description": "İtalyanca/İngilizce çift sesli HLS; 6+ dilde VTT altyazı",
+      "filename": "providers/nuvio_tr_mega_vixsrc.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "it"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_vidrock",
+      "name": "[nuvio-tr-mega] VidRock",
+      "version": "1.0.2",
+      "description": "9 sunucu (Luna/Orion/…); 1080p'ye kadar HLS",
+      "filename": "providers/nuvio_tr_mega_vidrock.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_4khdhub",
+      "name": "[nuvio-tr-mega] 4KHDHub",
+      "version": "1.1.0",
+      "filename": "providers/nuvio_tr_mega_4khdhub.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_moviesdrive",
+      "name": "[nuvio-tr-mega] MoviesDrive",
+      "version": "1.0.9",
+      "description": "MoviesDrive arşivi; HubCloud üzerinden R2 doğrudan MKV, film + dizi",
+      "filename": "providers/nuvio_tr_mega_moviesdrive.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_framextv",
+      "name": "[nuvio-tr-mega] FrameX TV",
+      "version": "1.2.0",
+      "description": "FrameX TV API; direct kaynaklar önce, düşük çözünürlükler filtreli, codec/bitrate/boyut zenginleştirme, çok dilli VTT altyazı",
+      "filename": "providers/nuvio_tr_mega_framextv.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_tungtube",
+      "name": "[nuvio-tr-mega] TungTube",
+      "version": "1.3.0",
+      "description": "media.tung.download (TungTube); indexer + önbellek listesi, /api/play ile hazır dosya, doğrudan MP4/MKV, codec/ses/HDR etiketleri ve ortalama Mbps, çok dilli VTT altyazı",
+      "filename": "providers/nuvio_tr_mega_tungtube.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=tung.download&sz=128"
+    },
+    {
+      "id": "nuvio_tr_mega_animecix",
+      "name": "[nuvio-tr-mega] AnimeCix",
+      "description": "Anime",
+      "version": "1.4.2",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "series",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_animecix.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_selcukflix",
+      "name": "[nuvio-tr-mega] SelcukFlix",
+      "description": "Film - Dizi",
+      "version": "1.9.1",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_selcukflix.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_jasoelys-dizibox",
+      "name": "[nuvio-tr-mega] DiziBox [jasoelys]",
+      "description": "Dizi",
+      "version": "1.3.3",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "series",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_jasoelys-dizibox.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_jasoelys-dizibal",
+      "name": "[nuvio-tr-mega] DiziBal",
+      "description": "Film - Dizi",
+      "version": "1.2.3",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "movie",
+        "series",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_jasoelys-dizibal.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_jasoelys-dizilla",
+      "name": "[nuvio-tr-mega] Dizilla [jasoelys]",
+      "description": "Dizi",
+      "version": "1.6.6",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "series",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_jasoelys-dizilla.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_fullhdfilmizlesene",
+      "name": "[nuvio-tr-mega] FullHDFilmizlesene",
+      "description": "Film",
+      "version": "3.3.3",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_fullhdfilmizlesene.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_openanime",
+      "name": "[nuvio-tr-mega] OpenAnime",
+      "description": "Anime",
+      "version": "1.3.1",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "series",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_openanime.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd",
+      "name": "[nuvio-tr-mega] Nuvio TR HD",
+      "version": "2.0.6",
+      "description": "Film ve diziler için online yayın, MP4/MKV indirme ve Türkçe/İngilizce altyazı seçenekleri.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd-anime",
+      "name": "[nuvio-tr-mega] Nuvio TR HD · Anime",
+      "version": "2.0.6",
+      "description": "Anime filmleri ve bölümleri için farklı kalitelerde kaynaklar ve Türkçe/İngilizce altyazılar.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-anime.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd-extra-anime",
+      "name": "[nuvio-tr-mega] Nuvio TR HD · Ek Anime",
+      "version": "2.0.6",
+      "description": "Anime bölümleri için ek MP4 kaynakları. Mevcut Anime sağlayıcısıyla birlikte kullanılabilir.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-extra-anime.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd-fast-online",
+      "name": "[nuvio-tr-mega] Nuvio TR HD · Hızlı İzle",
+      "version": "2.0.6",
+      "description": "Film, dizi ve anime için bağımsız online arama. Ana dosya araması sürerken izleme alternatifleri sunar.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-fast-online.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "hls"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd-goojara",
+      "name": "[nuvio-tr-mega] Nuvio TR HD · Goojara",
+      "version": "2.0.6",
+      "description": "Film ve diziler için bağımsız Goojara MP4 taraması. Dönen CDN düğümleri yanıt vermezse ana sağlayıcıdaki sonuçlar etkilenmez.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-goojara.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd-hdrezka",
+      "name": "[nuvio-tr-mega] Nuvio TR HD · HDRezka",
+      "version": "2.0.6",
+      "description": "Film ve diziler için bağımsız HDRezka MP4 taraması (farklı boyutlar, mevcut TR/EN altyazılar). Bir CDN düğümü yanıt vermezse ana sağlayıcıdaki sonuçlar etkilenmez.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-hdrezka.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_nuvio-tr-hd-cizgimax",
+      "name": "[nuvio-tr-mega] Nuvio TR HD · CizgiMax",
+      "version": "2.0.6",
+      "description": "Animasyon diziler (anime hariç) için bağımsız CizgiMax taraması: Türkçe dublajlı bölüm MP4 dosyaları ve online izleme. Site yanıt vermezse ana sağlayıcıdaki sonuçlar etkilenmez.",
+      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-cizgimax.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "mp4",
+        "hls"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio_tr_mega_dizipal",
+      "name": "[nuvio-tr-mega] Dizipal",
+      "description": "Yerli ve yabancı dizi ve filmler",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_dizipal.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_dizipal-alternatif",
+      "name": "[nuvio-tr-mega] Dizipal Alternatif",
+      "description": "Dizipal ikinci adresi, dizi ve filmler",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_dizipal-alternatif.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_dizipalhub",
+      "name": "[nuvio-tr-mega] DiziPalHub",
+      "description": "DiziPal Orjinal yabancı dizi arşivi",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_dizipalhub.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_cvnflix-hdfilmcehennemi",
+      "name": "[nuvio-tr-mega] HDFilmCehennemi",
+      "description": "Film ve dizi arşivi",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_cvnflix-hdfilmcehennemi.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_cvnflix-filmmakinesi",
+      "name": "[nuvio-tr-mega] FilmMakinesi",
+      "description": "Film ve dizi arşivi",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_cvnflix-filmmakinesi.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_cvnflix-dizilla",
+      "name": "[nuvio-tr-mega] Dizilla [cvnflix]",
+      "description": "Yabancı diziler ve sezonluk seriler",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_cvnflix-dizilla.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_webteizle",
+      "name": "[nuvio-tr-mega] WebteIzle",
+      "description": "Türkçe altyazılı ve dublajlı filmler",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_webteizle.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_cvnflix-dizibox",
+      "name": "[nuvio-tr-mega] DiziBox [cvnflix]",
+      "description": "Yabancı dizi arşivi",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_cvnflix-dizibox.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_dizisol",
+      "name": "[nuvio-tr-mega] Dizisol",
+      "description": "Film ve dizi arşivi",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_dizisol.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_ddizi",
+      "name": "[nuvio-tr-mega] DDizi",
+      "description": "Geniş arşivli dizi, film ve anime",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_ddizi.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_cvnflix-diziyou",
+      "name": "[nuvio-tr-mega] DiziYou",
+      "description": "Türkçe dublaj ve altyazılı yabancı diziler",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_cvnflix-diziyou.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_dizibol",
+      "name": "[nuvio-tr-mega] DiziBol",
+      "description": "Yabancı dizi arşivi",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_dizibol.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_dizigom",
+      "name": "[nuvio-tr-mega] Dizigom",
+      "description": "Yabancı ve Asya dizileri",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_dizigom.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_dizipod",
+      "name": "[nuvio-tr-mega] Dizipod",
+      "description": "Yabancı ve Asya dizileri ile filmler",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_dizipod.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_trdiziizle",
+      "name": "[nuvio-tr-mega] TrDiziİzle",
+      "description": "Yerli diziler ve Türkçe yayınlar",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_trdiziizle.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_dizikorea",
+      "name": "[nuvio-tr-mega] DiziKorea",
+      "description": "Türkçe altyazılı Kore dizi ve filmleri",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_dizikorea.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_diziasia",
+      "name": "[nuvio-tr-mega] DiziAsia",
+      "description": "Asya, Çin ve Tayland dizileri",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_diziasia.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_asyawatch",
+      "name": "[nuvio-tr-mega] AsyaWatch",
+      "description": "Türkçe altyazılı ve dublajlı Asya içerikleri",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_asyawatch.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_webdramaturkey",
+      "name": "[nuvio-tr-mega] WebDramaTurkey",
+      "description": "Çin ve Kore dizi ve filmleri, donghua",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_webdramaturkey.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_asyaanimeleri",
+      "name": "[nuvio-tr-mega] AsyaAnimeleri",
+      "description": "Türkçe altyazılı Çin ve Asya animeleri",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_asyaanimeleri.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_animexe",
+      "name": "[nuvio-tr-mega] Animexe",
+      "description": "Türkçe altyazılı Japon animeleri",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_animexe.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_anizm",
+      "name": "[nuvio-tr-mega] Anizm",
+      "description": "Türkçe altyazılı anime arşivi",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/nuvio_tr_mega_anizm.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_hdfilmizlebest",
+      "name": "[nuvio-tr-mega] HDFilmizleBest",
+      "description": "Türkçe dublaj ve altyazılı filmler",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_hdfilmizlebest.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_powersinema",
+      "name": "[nuvio-tr-mega] PowerSinema",
+      "description": "IMDb kimlikli Türkçe film listesi",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/nuvio_tr_mega_powersinema.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nuvio_tr_mega_plugin_kool",
+      "name": "[nuvio-tr-mega] Kool Türkiye",
+      "description": "Kool Türk kanalları.",
+      "logo": "https://img.icons8.com/color/452/dog.png",
+      "version": "0.1.0",
+      "filename": "providers/nuvio_tr_mega_plugin_kool.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "A",
+          "name": "A",
+          "type": "series"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "type": "series"
+        },
+        {
+          "id": "C",
+          "name": "C",
+          "type": "series"
+        },
+        {
+          "id": "D",
+          "name": "D",
+          "type": "series"
+        },
+        {
+          "id": "E",
+          "name": "E",
+          "type": "series"
+        },
+        {
+          "id": "F",
+          "name": "F",
+          "type": "series"
+        },
+        {
+          "id": "G",
+          "name": "G",
+          "type": "series"
+        },
+        {
+          "id": "H",
+          "name": "H",
+          "type": "series"
+        },
+        {
+          "id": "I",
+          "name": "I",
+          "type": "series"
+        },
+        {
+          "id": "J",
+          "name": "J",
+          "type": "series"
+        },
+        {
+          "id": "K",
+          "name": "K",
+          "type": "series"
+        },
+        {
+          "id": "L",
+          "name": "L",
+          "type": "series"
+        },
+        {
+          "id": "M",
+          "name": "M",
+          "type": "series"
+        },
+        {
+          "id": "N",
+          "name": "N",
+          "type": "series"
+        },
+        {
+          "id": "O",
+          "name": "O",
+          "type": "series"
+        },
+        {
+          "id": "P",
+          "name": "P",
+          "type": "series"
+        },
+        {
+          "id": "Q",
+          "name": "Q",
+          "type": "series"
+        },
+        {
+          "id": "R",
+          "name": "R",
+          "type": "series"
+        },
+        {
+          "id": "S",
+          "name": "S",
+          "type": "series"
+        },
+        {
+          "id": "T",
+          "name": "T",
+          "type": "series"
+        },
+        {
+          "id": "U",
+          "name": "U",
+          "type": "series"
+        },
+        {
+          "id": "V",
+          "name": "V",
+          "type": "series"
+        },
+        {
+          "id": "W",
+          "name": "W",
+          "type": "series"
+        },
+        {
+          "id": "X",
+          "name": "X",
+          "type": "series"
+        },
+        {
+          "id": "Y",
+          "name": "Y",
+          "type": "series"
+        },
+        {
+          "id": "Z",
+          "name": "Z",
+          "type": "series"
+        },
+        {
+          "id": "other",
+          "name": "Diğer",
+          "type": "series"
+        }
+      ]
+    },
+    {
+      "id": "nuvio_tr_mega_plugin_tvvoo",
+      "name": "[nuvio-tr-mega] TvVoo Türkiye",
+      "description": "TvVoo Türk kanalları.",
+      "logo": "https://i.imgur.com/miRBJ2B.png",
+      "version": "0.1.0",
+      "filename": "providers/nuvio_tr_mega_plugin_tvvoo.js",
+      "pluginType": "livetv",
+      "supportedTypes": [
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "all",
+          "name": "Tüm Kanallar",
+          "type": "series"
+        },
+        {
+          "id": "news",
+          "name": "Haber",
+          "type": "series"
+        },
+        {
+          "id": "sport",
+          "name": "Spor",
+          "type": "series"
+        },
+        {
+          "id": "movies",
+          "name": "Film",
+          "type": "series"
+        },
+        {
+          "id": "kids",
+          "name": "Çocuk",
+          "type": "series"
+        },
+        {
+          "id": "documentary",
+          "name": "Belgesel",
+          "type": "series"
+        }
+      ]
+    },
+    {
       "id": "nuvio_trt_arsi_trtarsiv",
       "name": "[nuvio-trt-arsiv] CVN-TRT Arşiv & Çocuk",
       "description": "TRT Arşiv ve resmî TRT Çocuk kaynaklarında TMDB ID ile içerik eşleştirir.",
