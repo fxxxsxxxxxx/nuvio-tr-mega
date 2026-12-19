@@ -62,6 +62,14 @@ var require_provider_utils = __commonJS({
       }
       return -2;
     }
+    function qualityFromResolution(width, height) {
+      const byHeight = (h) => h >= 2e3 ? 2160 : h >= 1300 ? 1440 : h >= 1e3 ? 1080 : h >= 700 ? 720 : h >= 460 ? 480 : h ? 360 : 0;
+      const byWidth = (w) => w >= 3200 ? 2160 : w >= 2400 ? 1440 : w >= 1700 ? 1080 : w >= 1100 ? 720 : w >= 800 ? 480 : w ? 360 : 0;
+      const p = Math.max(byHeight(height || 0), byWidth(width || 0));
+      if (!p)
+        return null;
+      return p === 2160 ? "4K" : p + "p";
+    }
     function sortByQuality2(streams) {
       return streams.sort((a, b) => qualityRank2(b.quality) - qualityRank2(a.quality));
     }
@@ -178,12 +186,77 @@ var require_provider_utils = __commonJS({
         return this.map.size;
       }
     };
+    function makeSingleFlight() {
+      const inflight = /* @__PURE__ */ new Map();
+      return function singleFlight(key, run) {
+        const pending = inflight.get(key);
+        if (pending)
+          return pending;
+        const work = Promise.resolve().then(run).finally(() => inflight.delete(key));
+        inflight.set(key, work);
+        return work;
+      };
+    }
+    var BODY_READERS = ["text", "json", "arrayBuffer"];
+    function fetchWithDeadline(url, init, ms, fetchImpl, label) {
+      const fn = fetchImpl || fetch;
+      const name = label || "Fetch";
+      if (typeof AbortController !== "function" || typeof setTimeout !== "function") {
+        return withTimeout(fn(url, init), ms, name);
+      }
+      const controller = new AbortController();
+      let timer = null;
+      const deadline = new Promise((_, reject) => {
+        timer = setTimeout(() => {
+          timer = null;
+          controller.abort();
+          reject(new Error(name + " " + ms + "ms"));
+        }, ms);
+      });
+      deadline.catch(() => {
+      });
+      const stop = () => {
+        if (timer !== null) {
+          clearTimeout(timer);
+          timer = null;
+        }
+      };
+      const opts = Object.assign({}, init || {}, { signal: controller.signal });
+      return Promise.race([Promise.resolve().then(() => fn(url, opts)), deadline]).then(
+        (res) => {
+          if (!res || typeof res !== "object") {
+            stop();
+            return res;
+          }
+          for (const key of BODY_READERS) {
+            if (typeof res[key] !== "function")
+              continue;
+            const read = res[key].bind(res);
+            res[key] = () => Promise.race([read(), deadline]).then(
+              (v) => (stop(), v),
+              (err) => {
+                stop();
+                throw err;
+              }
+            );
+          }
+          return res;
+        },
+        (err) => {
+          stop();
+          throw err;
+        }
+      );
+    }
     module2.exports = {
       QUALITY_ORDER,
       qualityRank: qualityRank2,
+      qualityFromResolution,
       sortByQuality: sortByQuality2,
       withTimeout,
       fetchWithTimeout: fetchWithTimeout2,
+      fetchWithDeadline,
+      makeSingleFlight,
       TtlCache: TtlCache2,
       normalizeMediaType: normalizeMediaType2,
       safeSleep: safeSleep2,
@@ -227,6 +300,93 @@ var require_hls_master_playlist_parser = __commonJS({
   }
 });
 
+// src/shared/upstream-rate-limit.js
+var require_upstream_rate_limit = __commonJS({
+  "src/shared/upstream-rate-limit.js"(exports2, module2) {
+    function readHeader(res, name) {
+      return res && res.headers && typeof res.headers.get === "function" ? res.headers.get(name) : null;
+    }
+    function parseRetryAfterMs2(value, nowMs) {
+      if (value == null || value === "")
+        return 0;
+      const raw = String(value).trim();
+      if (/^\d+(?:\.\d+)?$/.test(raw))
+        return Math.max(0, Number(raw) * 1e3);
+      const at = Date.parse(raw);
+      if (!isFinite(at))
+        return 0;
+      return Math.max(0, at - (nowMs == null ? Date.now() : nowMs));
+    }
+    var UpstreamCooldown = class {
+      /** @param {{ name?: string, floorMs?: number }} [opts] */
+      constructor(opts) {
+        const o = opts || {};
+        this.name = o.name || "upstream";
+        this.floorMs = o.floorMs == null ? 10 * 60 * 1e3 : o.floorMs;
+        this.until = 0;
+      }
+      now() {
+        return Date.now();
+      }
+      /** Statuses that mean "slow down". Subclasses may add e.g. 492 or 503. */
+      isBackoffStatus(status) {
+        return status === 429;
+      }
+      /** Cooldown for one back-off answer: never shorter than floorMs. */
+      cooldownMsFor(res) {
+        return Math.max(this.floorMs, parseRetryAfterMs2(readHeader(res, "retry-after"), this.now()));
+      }
+      isActive() {
+        return this.now() < this.until;
+      }
+      remainingMs() {
+        return Math.max(0, this.until - this.now());
+      }
+      /**
+       * Feed every upstream response through here.
+       * @returns {boolean} true when the response was a back-off answer (cooldown started/extended)
+       */
+      observe(res) {
+        if (!res || !this.isBackoffStatus(res.status))
+          return false;
+        const until = this.now() + this.cooldownMsFor(res);
+        if (until > this.until)
+          this.until = until;
+        return true;
+      }
+      reset() {
+        this.until = 0;
+      }
+    };
+    function makeConcurrencyLimiter(k) {
+      const max = Math.max(1, k | 0);
+      let active = 0;
+      let head = 0;
+      let queue = [];
+      const pump = () => {
+        while (active < max && head < queue.length) {
+          const job = queue[head];
+          queue[head++] = null;
+          if (head === queue.length) {
+            queue = [];
+            head = 0;
+          }
+          active++;
+          Promise.resolve().then(job.fn).then(job.resolve, job.reject).then(() => {
+            active--;
+            pump();
+          });
+        }
+      };
+      return (fn) => new Promise((resolve, reject) => {
+        queue.push({ fn, resolve, reject });
+        pump();
+      });
+    }
+    module2.exports = { parseRetryAfterMs: parseRetryAfterMs2, UpstreamCooldown, makeConcurrencyLimiter };
+  }
+});
+
 // src/7movies/index.js
 var UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36";
 var MEDIA_UA = "okhttp/4.12.0";
@@ -240,6 +400,7 @@ var {
   allSettled
 } = require_provider_utils();
 var { parseMasterPlaylist } = require_hls_master_playlist_parser();
+var { parseRetryAfterMs } = require_upstream_rate_limit();
 var VIDLINK_API = "https://vidlink.pro/api/b";
 var ENC_API = "https://enc-dec.app/api/enc-vidlink";
 var SEVENMOVIES_ORIGIN = "https://7movies.ac";
@@ -300,7 +461,7 @@ function fetchWithRetry(url, headers, retries = 2, baseDelay = 600) {
         return res;
       if (RETRYABLE_STATUS[res.status] && attempt < retries) {
         const retryAfter = res.headers && typeof res.headers.get === "function" ? res.headers.get("retry-after") : null;
-        const delayMs = retryAfter ? Math.min(parseInt(retryAfter, 10) * 1e3 || baseDelay, 4e3) : baseDelay * Math.pow(2, attempt) + Math.random() * 200;
+        const delayMs = retryAfter ? Math.min(parseRetryAfterMs(retryAfter) || baseDelay, 4e3) : baseDelay * Math.pow(2, attempt) + Math.random() * 200;
         yield sleep(delayMs);
         continue;
       }
