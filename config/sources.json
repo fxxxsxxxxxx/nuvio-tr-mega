@@ -157,6 +157,13 @@
       "lang": "global",
       "priority": 3,
       "url": "https://raw.githubusercontent.com/Dazaike/nuvio-koddo/main/manifest.json"
+    },
+    {
+      "prefix": "nuvio_tr_plugi",
+      "label": "nuvio-tr-plugin-custom",
+      "lang": "tr",
+      "priority": 2,
+      "url": "https://raw.githubusercontent.com/k5rs4n/nuvio-tr-plugin-custom/main/manifest.json"
     }
   ],
   "stremioAddons": [
