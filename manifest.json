@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_mega",
   "name": "NuvioTR Mega (Tümü)",
-  "version": "2026.12.22",
+  "version": "2026.12.23",
   "description": "Türkçe ve Global kaynaklar",
   "scrapers": [
     {
@@ -5345,19 +5345,6 @@
         "tv"
       ],
       "filename": "providers/trhub_nuvio_ma_izlelan-urouge.js",
-      "enabled": true
-    },
-    {
-      "id": "trhub_nuvio_ma_izlelan-jinbe",
-      "name": "[trhub-nuvio-manifest] Jinbe",
-      "description": "Film • Dizi",
-      "version": "1.14.644",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_izlelan-jinbe.js",
       "enabled": true
     },
     {
