@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_mega",
   "name": "NuvioTR Mega (Tümü)",
-  "version": "2026.12.23",
+  "version": "2026.12.24",
   "description": "Türkçe ve Global kaynaklar",
   "scrapers": [
     {
@@ -467,47 +467,6 @@
       ]
     },
     {
-      "id": "anthology_ddizi",
-      "name": "[Anthology] DDizi",
-      "description": "DDizi (ddizi.tel) yerli dizi arşivi; Ciner/Yandex CDN, Dailymotion ve YouTube resmi bölüm akışları.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/anthology_ddizi.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "hls",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_ddizi",
-          "name": "DDizi — Popüler Yerli Diziler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "contentLanguage": [
-        "tr"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "anthology_ddizibox",
       "name": "[Anthology] DDiziBox",
       "description": "DDiziBox (ddizibox.com) yerli/yabancı dizi, film ve anime arşivi; Pilavyer 1080p HLS ve Türkçe altyazılar.",
@@ -818,47 +777,6 @@
       ]
     },
     {
-      "id": "anthology_tvdiziler",
-      "name": "[Anthology] TvDiziler",
-      "description": "TvDiziler (tvdiziler.tv) ve YouTube resmi bölüm yedekli yerli TV dizileri arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/anthology_tvdiziler.js",
-      "enabled": true,
-      "formats": [
-        "hls",
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://tvdiziler.tv/assets/v1/img/favicon.png",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_tvdiziler_series",
-          "name": "TvDiziler — Popüler Diziler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "anthology_yabancidizi",
       "name": "[Anthology] YabancıDizi",
       "description": "YabancıDizi (yabancidizi.news) üzerinden VidMoly Türkçe Dublaj ve Altyazılı 1080p HLS yabancı dizi arşivi.",
@@ -958,47 +876,6 @@
           "type": "tv",
           "id": "anthology_animecix",
           "name": "AnimeciX — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "anthology_animeprax",
-      "name": "[Anthology] AnimePraX",
-      "description": "AnimePraX (animeprax.com) Sibnet, OK.ru, Dailymotion ve DiziWatch yedekli Türkçe anime arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie",
-        "anime"
-      ],
-      "filename": "providers/anthology_animeprax.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "hls"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=animeprax.com&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_animeprax",
-          "name": "AnimePraX — Popüler Animeler",
           "extra": [
             {
               "name": "search",
@@ -1123,47 +1000,6 @@
           "type": "tv",
           "id": "anthology_anizm",
           "name": "Anizm — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "anthology_asyaanimeleri",
-      "name": "[Anthology] AsyaAnimeleri",
-      "description": "AsyaAnimeleri (asyaanimeleri.top) Sibnet, OK.ru, Mail.ru, Rumble ve VidMoly Türkçe altyazılı anime arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/anthology_asyaanimeleri.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "hls",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_asyaanimeleri",
-          "name": "AsyaAnimeleri — Popüler Animeler",
           "extra": [
             {
               "name": "search",
