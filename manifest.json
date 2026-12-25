@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_mega",
   "name": "NuvioTR Mega (Tümü)",
-  "version": "2026.12.24",
+  "version": "2026.12.25",
   "description": "Türkçe ve Global kaynaklar",
   "scrapers": [
     {
@@ -19459,50 +19459,6 @@
         "m3u8"
       ],
       "logo": "https://i.postimg.cc/4yVjQjpH/streamflix.png",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_reelby_reelby",
-      "name": "[nuvio-reelby] Reelby",
-      "description": "Movies, TV and anime via reelby.st (HLS up to 2160p, MKV, English subtitles). Needs setup: a pasted entry cookie and User-Agent, or a yosu-box token server fed by the reelby-cookie-push extension, in the settings gear.",
-      "version": "1.1.0",
-      "author": "local",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_reelby_reelby.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "m3u8",
-        "mkv",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_koddo_koddo",
-      "name": "[nuvio-koddo] Koddo",
-      "description": "Movies and TV via koddo.to (HLS up to 1080p with a separate 4K HEVC entry, plus some MKV/MP4 files, English subtitles). Needs setup: a yosu-box token server URL, or a pasted sid cookie and User-Agent, in the settings gear.",
-      "version": "1.0.0",
-      "author": "local",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_koddo_koddo.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "m3u8",
-        "mkv",
-        "mp4"
-      ],
       "contentLanguage": [
         "en"
       ]

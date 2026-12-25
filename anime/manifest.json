@@ -1,7 +1,7 @@
 {
   "id": "nuvio_tr_anime",
   "name": "NuvioTR Anime",
-  "version": "2026.12.24",
+  "version": "2026.12.25",
   "description": "Anime sağlayıcıları",
   "scrapers": [
     {
@@ -3231,28 +3231,6 @@
         "en",
         "ja",
         "de"
-      ]
-    },
-    {
-      "id": "nuvio_reelby_reelby",
-      "name": "[nuvio-reelby] Reelby",
-      "description": "Movies, TV and anime via reelby.st (HLS up to 2160p, MKV, English subtitles). Needs setup: a pasted entry cookie and User-Agent, or a yosu-box token server fed by the reelby-cookie-push extension, in the settings gear.",
-      "version": "1.1.0",
-      "author": "local",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_reelby_reelby.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "m3u8",
-        "mkv",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "en"
       ]
     }
   ]
