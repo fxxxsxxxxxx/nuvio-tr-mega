@@ -5,33 +5,6 @@
   "description": "Anime sağlayıcıları",
   "scrapers": [
     {
-      "id": "anthology_anthology_plus",
-      "name": "[Anthology] Anthology+",
-      "description": "TMDB kimliğiyle tam eşleşen birleşik Film, Dizi ve Anime akış motoru (Vixolity, HDFilmDelisi, SinemaCX, AnimeciX, SeiCode, SonAnime).",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "series",
-        "anime"
-      ],
-      "filename": "providers/anthology_anthology_plus.js",
-      "enabled": true,
-      "formats": [
-        "hls",
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
-      "contentLanguage": [
-        "tr",
-        "en",
-        "ja"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "anthology_ddizibox",
       "name": "[Anthology] DDiziBox",
       "description": "DDiziBox (ddizibox.com) yerli/yabancı dizi, film ve anime arşivi; Pilavyer 1080p HLS ve Türkçe altyazılar.",
@@ -176,47 +149,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "anthology_animom",
-      "name": "[Anthology] AniMOM",
-      "description": "AniMOM (animom.org) HDPlayer, Sibnet, YourUpload ve DiziWatch yedekli Türkçe anime arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie",
-        "anime"
-      ],
-      "filename": "providers/anthology_animom.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "hls"
-      ],
-      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_animom",
-          "name": "AniMOM — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "anthology_anizium",
       "name": "[Anthology] Anizium",
       "description": "Anizium (anizium.co) 4K & 1080p Türkçe Dublaj/Altyazılı anime akışları ve WebVTT altyazıları.",
@@ -259,292 +191,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "anthology_anizm",
-      "name": "[Anthology] Anizm",
-      "description": "Anizm (anizm.net) V3 AnizmPlayer, OK.ru ve Sibnet Türkçe altyazılı anime arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie",
-        "anime"
-      ],
-      "filename": "providers/anthology_anizm.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "hls"
-      ],
-      "logo": "https://cdn.anizm.net/images/logo_128x128.png",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_anizm",
-          "name": "Anizm — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "anthology_asyaanimeleri",
-      "name": "[Anthology] AsyaAnimeleri",
-      "description": "AsyaAnimeleri (asyaanimeleri.top) Sibnet, OK.ru, Mail.ru, Rumble ve VidMoly Türkçe altyazılı anime arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/anthology_asyaanimeleri.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "hls",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_asyaanimeleri",
-          "name": "AsyaAnimeleri — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "anthology_diziwatch",
-      "name": "[Anthology] DiziWatch",
-      "description": "DiziWatch (diziwatch.org) yabancı dizi ve anime arşivi; AnizmPlayer 1080p HLS, Ok.ru MP4 ve Sibnet akışları.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "series",
-        "anime"
-      ],
-      "filename": "providers/anthology_diziwatch.js",
-      "enabled": true,
-      "formats": [
-        "hls",
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=diziwatch.org&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "anthology_seicode",
-      "name": "[Anthology] SeiCode",
-      "description": "SeiCode (seicode.net / next.seicode.net) TauVideo, OK.ru, Sibnet, VidMoly ve MP4Upload Türkçe altyazılı anime arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie",
-        "anime"
-      ],
-      "filename": "providers/anthology_seicode.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "hls",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=seicode.net&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_seicode",
-          "name": "SeiCode — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "anthology_sonanime",
-      "name": "[Anthology] SonAnime",
-      "description": "SonAnime (sonanime.com) üzerinden Türkçe altyazılı doğrudan 1080p-360p MP4 anime arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/anthology_sonanime.js",
-      "enabled": true,
-      "formats": [
-        "mp4"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=sonanime.com&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_sonanime",
-          "name": "SonAnime — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "cvnflix_ddizi",
-      "name": "[CVNFlix] DDizi",
-      "description": "Geniş arşivli dizi, film ve anime",
-      "version": "1.0.17",
-      "author": "onrcvndev",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/cvnflix_ddizi.js",
-      "enabled": true,
-      "logo": "",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "cvnflix_asyaanimeleri",
-      "name": "[CVNFlix] AsyaAnimeleri",
-      "description": "Türkçe altyazılı Çin ve Asya animeleri",
-      "version": "1.0.17",
-      "author": "onrcvndev",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/cvnflix_asyaanimeleri.js",
-      "enabled": true,
-      "logo": "",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "cvnflix_animexe",
-      "name": "[CVNFlix] Animexe",
-      "description": "Türkçe altyazılı Japon animeleri",
-      "version": "1.0.17",
-      "author": "onrcvndev",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/cvnflix_animexe.js",
-      "enabled": true,
-      "logo": "",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "cvnflix_anizm",
-      "name": "[CVNFlix] Anizm",
-      "description": "Türkçe altyazılı anime arşivi",
-      "version": "1.0.17",
-      "author": "onrcvndev",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/cvnflix_anizm.js",
-      "enabled": true,
-      "logo": "",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "trhub_nuvio_ma_anthology-anthology-plus",
       "name": "[trhub-nuvio-manifest] Anthology+",
       "description": "TMDB kimliğiyle tam eşleşen birleşik Film, Dizi ve Anime akış motoru (Vixolity, HDFilmDelisi, SinemaCX, AnimeciX, SeiCode, SonAnime).",
@@ -570,70 +216,6 @@
         "ja"
       ],
       "supportsExternalPlayer": true
-    },
-    {
-      "id": "trhub_nuvio_ma_anthology-ddizibox",
-      "name": "[trhub-nuvio-manifest] DDiziBox · anthology",
-      "description": "DDiziBox (ddizibox.com) yerli/yabancı dizi, film ve anime arşivi; Pilavyer 1080p HLS ve Türkçe altyazılar.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "series"
-      ],
-      "filename": "providers/trhub_nuvio_ma_anthology-ddizibox.js",
-      "enabled": true,
-      "formats": [
-        "hls",
-        "m3u8"
-      ],
-      "logo": "https://ddizibox.click/apple-touch-icon.png",
-      "contentLanguage": [
-        "tr",
-        "en"
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true,
-      "catalogs": [
-        {
-          "type": "movie",
-          "id": "anthology_ddizibox_filmler",
-          "name": "DDiziBox — Filmler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": true
-            }
-          ]
-        },
-        {
-          "type": "series",
-          "id": "anthology_ddizibox_diziler",
-          "name": "DDiziBox — Diziler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": true
-            }
-          ]
-        },
-        {
-          "type": "series",
-          "id": "anthology_ddizibox_animeler",
-          "name": "DDiziBox — Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": true
-            }
-          ]
-        }
-      ]
     },
     {
       "id": "trhub_nuvio_ma_anthology-animecix",
@@ -671,130 +253,6 @@
         "catalog",
         "meta",
         "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "trhub_nuvio_ma_anthology-animeprax",
-      "name": "[trhub-nuvio-manifest] AnimePraX",
-      "description": "AnimePraX (animeprax.com) Sibnet, OK.ru, Dailymotion ve DiziWatch yedekli Türkçe anime arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie",
-        "anime"
-      ],
-      "filename": "providers/trhub_nuvio_ma_anthology-animeprax.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "hls"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=animeprax.com&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_animeprax",
-          "name": "AnimePraX — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "trhub_nuvio_ma_anthology-animom",
-      "name": "[trhub-nuvio-manifest] AniMOM",
-      "description": "AniMOM (animom.org) HDPlayer, Sibnet, YourUpload ve DiziWatch yedekli Türkçe anime arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie",
-        "anime"
-      ],
-      "filename": "providers/trhub_nuvio_ma_anthology-animom.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "hls"
-      ],
-      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_animom",
-          "name": "AniMOM — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "trhub_nuvio_ma_anthology-anizium",
-      "name": "[trhub-nuvio-manifest] Anizium",
-      "description": "Anizium (anizium.co) 4K & 1080p Türkçe Dublaj/Altyazılı anime akışları ve WebVTT altyazıları.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie",
-        "anime"
-      ],
-      "filename": "providers/trhub_nuvio_ma_anthology-anizium.js",
-      "enabled": true,
-      "formats": [
-        "mp4"
-      ],
-      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/anizium.png",
-      "contentLanguage": [
-        "tr",
-        "ja"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_anizium",
-          "name": "Anizium — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream",
-        "subtitles"
       ],
       "supportsExternalPlayer": true
     },
@@ -881,36 +339,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "trhub_nuvio_ma_anthology-diziwatch",
-      "name": "[trhub-nuvio-manifest] DiziWatch · anthology",
-      "description": "DiziWatch (diziwatch.org) yabancı dizi ve anime arşivi; AnizmPlayer 1080p HLS, Ok.ru MP4 ve Sibnet akışları.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "series",
-        "anime"
-      ],
-      "filename": "providers/trhub_nuvio_ma_anthology-diziwatch.js",
-      "enabled": true,
-      "formats": [
-        "hls",
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=diziwatch.org&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "trhub_nuvio_ma_anthology-seicode",
       "name": "[trhub-nuvio-manifest] SeiCode · anthology",
       "description": "SeiCode (seicode.net / next.seicode.net) TauVideo, OK.ru, Sibnet, VidMoly ve MP4Upload Türkçe altyazılı anime arşivi.",
@@ -950,69 +378,6 @@
         "meta",
         "stream"
       ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "trhub_nuvio_ma_anthology-sonanime",
-      "name": "[trhub-nuvio-manifest] SonAnime · anthology",
-      "description": "SonAnime (sonanime.com) üzerinden Türkçe altyazılı doğrudan 1080p-360p MP4 anime arşivi.",
-      "version": "1.8.45",
-      "author": "falsisdev",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/trhub_nuvio_ma_anthology-sonanime.js",
-      "enabled": true,
-      "formats": [
-        "mp4"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=sonanime.com&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "catalogs": [
-        {
-          "type": "tv",
-          "id": "anthology_sonanime",
-          "name": "SonAnime — Popüler Animeler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
-      ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "trhub_nuvio_ma_nuvioaddons-patron-asya-animeleri",
-      "name": "[trhub-nuvio-manifest] PatronAsyaAnimeleri",
-      "description": "AsyaAnimeleri.top uzerinden Turkce dublajli ve altyazili Asya animeleri. @patr0n tarafindan gelistirildi.",
-      "version": "1.0.0",
-      "author": "patr0n",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/trhub_nuvio_ma_nuvioaddons-patron-asya-animeleri.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
       "supportsExternalPlayer": true
     },
     {
@@ -1081,30 +446,6 @@
       "enabled": true
     },
     {
-      "id": "trhub_nuvio_ma_turkish-nuvio-animecix",
-      "name": "[trhub-nuvio-manifest] Animecix · turkish-nuvio",
-      "description": "Türkçe anime kaynağı — animecix.tv",
-      "version": "1.3.4",
-      "author": "turkish-nuvio",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_turkish-nuvio-animecix.js",
-      "enabled": true,
-      "hasSettings": true,
-      "logo": "https://animecix.tv/favicon.ico",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "trhub_nuvio_ma_turkish-nuvio-dizibal",
       "name": "[trhub-nuvio-manifest] Dizibal · turkish-nuvio",
       "description": "Türkçe dublaj/altyazılı film, dizi ve anime kaynağı — dizibal.org",
@@ -1118,30 +459,6 @@
       "enabled": true,
       "hasSettings": true,
       "logo": "https://dizibal.org/favicon.ico",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "trhub_nuvio_ma_nuvio-addons-wiosinema-superfilmizle",
-      "name": "[trhub-nuvio-manifest] WioSinema • SuperFilmIzle",
-      "description": "SuperFilmIzle (superfilmizle2.icu) Türkçe film, dizi ve anime akışları.",
-      "version": "1.0.0",
-      "author": "Wiojelt",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_nuvio-addons-wiosinema-superfilmizle.js",
-      "enabled": true,
-      "hasSettings": false,
-      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
       "contentLanguage": [
         "tr"
       ],
@@ -1177,31 +494,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "trhub_nuvio_ma_nuvio-addons-wiosinema-hdfilmdelisi",
-      "name": "[trhub-nuvio-manifest] WioSinema • HDFilmDelisi",
-      "description": "HDFilmDelisi (hdfilmdelisi1.com) Türkçe dublajlı ve altyazılı akışlar.",
-      "version": "1.0.0",
-      "author": "Wiojelt",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "providers/trhub_nuvio_ma_nuvio-addons-wiosinema-hdfilmdelisi.js",
-      "enabled": true,
-      "hasSettings": false,
-      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "trhub_nuvio_ma_nuvio-addons-wiosinema-powersinema",
       "name": "[trhub-nuvio-manifest] WioSinema • PowerSinema",
       "description": "PowerSinema IMDb tabanlı doğrudan Türkçe film ve dizi akışları.",
@@ -1221,33 +513,6 @@
         "en"
       ],
       "formats": [
-        "m3u8"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "trhub_nuvio_ma_nuvio-addons-wiosinema-animecix",
-      "name": "[trhub-nuvio-manifest] WioSinema • AnimeciX",
-      "description": "AnimeciX (animecix.tv) Türkçe altyazılı ve dublajlı anime akışları.",
-      "version": "1.0.0",
-      "author": "Wiojelt",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "providers/trhub_nuvio_ma_nuvio-addons-wiosinema-animecix.js",
-      "enabled": true,
-      "hasSettings": false,
-      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
-      "contentLanguage": [
-        "tr",
-        "ja"
-      ],
-      "formats": [
-        "mp4",
         "m3u8"
       ],
       "limited": false,
@@ -1480,25 +745,6 @@
       ]
     },
     {
-      "id": "trhub_nuvio_ma_bigbullapp-cs-asyaanimeleri",
-      "name": "[trhub-nuvio-manifest] AsyaAnimeleri · bigbullapp-cs",
-      "description": "AsyaAnimeleri anime kaynaklari (rumble, vidmoly HLS).",
-      "version": "1.0.31",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_bigbullapp-cs-asyaanimeleri.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/asyaanimeleri.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "trhub_nuvio_ma_bigbullapp-cs-diziwatch",
       "name": "[trhub-nuvio-manifest] DiziWatch · bigbullapp-cs",
       "description": "DiziWatch Turkce altyazili anime arsivi (AnizmPlayer/OkRu/Sibnet).",
@@ -1559,66 +805,6 @@
       ]
     },
     {
-      "id": "trhub_nuvio_ma_bigbullapp-cs-toruko",
-      "name": "[trhub-nuvio-manifest] Toruko",
-      "description": "Toruko Turkce altyazili ve dublajli anime arsivi (HLS + tau-video).",
-      "version": "1.0.15",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_bigbullapp-cs-toruko.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/toruko.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "trhub_nuvio_ma_bigbullapp-cs-turkanimetv",
-      "name": "[trhub-nuvio-manifest] TurkAnimeTV",
-      "description": "TurkAnimeTV Turkce altyazili anime arsivi (HLS + altyazi).",
-      "version": "1.0.15",
-      "author": "bigbull",
-      "supportedTypes": [
-        "tv",
-        "movie"
-      ],
-      "filename": "providers/trhub_nuvio_ma_bigbullapp-cs-turkanimetv.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/turkanimetv.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
-      "id": "trhub_nuvio_ma_bigbullapp-cs-webdramaturkey2",
-      "name": "[trhub-nuvio-manifest] WebdramaTurkey2",
-      "description": "WebdramaTurkey2 Kore/Cin/Japon dizileri, filmleri ve animeleri (Turkce altyazili).",
-      "version": "1.0.28",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/trhub_nuvio_ma_bigbullapp-cs-webdramaturkey2.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/icons/webdramaturkey2.png",
-      "contentLanguage": [
-        "tr"
-      ]
-    },
-    {
       "id": "trhub_nuvio_ma_nuvio-tr-hd-nuvio-tr-hd-anime",
       "name": "[trhub-nuvio-manifest] Nuvio TR HD · Anime",
       "version": "2.0.6",
@@ -1665,31 +851,6 @@
       ],
       "formats": [
         "mp4"
-      ],
-      "enabled": true,
-      "hasSettings": true
-    },
-    {
-      "id": "trhub_nuvio_ma_nuvio-tr-hd-nuvio-tr-hd-fast-online",
-      "name": "[trhub-nuvio-manifest] Nuvio TR HD · Hızlı İzle",
-      "version": "2.0.6",
-      "description": "Film, dizi ve anime için bağımsız online arama. Ana dosya araması sürerken izleme alternatifleri sunar.",
-      "filename": "providers/trhub_nuvio_ma_nuvio-tr-hd-nuvio-tr-hd-fast-online.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "supportedPlatforms": [
-        "android",
-        "ios",
-        "desktop"
-      ],
-      "contentLanguage": [
-        "tr",
-        "en"
-      ],
-      "formats": [
-        "hls"
       ],
       "enabled": true,
       "hasSettings": true
@@ -1795,43 +956,6 @@
       "hasSettings": true
     },
     {
-      "id": "nuvio_tr_hd_nuvio-tr-hd-cizgimax",
-      "name": "[nuvio-tr-hd] Nuvio TR HD · CizgiMax",
-      "version": "2.0.6",
-      "description": "Animasyon diziler (anime hariç) için bağımsız CizgiMax taraması: Türkçe dublajlı bölüm MP4 dosyaları ve online izleme. Site yanıt vermezse ana sağlayıcıdaki sonuçlar etkilenmez.",
-      "filename": "providers/nuvio_tr_hd_nuvio-tr-hd-cizgimax.js",
-      "supportedTypes": [
-        "tv"
-      ],
-      "supportedPlatforms": [
-        "android",
-        "ios",
-        "desktop"
-      ],
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "mp4",
-        "hls"
-      ],
-      "enabled": true,
-      "hasSettings": true
-    },
-    {
-      "id": "nuvio_tr_mega_kaido",
-      "name": "[nuvio-tr-mega] Kaido",
-      "description": "Anime",
-      "version": "1.14.661",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_mega_kaido.js",
-      "enabled": true
-    },
-    {
       "id": "nuvio_tr_mega_fujitora",
       "name": "[nuvio-tr-mega] Fujitora",
       "description": "Anime",
@@ -1842,19 +966,6 @@
         "tv"
       ],
       "filename": "providers/nuvio_tr_mega_fujitora.js",
-      "enabled": true
-    },
-    {
-      "id": "nuvio_tr_mega_vivi",
-      "name": "[nuvio-tr-mega] Vivi",
-      "description": "Anime",
-      "version": "1.14.661",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_mega_vivi.js",
       "enabled": true
     },
     {
@@ -1884,19 +995,6 @@
       "enabled": true
     },
     {
-      "id": "nuvio_tr_mega_law",
-      "name": "[nuvio-tr-mega] Law",
-      "description": "Anime",
-      "version": "1.14.661",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_mega_law.js",
-      "enabled": true
-    },
-    {
       "id": "nuvio_tr_mega_kuma",
       "name": "[nuvio-tr-mega] Kuma",
       "description": "Anime",
@@ -1907,19 +1005,6 @@
         "tv"
       ],
       "filename": "providers/nuvio_tr_mega_kuma.js",
-      "enabled": true
-    },
-    {
-      "id": "nuvio_tr_mega_beckman",
-      "name": "[nuvio-tr-mega] Beckman",
-      "description": "Anime",
-      "version": "1.14.661",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_mega_beckman.js",
       "enabled": true
     },
     {
@@ -1940,30 +1025,6 @@
       ],
       "formats": [
         "mp4",
-        "m3u8"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "nuvio_tr_mega_wiosinema-superfilmizle",
-      "name": "[nuvio-tr-mega] WioSinema • SuperFilmIzle",
-      "description": "SuperFilmIzle (superfilmizle2.icu) Türkçe film, dizi ve anime akışları.",
-      "version": "1.0.0",
-      "author": "Wiojelt",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_mega_wiosinema-superfilmizle.js",
-      "enabled": true,
-      "hasSettings": false,
-      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
         "m3u8"
       ],
       "limited": false,
@@ -2020,32 +1081,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "nuvio_tr_mega_wiosinema-powersinema",
-      "name": "[nuvio-tr-mega] WioSinema • PowerSinema",
-      "description": "PowerSinema IMDb tabanlı doğrudan Türkçe film ve dizi akışları.",
-      "version": "1.0.0",
-      "author": "Wiojelt",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "providers/nuvio_tr_mega_wiosinema-powersinema.js",
-      "enabled": true,
-      "hasSettings": false,
-      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
-      "contentLanguage": [
-        "tr",
-        "en"
-      ],
-      "formats": [
-        "m3u8"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "nuvio_tr_mega_wiosinema-animecix",
       "name": "[nuvio-tr-mega] WioSinema • AnimeciX",
       "description": "AnimeciX (animecix.tv) Türkçe altyazılı ve dublajlı anime akışları.",
@@ -2067,32 +1102,6 @@
       "formats": [
         "mp4",
         "m3u8"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "nuvio_tr_mega_wiosinema-cizgimax",
-      "name": "[nuvio-tr-mega] WioSinema • ÇizgiMax",
-      "description": "ÇizgiMax (cizgimax.online) Türkçe çizgi film, anime ve dizi akışları.",
-      "version": "1.0.0",
-      "author": "Wiojelt",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "providers/nuvio_tr_mega_wiosinema-cizgimax.js",
-      "enabled": true,
-      "hasSettings": false,
-      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
       ],
       "limited": false,
       "disabledPlatforms": [],
@@ -2157,33 +1166,6 @@
       ]
     },
     {
-      "id": "nuvio_tr_mega_nuvio-tr-hd-anime",
-      "name": "[nuvio-tr-mega] Nuvio TR HD · Anime",
-      "version": "2.0.6",
-      "description": "Anime filmleri ve bölümleri için farklı kalitelerde kaynaklar ve Türkçe/İngilizce altyazılar.",
-      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-anime.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "supportedPlatforms": [
-        "android",
-        "ios",
-        "desktop"
-      ],
-      "contentLanguage": [
-        "tr",
-        "en"
-      ],
-      "formats": [
-        "mp4",
-        "mkv",
-        "hls"
-      ],
-      "enabled": true,
-      "hasSettings": true
-    },
-    {
       "id": "nuvio_tr_mega_nuvio-tr-hd-extra-anime",
       "name": "[nuvio-tr-mega] Nuvio TR HD · Ek Anime",
       "version": "2.0.6",
@@ -2203,31 +1185,6 @@
       ],
       "formats": [
         "mp4"
-      ],
-      "enabled": true,
-      "hasSettings": true
-    },
-    {
-      "id": "nuvio_tr_mega_nuvio-tr-hd-fast-online",
-      "name": "[nuvio-tr-mega] Nuvio TR HD · Hızlı İzle",
-      "version": "2.0.6",
-      "description": "Film, dizi ve anime için bağımsız online arama. Ana dosya araması sürerken izleme alternatifleri sunar.",
-      "filename": "providers/nuvio_tr_mega_nuvio-tr-hd-fast-online.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "supportedPlatforms": [
-        "android",
-        "ios",
-        "desktop"
-      ],
-      "contentLanguage": [
-        "tr",
-        "en"
-      ],
-      "formats": [
-        "hls"
       ],
       "enabled": true,
       "hasSettings": true
@@ -2255,30 +1212,6 @@
       ],
       "enabled": true,
       "hasSettings": true
-    },
-    {
-      "id": "nuvio_tr_mega_ddizi",
-      "name": "[nuvio-tr-mega] DDizi",
-      "description": "Geniş arşivli dizi, film ve anime",
-      "version": "1.0.17",
-      "author": "onrcvndev",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_mega_ddizi.js",
-      "enabled": true,
-      "logo": "",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
     },
     {
       "id": "nuvio_tr_mega_asyaanimeleri",
@@ -2327,42 +1260,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "nuvio_tr_mega_anizm",
-      "name": "[nuvio-tr-mega] Anizm",
-      "description": "Türkçe altyazılı anime arşivi",
-      "version": "1.0.17",
-      "author": "onrcvndev",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_mega_anizm.js",
-      "enabled": true,
-      "logo": "",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "nuvio_tr_plugi_kaido",
-      "name": "[nuvio-tr-plugin-custom] Kaido",
-      "description": "Anime",
-      "version": "1.14.661",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_plugi_kaido.js",
-      "enabled": true
-    },
-    {
       "id": "nuvio_tr_plugi_fujitora",
       "name": "[nuvio-tr-plugin-custom] Fujitora",
       "description": "Anime",
@@ -2373,19 +1270,6 @@
         "tv"
       ],
       "filename": "providers/nuvio_tr_plugi_fujitora.js",
-      "enabled": true
-    },
-    {
-      "id": "nuvio_tr_plugi_vivi",
-      "name": "[nuvio-tr-plugin-custom] Vivi",
-      "description": "Anime",
-      "version": "1.14.661",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_plugi_vivi.js",
       "enabled": true
     },
     {
@@ -2412,19 +1296,6 @@
         "tv"
       ],
       "filename": "providers/nuvio_tr_plugi_lili.js",
-      "enabled": true
-    },
-    {
-      "id": "nuvio_tr_plugi_law",
-      "name": "[nuvio-tr-plugin-custom] Law",
-      "description": "Anime",
-      "version": "1.14.661",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_plugi_law.js",
       "enabled": true
     },
     {
@@ -2478,30 +1349,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "nuvio_tr_plugi_wiosinema-superfilmizle",
-      "name": "[nuvio-tr-plugin-custom] WioSinema • SuperFilmIzle",
-      "description": "SuperFilmIzle (superfilmizle2.icu) Türkçe film, dizi ve anime akışları.",
-      "version": "1.0.0",
-      "author": "Wiojelt",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_plugi_wiosinema-superfilmizle.js",
-      "enabled": true,
-      "hasSettings": false,
-      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "nuvio_tr_plugi_wiosinema-filmizyon",
       "name": "[nuvio-tr-plugin-custom] WioSinema • FilmIzyon",
       "description": "FilmIzyon (filmizyon.net) Türkçe film, dizi ve anime akışları.",
@@ -2512,31 +1359,6 @@
         "tv"
       ],
       "filename": "providers/nuvio_tr_plugi_wiosinema-filmizyon.js",
-      "enabled": true,
-      "hasSettings": false,
-      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "nuvio_tr_plugi_wiosinema-hdfilmdelisi",
-      "name": "[nuvio-tr-plugin-custom] WioSinema • HDFilmDelisi",
-      "description": "HDFilmDelisi (hdfilmdelisi1.com) Türkçe dublajlı ve altyazılı akışlar.",
-      "version": "1.0.0",
-      "author": "Wiojelt",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "providers/nuvio_tr_plugi_wiosinema-hdfilmdelisi.js",
       "enabled": true,
       "hasSettings": false,
       "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
@@ -2604,32 +1426,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "nuvio_tr_plugi_wiosinema-cizgimax",
-      "name": "[nuvio-tr-plugin-custom] WioSinema • ÇizgiMax",
-      "description": "ÇizgiMax (cizgimax.online) Türkçe çizgi film, anime ve dizi akışları.",
-      "version": "1.0.0",
-      "author": "Wiojelt",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "providers/nuvio_tr_plugi_wiosinema-cizgimax.js",
-      "enabled": true,
-      "hasSettings": false,
-      "logo": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "nuvio_tr_plugi_wiocinema-newtane",
       "name": "[nuvio-tr-plugin-custom] WioCinema • Newtane",
       "description": "Global Newtane multi-server provider (Movie, Series & Anime: VidFast 4K, Videasy 4K, VidCore, VidPro, VidLink, TryEmbed, MegaPlay, AnimePahe).",
@@ -2688,33 +1484,6 @@
       ]
     },
     {
-      "id": "nuvio_tr_plugi_nuvio-tr-hd-anime",
-      "name": "[nuvio-tr-plugin-custom] Nuvio TR HD · Anime",
-      "version": "2.0.6",
-      "description": "Anime filmleri ve bölümleri için farklı kalitelerde kaynaklar ve Türkçe/İngilizce altyazılar.",
-      "filename": "providers/nuvio_tr_plugi_nuvio-tr-hd-anime.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "supportedPlatforms": [
-        "android",
-        "ios",
-        "desktop"
-      ],
-      "contentLanguage": [
-        "tr",
-        "en"
-      ],
-      "formats": [
-        "mp4",
-        "mkv",
-        "hls"
-      ],
-      "enabled": true,
-      "hasSettings": true
-    },
-    {
       "id": "nuvio_tr_plugi_nuvio-tr-hd-extra-anime",
       "name": "[nuvio-tr-plugin-custom] Nuvio TR HD · Ek Anime",
       "version": "2.0.6",
@@ -2737,102 +1506,6 @@
       ],
       "enabled": true,
       "hasSettings": true
-    },
-    {
-      "id": "nuvio_tr_plugi_nuvio-tr-hd-fast-online",
-      "name": "[nuvio-tr-plugin-custom] Nuvio TR HD · Hızlı İzle",
-      "version": "2.0.6",
-      "description": "Film, dizi ve anime için bağımsız online arama. Ana dosya araması sürerken izleme alternatifleri sunar.",
-      "filename": "providers/nuvio_tr_plugi_nuvio-tr-hd-fast-online.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "supportedPlatforms": [
-        "android",
-        "ios",
-        "desktop"
-      ],
-      "contentLanguage": [
-        "tr",
-        "en"
-      ],
-      "formats": [
-        "hls"
-      ],
-      "enabled": true,
-      "hasSettings": true
-    },
-    {
-      "id": "nuvio_tr_plugi_nuvio-tr-hd-cizgimax",
-      "name": "[nuvio-tr-plugin-custom] Nuvio TR HD · CizgiMax",
-      "version": "2.0.6",
-      "description": "Animasyon diziler (anime hariç) için bağımsız CizgiMax taraması: Türkçe dublajlı bölüm MP4 dosyaları ve online izleme. Site yanıt vermezse ana sağlayıcıdaki sonuçlar etkilenmez.",
-      "filename": "providers/nuvio_tr_plugi_nuvio-tr-hd-cizgimax.js",
-      "supportedTypes": [
-        "tv"
-      ],
-      "supportedPlatforms": [
-        "android",
-        "ios",
-        "desktop"
-      ],
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "mp4",
-        "hls"
-      ],
-      "enabled": true,
-      "hasSettings": true
-    },
-    {
-      "id": "nuvio_tr_plugi_ddizi",
-      "name": "[nuvio-tr-plugin-custom] DDizi",
-      "description": "Geniş arşivli dizi, film ve anime",
-      "version": "1.0.17",
-      "author": "onrcvndev",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_plugi_ddizi.js",
-      "enabled": true,
-      "logo": "",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "nuvio_tr_plugi_asyaanimeleri",
-      "name": "[nuvio-tr-plugin-custom] AsyaAnimeleri",
-      "description": "Türkçe altyazılı Çin ve Asya animeleri",
-      "version": "1.0.17",
-      "author": "onrcvndev",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_plugi_asyaanimeleri.js",
-      "enabled": true,
-      "logo": "",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
     },
     {
       "id": "nuvio_tr_plugi_animexe",
@@ -2858,54 +1531,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "nuvio_tr_plugi_anizm",
-      "name": "[nuvio-tr-plugin-custom] Anizm",
-      "description": "Türkçe altyazılı anime arşivi",
-      "version": "1.0.17",
-      "author": "onrcvndev",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/nuvio_tr_plugi_anizm.js",
-      "enabled": true,
-      "logo": "",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "dhakaflix_plug_dhakaflix",
-      "name": "[dhakaflix-plugin] DhakaFlix",
-      "description": "DhakaFlix FTP / Web Index (Movies, TV Shows, Anime & Cartoons)",
-      "version": "1.0.6",
-      "filename": "providers/dhakaflix_plug_dhakaflix.js",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "series",
-        "anime"
-      ],
-      "enabled": true,
-      "contentLanguage": [
-        "en",
-        "bn",
-        "hi",
-        "ja"
-      ],
-      "formats": [
-        "mp4",
-        "mkv",
-        "avi"
-      ]
-    },
-    {
       "id": "dhakaflix_plug_ctgmovies",
       "name": "[dhakaflix-plugin] CTGMovies",
       "description": "CTGMovies / CTGFun BDIX (Movies, TV Shows & Anime)",
@@ -2926,30 +1551,6 @@
       "formats": [
         "mp4",
         "mkv"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_allanime",
-      "name": "[Nuvio-JJJ] AllAnime",
-      "description": "AllAnime - Anime and Manga content streaming",
-      "version": "1.0.0",
-      "author": "",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_allanime.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/DwpqLJWV/allanime.png",
-      "contentLanguage": [
-        "en",
-        "ja"
       ]
     },
     {
@@ -3023,29 +1624,6 @@
       ]
     },
     {
-      "id": "nuvio_jjj_animepahe",
-      "name": "[Nuvio-JJJ] AnimePahe",
-      "description": "Watch anime online free in HD with fast streaming servers. Stream latest anime episodes and movies daily",
-      "version": "1.0.1",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_animepahe.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://i.postimg.cc/c4ZBGNNs/animepahe.png",
-      "contentLanguage": [
-        "en",
-        "ja"
-      ]
-    },
-    {
       "id": "nuvio_jjj_animetsu",
       "name": "[Nuvio-JJJ] Animetsu",
       "description": "Lightning fast sub & dub anime streams via Animetsu",
@@ -3069,52 +1647,6 @@
       ]
     },
     {
-      "id": "nuvio_jjj_animezey",
-      "name": "[Nuvio-JJJ] AnimeZeY",
-      "description": "Movies via AnimeZeY, indexed by TMDB",
-      "version": "1.0.0",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_animezey.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/RVTy2djk/ainimezey.png",
-      "contentLanguage": [
-        "en",
-        "pt"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_hianime",
-      "name": "[Nuvio-JJJ] HiAnime",
-      "description": "HiAnime multi-server anime streaming with real-time mapping and subtitles",
-      "version": "1.0.0",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_hianime.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/13SYJPTx/hianime.png",
-      "contentLanguage": [
-        "ja",
-        "en"
-      ]
-    },
-    {
       "id": "nuvio_jjj_kurage",
       "name": "[Nuvio-JJJ] Kurage",
       "description": "Kurage.live anime streaming with tRPC API and multi-server proxy support",
@@ -3135,51 +1667,6 @@
         "m3u8"
       ],
       "logo": "https://i.postimg.cc/3N2V7pHc/kurage.png",
-      "contentLanguage": [
-        "en",
-        "ja"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_anineko",
-      "name": "[Nuvio-JJJ] AniNeko",
-      "description": "AniNeko anime streams with multiple servers",
-      "version": "1.0.0",
-      "author": "raymondnoodles",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "providers/nuvio_jjj_anineko.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://files.catbox.moe/qlvz36.jpeg",
-      "contentLanguage": [
-        "en",
-        "ja"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_tokyoinsider",
-      "name": "[Nuvio-JJJ] TokyoInsider",
-      "description": "TokyoInsider anime streams with sub and dub options",
-      "version": "1.1.0",
-      "author": "raymondnoodles",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "providers/nuvio_jjj_tokyoinsider.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "mkv"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=tokyoinsider.com&sz=256",
       "contentLanguage": [
         "en",
         "ja"

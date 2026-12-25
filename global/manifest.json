@@ -5,39 +5,6 @@
   "description": "Global 4K ve HD sağlayıcılar",
   "scrapers": [
     {
-      "id": "nuvio_trt_arsi_trtarsiv",
-      "name": "[nuvio-trt-arsiv] CVN-TRT Arşiv & Çocuk",
-      "description": "TRT Arşiv ve resmî TRT Çocuk kaynaklarında TMDB ID ile içerik eşleştirir.",
-      "filename": "providers/nuvio_trt_arsi_trtarsiv.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true,
-      "version": "1.0.0"
-    },
-    {
-      "id": "direct_streams_7movies",
-      "name": "[direct-streams-providers] 7Movies",
-      "description": "7movies.ac sources (VidLink + direct fallback) - direct MP4/HLS/MKV with subtitles",
-      "version": "1.0.7",
-      "author": "Anh Pham",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/direct_streams_7movies.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=7movies.ac&sz=128",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
       "id": "direct_streams_movy",
       "name": "[direct-streams-providers] Movy",
       "description": "movy.sx sources (wecollege API, mvm1-decrypted) - direct HLS up to 4K with subtitles",
@@ -79,31 +46,6 @@
       ]
     },
     {
-      "id": "dhakaflix_plug_dhakaflix",
-      "name": "[dhakaflix-plugin] DhakaFlix",
-      "description": "DhakaFlix FTP / Web Index (Movies, TV Shows, Anime & Cartoons)",
-      "version": "1.0.6",
-      "filename": "providers/dhakaflix_plug_dhakaflix.js",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "series",
-        "anime"
-      ],
-      "enabled": true,
-      "contentLanguage": [
-        "en",
-        "bn",
-        "hi",
-        "ja"
-      ],
-      "formats": [
-        "mp4",
-        "mkv",
-        "avi"
-      ]
-    },
-    {
       "id": "dhakaflix_plug_ctgmovies",
       "name": "[dhakaflix-plugin] CTGMovies",
       "description": "CTGMovies / CTGFun BDIX (Movies, TV Shows & Anime)",
@@ -127,19 +69,6 @@
       ]
     },
     {
-      "id": "nuvio_plugin_db-server",
-      "name": "[Nuvio-Plugin] DB-Server",
-      "version": "1.0.8",
-      "filename": "providers/nuvio_plugin_db-server.js",
-      "description": "Direct Dropbox links — fastest start, served through Cloudflare",
-      "enabled": true,
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "nuvio_plugin_cf-server",
       "name": "[Nuvio-Plugin] CF-Server",
       "version": "1.0.8",
@@ -151,30 +80,6 @@
         "tv"
       ],
       "supportsExternalPlayer": true
-    },
-    {
-      "id": "nuvio_jjj_allanime",
-      "name": "[Nuvio-JJJ] AllAnime",
-      "description": "AllAnime - Anime and Manga content streaming",
-      "version": "1.0.0",
-      "author": "",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_allanime.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/DwpqLJWV/allanime.png",
-      "contentLanguage": [
-        "en",
-        "ja"
-      ]
     },
     {
       "id": "nuvio_jjj_4khdhub",
@@ -196,30 +101,6 @@
       "logo": "https://i.postimg.cc/DZpW6Xfb/4khdhub.png",
       "contentLanguage": [
         "en"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_allwish",
-      "name": "[Nuvio-JJJ] 🌟 All-Wish",
-      "description": "All-Wish TV episodes via All-Wish servers",
-      "version": "1.0.1",
-      "author": "Kabir",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_allwish.js",
-      "enabled": true,
-      "hasSettings": true,
-      "limited": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/WpFW45WQ/allwish.png",
-      "contentLanguage": [
-        "en",
-        "ja"
       ]
     },
     {
@@ -293,29 +174,6 @@
       ]
     },
     {
-      "id": "nuvio_jjj_animepahe",
-      "name": "[Nuvio-JJJ] AnimePahe",
-      "description": "Watch anime online free in HD with fast streaming servers. Stream latest anime episodes and movies daily",
-      "version": "1.0.1",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_animepahe.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://i.postimg.cc/c4ZBGNNs/animepahe.png",
-      "contentLanguage": [
-        "en",
-        "ja"
-      ]
-    },
-    {
       "id": "nuvio_jjj_animetsu",
       "name": "[Nuvio-JJJ] Animetsu",
       "description": "Lightning fast sub & dub anime streams via Animetsu",
@@ -336,30 +194,6 @@
       "contentLanguage": [
         "en",
         "ja"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_animezey",
-      "name": "[Nuvio-JJJ] AnimeZeY",
-      "description": "Movies via AnimeZeY, indexed by TMDB",
-      "version": "1.0.0",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_animezey.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/RVTy2djk/ainimezey.png",
-      "contentLanguage": [
-        "en",
-        "pt"
       ]
     },
     {
@@ -408,29 +242,6 @@
       ]
     },
     {
-      "id": "nuvio_jjj_dooflix",
-      "name": "[Nuvio-JJJ] DooFlix",
-      "description": "Fast streaming provider with direct TMDB integration",
-      "version": "1.0.0",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_dooflix.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/59H1DmRk/dooflix.png",
-      "contentLanguage": [
-        "en",
-        "es"
-      ]
-    },
-    {
       "id": "nuvio_jjj_hdhub4u",
       "name": "[Nuvio-JJJ] HDHub4u",
       "description": "Direct links from HDHub4u with high-speed download support",
@@ -449,28 +260,6 @@
       ],
       "logo": "https://i.postimg.cc/mryRTf0R/hdhub4u.png",
       "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_hianime",
-      "name": "[Nuvio-JJJ] HiAnime",
-      "description": "HiAnime multi-server anime streaming with real-time mapping and subtitles",
-      "version": "1.0.0",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_hianime.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/13SYJPTx/hianime.png",
-      "contentLanguage": [
-        "ja",
         "en"
       ]
     },
@@ -498,29 +287,6 @@
       "contentLanguage": [
         "en",
         "ja"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_persianstremio",
-      "name": "[Nuvio-JJJ] 🌸 PersianStremio",
-      "description": "Persian Stremio plugin for movies, series,and Persian media content in Iranian & English.",
-      "version": "1.4.0",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_persianstremio.js",
-      "enabled": true,
-      "hasSettings": false,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/qq6V2fTL/persian.png",
-      "contentLanguage": [
-        "en",
-        "pe"
       ]
     },
     {
@@ -569,28 +335,6 @@
       ]
     },
     {
-      "id": "nuvio_jjj_vidrock",
-      "name": "[Nuvio-JJJ] 🪨 VidRock",
-      "description": "VidRock - 1080p 480p and 360p",
-      "version": "1.0.0",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_vidrock.js",
-      "enabled": true,
-      "hasSettings": false,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/brxL7qg3/multivid.png",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
       "id": "nuvio_jjj_uhdmovies",
       "name": "[Nuvio-JJJ] UHDMovies",
       "description": "UHD Movies streaming with multiple resolution",
@@ -608,28 +352,6 @@
         "m3u8"
       ],
       "logo": "https://i.postimg.cc/KzDBBdbK/uhdmovies.png",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_vidlink",
-      "name": "[Nuvio-JJJ] VidLink",
-      "description": "Vidlink streaming with encrypted TMDB ID support for movies and TV shows",
-      "version": "1.0.0",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_vidlink.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/RZRHQd75/vidlink.png",
       "contentLanguage": [
         "en"
       ]
@@ -702,28 +424,6 @@
       ]
     },
     {
-      "id": "nuvio_jjj_vidfast",
-      "name": "[Nuvio-JJJ] VidFast",
-      "description": "Stream movies and TV shows from vidfast.pro.",
-      "version": "1.0.0",
-      "author": "Dustincos",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_vidfast.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/0Qp8PSx5/vidfast.png",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
       "id": "nuvio_jjj_vidlove",
       "name": "[Nuvio-JJJ] ❤️ VidLove",
       "description": "Movie and TV show streams from MovieBox, LookMovie, VidnNest etc",
@@ -744,29 +444,6 @@
       "logo": "https://i.postimg.cc/ZRjQytBY/vidlove.png",
       "contentLanguage": [
         "en"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_onlykdrama",
-      "name": "[Nuvio-JJJ] 🫰 OnlyKDrama",
-      "description": "Asian Drama",
-      "version": "1.0.0",
-      "author": "Moiz Ahmed + Codex",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_onlykdrama.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/dtX84Gqc/onlykdrama.jpg",
-      "contentLanguage": [
-        "ko"
       ]
     },
     {
@@ -792,26 +469,6 @@
         "ch",
         "ja",
         "th"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_moviesmod",
-      "name": "[Nuvio-JJJ] MoviesMod",
-      "description": "Movie and TV show streams from MoviesMod with multiple quality options",
-      "version": "1.0.1",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_moviesmod.js",
-      "enabled": true,
-      "formats": [
-        "mkv"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=moviesmod.farm&sz=128",
-      "contentLanguage": [
-        "en"
       ]
     },
     {
@@ -900,29 +557,6 @@
       ]
     },
     {
-      "id": "nuvio_jjj_hdrezka",
-      "name": "[Nuvio-JJJ] HDRezka",
-      "description": "HDRezka streaming with multiple languages",
-      "version": "1.0.0",
-      "author": "Michat88",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_hdrezka.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://hdrezka.me/favicon.ico",
-      "contentLanguage": [
-        "en",
-        "ru",
-        "uk"
-      ]
-    },
-    {
       "id": "nuvio_jjj_myflixer-extractor",
       "name": "[Nuvio-JJJ] MyFlixer",
       "description": "MyFlixer streaming with HD quality links",
@@ -960,27 +594,6 @@
         "m3u8"
       ],
       "logo": "https://watch32.me/favicon.ico",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_xprime",
-      "name": "[Nuvio-JJJ] XPrime",
-      "description": "XPrime streaming with multi-quality options",
-      "version": "1.0.0",
-      "author": "Michat88",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_xprime.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://xprime.tv/favicon.ico",
       "contentLanguage": [
         "en"
       ]
@@ -1027,30 +640,6 @@
       ]
     },
     {
-      "id": "nuvio_jjj_dramafull",
-      "name": "[Nuvio-JJJ] DramaFull",
-      "description": "DramaFull provider for Nuvio. Specializes in Asian dramas.",
-      "version": "1.0.0",
-      "author": "Abinanthankv",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_dramafull.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://dramafull.cc/favicon.ico",
-      "contentLanguage": [
-        "en",
-        "ko",
-        "zh",
-        "ja"
-      ]
-    },
-    {
       "id": "nuvio_jjj_moviebox",
       "name": "[Nuvio-JJJ] MovieBox",
       "description": "MovieBox streaming via public H5 API with TMDB integration and subtitle support",
@@ -1068,29 +657,6 @@
         "m3u8"
       ],
       "logo": "https://www.google.com/s2/favicons?domain=moviebox.ph&sz=128",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_moviesdrive",
-      "name": "[Nuvio-JJJ] MoviesDrives",
-      "description": "MoviesDrives direct download links with HubCloud, GDFlix, and Pixeldrain extraction",
-      "version": "1.0.0",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_moviesdrive.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=moviesdrive.design&sz=128",
       "contentLanguage": [
         "en"
       ]
@@ -1119,51 +685,6 @@
       ]
     },
     {
-      "id": "nuvio_jjj_vaplayer",
-      "name": "[Nuvio-JJJ] VAPlayer",
-      "description": "VAPlayer API-based streaming with IMDb ID resolution and subtitle support",
-      "version": "1.0.0",
-      "author": "Nuvio Team",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_jjj_vaplayer.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=vaplayer.ru&sz=128",
-      "contentLanguage": [
-        "en",
-        "ru"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_anineko",
-      "name": "[Nuvio-JJJ] AniNeko",
-      "description": "AniNeko anime streams with multiple servers",
-      "version": "1.0.0",
-      "author": "raymondnoodles",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "providers/nuvio_jjj_anineko.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://files.catbox.moe/qlvz36.jpeg",
-      "contentLanguage": [
-        "en",
-        "ja"
-      ]
-    },
-    {
       "id": "nuvio_jjj_movix",
       "name": "[Nuvio-JJJ] Movix",
       "description": "Movies and TV series in English and French",
@@ -1183,29 +704,6 @@
       "contentLanguage": [
         "en",
         "fr"
-      ]
-    },
-    {
-      "id": "nuvio_jjj_tokyoinsider",
-      "name": "[Nuvio-JJJ] TokyoInsider",
-      "description": "TokyoInsider anime streams with sub and dub options",
-      "version": "1.1.0",
-      "author": "raymondnoodles",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "providers/nuvio_jjj_tokyoinsider.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "mkv"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=tokyoinsider.com&sz=256",
-      "contentLanguage": [
-        "en",
-        "ja"
       ]
     },
     {
@@ -1233,28 +731,6 @@
       ],
       "supportsExternalPlayer": true,
       "limited": false
-    },
-    {
-      "id": "nuvio_hentai_s_hentai-scraper",
-      "name": "[nuvio-hentai-scraper] Hentai Scraper (18+)",
-      "description": "Sucht Titel auf hanime.tv, hentaihaven.xxx, hanime.red und a-hentai.tv",
-      "version": "0.1.0",
-      "author": "h97667611-dotcom",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_hentai_s_hentai-scraper.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "contentLanguage": [
-        "en",
-        "ja",
-        "de"
-      ]
     },
     {
       "id": "nuvio_scraper_com_custom_okru",
@@ -1296,213 +772,6 @@
         "vi"
       ],
       "logo": "https://yanhh3d.pw/storage/settings/August2024/YOoAwtlobLbwKhiFwRZv.png"
-    },
-    {
-      "id": "nuvio_provider_videasy",
-      "name": "[nuvio-providers] Videasy",
-      "description": "Multi-CDN HLS (5 providers). Custom mvm1 keystream cipher.",
-      "version": "0.2.0",
-      "author": "Kassra",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_provider_videasy.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_provider_movy",
-      "name": "[nuvio-providers] Movy",
-      "description": "14 city servers (Miami 4K, Seattle, Berlin...). mvm1 cipher.",
-      "version": "0.2.0",
-      "author": "Kassra",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_provider_movy.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_provider_vuflix",
-      "name": "[nuvio-providers] Vuflix",
-      "description": "Multi-provider aggregator (15 backends), relay-token unwrap.",
-      "version": "0.2.0",
-      "author": "Kassra",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_provider_vuflix.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_provider_rivestream",
-      "name": "[nuvio-providers] RiveStream",
-      "description": "Multi-provider HLS/MP4 (apex, pulse, quasar...).",
-      "version": "0.2.0",
-      "author": "Kassra",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_provider_rivestream.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_provider_4khdhub",
-      "name": "[nuvio-providers] 4KHDHub",
-      "description": "4K direct source; HubCloud/HubDrive redirect chains, HEAD-validated.",
-      "version": "0.2.0",
-      "author": "Kassra",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_provider_4khdhub.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_provider_vadapav",
-      "name": "[nuvio-providers] Vadapav",
-      "description": "Direct HTTP streams from the vadapav.mov Stremio addon.",
-      "version": "0.2.0",
-      "author": "Kassra",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_provider_vadapav.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "mkv"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_provider_a111477",
-      "name": "[nuvio-providers] 111477",
-      "description": "Stremio addon (st.111477.xyz) with base64url config token.",
-      "version": "0.2.0",
-      "author": "Kassra",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_provider_a111477.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "mkv"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_provider_movienight",
-      "name": "[nuvio-providers] MovieNight",
-      "description": "Multi-server HLS (Dallas/Seattle 4K...). SSE responses.",
-      "version": "0.2.0",
-      "author": "Kassra",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_provider_movienight.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio_provider_xdownloader",
-      "name": "[nuvio-providers] XDownloader",
-      "description": "Films365 API, bearer auth; movie direct + TV season/episode.",
-      "version": "0.2.0",
-      "author": "Kassra",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/nuvio_provider_xdownloader.js",
-      "enabled": true,
-      "formats": [
-        "mp4"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "doom_plug_4khdhub",
-      "name": "[Doom-plug] 4KHDHub",
-      "description": "4KHDHub direct links",
-      "version": "1.0.6",
-      "author": "ummarm",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/doom_plug_4khdhub.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/DZpW6Xfb/4khdhub.png",
-      "contentLanguage": [
-        "en"
-      ]
     },
     {
       "id": "doom_plug_4khdhubtv",
@@ -1565,29 +834,6 @@
       "logo": "https://i.postimg.cc/mryRTf0R/hdhub4u.png",
       "contentLanguage": [
         "en"
-      ]
-    },
-    {
-      "id": "doom_plug_hdhub4u_murph",
-      "name": "[Doom-plug] HDHub4u Murph",
-      "description": "Wrapper for HDHub4u results exposed by Murph's Streams",
-      "version": "1.0.4",
-      "author": "ummarm",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/doom_plug_hdhub4u_murph.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/mryRTf0R/hdhub4u.png",
-      "contentLanguage": [
-        "en",
-        "hi"
       ]
     },
     {
@@ -1662,29 +908,6 @@
       ]
     },
     {
-      "id": "doom_plug_moviebox",
-      "name": "[Doom-plug] MovieBox",
-      "description": "MovieBox - Worker-backed direct streams for movies and TV",
-      "version": "1.0.2",
-      "author": "ummarm",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/doom_plug_moviebox.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "mkv",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/qqw7ZW0J/moviebox.png",
-      "contentLanguage": [
-        "en",
-        "hi"
-      ]
-    },
-    {
       "id": "doom_plug_moviesdrive",
       "name": "[Doom-plug] MoviesDrive",
       "description": "MoviesDrive - Movies and TV shows with multiple streaming servers",
@@ -1708,22 +931,166 @@
       ]
     },
     {
-      "id": "doom_plug_streamflix",
-      "name": "[Doom-plug] Streamflix",
-      "description": "Direct links via StreamFlix in Hindi",
-      "version": "1.0.3",
-      "author": "ummarm",
+      "id": "direct_streams_7movies",
+      "name": "[direct-streams-providers] 7Movies",
+      "description": "7movies.ac sources (VidLink + direct fallback) - direct MP4/HLS/MKV with subtitles",
+      "version": "1.0.7",
+      "author": "Anh Pham",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/doom_plug_streamflix.js",
+      "filename": "providers/direct_streams_7movies.js",
       "enabled": true,
       "formats": [
         "mp4",
         "m3u8"
       ],
-      "logo": "https://i.postimg.cc/4yVjQjpH/streamflix.png",
+      "logo": "https://www.google.com/s2/favicons?domain=7movies.ac&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_hentai_s_hentai-scraper",
+      "name": "[nuvio-hentai-scraper] Hentai Scraper (18+)",
+      "description": "Sucht Titel auf hanime.tv, hentaihaven.xxx, hanime.red und a-hentai.tv",
+      "version": "0.1.0",
+      "author": "h97667611-dotcom",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_hentai_s_hentai-scraper.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja",
+        "de"
+      ]
+    },
+    {
+      "id": "nuvio_provider_videasy",
+      "name": "[nuvio-providers] Videasy",
+      "description": "Multi-CDN HLS (5 providers). Custom mvm1 keystream cipher.",
+      "version": "0.2.0",
+      "author": "Kassra",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_provider_videasy.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_provider_movy",
+      "name": "[nuvio-providers] Movy",
+      "description": "14 city servers (Miami 4K, Seattle, Berlin...). mvm1 cipher.",
+      "version": "0.2.0",
+      "author": "Kassra",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_provider_movy.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_provider_rivestream",
+      "name": "[nuvio-providers] RiveStream",
+      "description": "Multi-provider HLS/MP4 (apex, pulse, quasar...).",
+      "version": "0.2.0",
+      "author": "Kassra",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_provider_rivestream.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_provider_vadapav",
+      "name": "[nuvio-providers] Vadapav",
+      "description": "Direct HTTP streams from the vadapav.mov Stremio addon.",
+      "version": "0.2.0",
+      "author": "Kassra",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_provider_vadapav.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_provider_movienight",
+      "name": "[nuvio-providers] MovieNight",
+      "description": "Multi-server HLS (Dallas/Seattle 4K...). SSE responses.",
+      "version": "0.2.0",
+      "author": "Kassra",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_provider_movienight.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio_provider_xdownloader",
+      "name": "[nuvio-providers] XDownloader",
+      "description": "Films365 API, bearer auth; movie direct + TV season/episode.",
+      "version": "0.2.0",
+      "author": "Kassra",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_provider_xdownloader.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "",
       "contentLanguage": [
         "en"
       ]

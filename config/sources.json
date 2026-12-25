@@ -164,6 +164,55 @@
       "lang": "tr",
       "priority": 2,
       "url": "https://raw.githubusercontent.com/k5rs4n/nuvio-tr-plugin-custom/main/manifest.json"
+    },
+    {
+      "prefix": "nuvio_tr_plugi",
+      "label": "nuvio-tr-plugins",
+      "lang": "tr",
+      "priority": 2,
+      "url": "https://raw.githubusercontent.com/ttuloglu/nuvio-tr-plugins/master/manifest.json"
+    },
+    {
+      "prefix": "direct_streams",
+      "label": "direct-streams-providers",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/phuanh004/direct-streams-providers/master/manifest.json"
+    },
+    {
+      "prefix": "nuvio_plugin",
+      "label": "Nuvio-Plugin",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/SUFahad007/Nuvio-Plugin/master/manifest.json"
+    },
+    {
+      "prefix": "dhakaflix_plug",
+      "label": "dhakaflix-plugin",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/codeineXO/dhakaflix-plugin/master/manifest.json"
+    },
+    {
+      "prefix": "nuvio_hentai_s",
+      "label": "nuvio-hentai-scraper",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/h97667611-dotcom/nuvio-hentai-scraper/master/manifest.json"
+    },
+    {
+      "prefix": "yanhh3d_nuvio",
+      "label": "yanhh3d-nuvio",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/thitranhoxa5-web/yanhh3d-nuvio/master/manifest.json"
+    },
+    {
+      "prefix": "nuvio_provider",
+      "label": "nuvio-providers",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/ahmedelkassrawy/nuvio-providers/master/manifest.json"
     }
   ],
   "stremioAddons": [
