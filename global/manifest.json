@@ -1727,6 +1727,26 @@
       "contentLanguage": [
         "en"
       ]
+    },
+    {
+      "id": "nuvio_flicx_flicx",
+      "name": "[nuvio-flicx] FliCX",
+      "description": "Movies and TV via fli.cx: CNO HLS up to 2160p with English subtitles, plus anime through ani.pm/Settlar HLS (Sub and Dub). Auto (Best) first, then each working server. No account or cookie needed.",
+      "version": "1.0.0",
+      "author": "local",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nuvio_flicx_flicx.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
     }
   ]
 }

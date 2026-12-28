@@ -227,6 +227,13 @@
       "lang": "global",
       "priority": 3,
       "url": "https://raw.githubusercontent.com/JaredJomar/Nuvio-JJJ/master/manifest.json"
+    },
+    {
+      "prefix": "nuvio_flicx",
+      "label": "nuvio-flicx",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/Dazaike/nuvio-flicx/main/manifest.json"
     }
   ],
   "stremioAddons": [
