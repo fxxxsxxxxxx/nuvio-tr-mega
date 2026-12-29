@@ -234,6 +234,13 @@
       "lang": "global",
       "priority": 3,
       "url": "https://raw.githubusercontent.com/Dazaike/nuvio-flicx/main/manifest.json"
+    },
+    {
+      "prefix": "stream_nuvio_p",
+      "label": "stream-nuvio-plugin",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/ting1996/stream-nuvio-plugin/main/manifest.json"
     }
   ],
   "stremioAddons": [

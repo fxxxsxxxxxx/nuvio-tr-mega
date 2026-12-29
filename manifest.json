@@ -19482,6 +19482,31 @@
       "contentLanguage": [
         "en"
       ]
+    },
+    {
+      "id": "stream_nuvio_p_showbox",
+      "name": "[stream-nuvio-plugin] ShowBox / FebBox (4K international)",
+      "description": "International movies & TV via the ShowBox catalog (com.tdo.showbox) streamed through FebBox/FebCloud. Reverse-engineered app API (3DES+MD5 signed) -> share bridge -> FebCloud quality list. Requires a FebBox/FebCloud `ui` cookie (Settings -> febboxCookie) for full quality/quota incl. 4K. The showbox.media share bridge is Cloudflare-challenged on some networks; the plugin falls back to a direct-to-origin endpoint automatically, and supports a user-configured relay URL if both are blocked.",
+      "version": "1.5.0",
+      "hasSettings": true,
+      "author": "ting1996",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/stream_nuvio_p_showbox.js",
+      "enabled": true,
+      "logo": "https://raw.githubusercontent.com/ting1996/stream-nuvio-plugin/main/logo.svg",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "hls",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
     }
   ]
 }
