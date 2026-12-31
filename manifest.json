@@ -19494,6 +19494,823 @@
       "limited": false,
       "disabledPlatforms": [],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "panelquarry_nu_readcomicsonlinelol",
+      "name": "[panelquarry-nuvio-providers] Read Comics Online (.lol)",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_readcomicsonlinelol.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "popular",
+          "name": "Popular",
+          "type": "manga"
+        },
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_xoxocomics",
+      "name": "[panelquarry-nuvio-providers] XOXO Comics",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_xoxocomics.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "popular",
+          "name": "Popular",
+          "type": "manga"
+        },
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_comichubfree",
+      "name": "[panelquarry-nuvio-providers] ComicHubFree",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_comichubfree.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "popular",
+          "name": "Popular",
+          "type": "manga"
+        },
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_ocecomic",
+      "name": "[panelquarry-nuvio-providers] OceComic",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_ocecomic.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "popular",
+          "name": "Popular",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_internetarchivecomics",
+      "name": "[panelquarry-nuvio-providers] Internet Archive Comics",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_internetarchivecomics.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "recent",
+          "name": "Recent Additions",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_comicfury",
+      "name": "[panelquarry-nuvio-providers] ComicFury",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_comicfury.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "popular",
+          "name": "Popular",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_comicskingdom",
+      "name": "[panelquarry-nuvio-providers] Comics Kingdom",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_comicskingdom.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "comics-a-z",
+          "name": "Comics A–Z",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_theduckwebcomics",
+      "name": "[panelquarry-nuvio-providers] The Duck Webcomics",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_theduckwebcomics.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "popular",
+          "name": "Popular",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_tapas",
+      "name": "[panelquarry-nuvio-providers] Tapas",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_tapas.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "featured",
+          "name": "Featured",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_comicstudio",
+      "name": "[panelquarry-nuvio-providers] Comic Studio",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_comicstudio.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "featured",
+          "name": "Featured",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_xkcd",
+      "name": "[panelquarry-nuvio-providers] xkcd",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_xkcd.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_explosm",
+      "name": "[panelquarry-nuvio-providers] Cyanide & Happiness",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_explosm.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_smbc",
+      "name": "[panelquarry-nuvio-providers] Saturday Morning Breakfast Cereal",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_smbc.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_oatmeal",
+      "name": "[panelquarry-nuvio-providers] The Oatmeal",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_oatmeal.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "popular",
+          "name": "Popular",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_loadingartist",
+      "name": "[panelquarry-nuvio-providers] Loading Artist",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_loadingartist.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_darklegacycomics",
+      "name": "[panelquarry-nuvio-providers] Dark Legacy Comics",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_darklegacycomics.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_existentialcomics",
+      "name": "[panelquarry-nuvio-providers] Existential Comics",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_existentialcomics.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_egscomics",
+      "name": "[panelquarry-nuvio-providers] El Goonish Shive",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_egscomics.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_extrafabulouscomics",
+      "name": "[panelquarry-nuvio-providers] Extra Fabulous Comics",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_extrafabulouscomics.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_exocomics",
+      "name": "[panelquarry-nuvio-providers] Extra Ordinary Comics",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_exocomics.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_reallifecomics",
+      "name": "[panelquarry-nuvio-providers] Real Life Comics",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_reallifecomics.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "archive",
+          "name": "Archive",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panelquarry_nu_swordscomic",
+      "name": "[panelquarry-nuvio-providers] Swords",
+      "version": "1.0.0",
+      "filename": "providers/panelquarry_nu_swordscomic.js",
+      "enabled": true,
+      "supportedTypes": [
+        "manga"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "catalogs": [
+        {
+          "id": "latest",
+          "name": "Latest",
+          "type": "manga"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "type": "manga",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
+      ]
     }
   ]
 }

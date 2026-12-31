@@ -241,6 +241,13 @@
       "lang": "global",
       "priority": 3,
       "url": "https://raw.githubusercontent.com/ting1996/stream-nuvio-plugin/main/manifest.json"
+    },
+    {
+      "prefix": "panelquarry_nu",
+      "label": "panelquarry-nuvio-providers",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/AAK1767/panelquarry-nuvio-providers/main/manifest.json"
     }
   ],
   "stremioAddons": [
