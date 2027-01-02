@@ -248,6 +248,13 @@
       "lang": "global",
       "priority": 3,
       "url": "https://raw.githubusercontent.com/AAK1767/panelquarry-nuvio-providers/main/manifest.json"
+    },
+    {
+      "prefix": "nuvio_custom_r",
+      "label": "nuvio-custom-repo",
+      "lang": "global",
+      "priority": 3,
+      "url": "https://raw.githubusercontent.com/kushal-at/nuvio-custom-repo/main/manifest.json"
     }
   ],
   "stremioAddons": [
